@@ -82322,7 +82322,9 @@
    "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
    "https://www.theblock.co/news",
    "https://www.coindesk.com/price/bitcoin",
-   "https://www.coindesk.com/latest-crypto-news"
+   "https://www.coindesk.com/latest-crypto-news",
+   "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/",
+   "https://www.coindesk.com/price/solana"
   ],
   "source_names": [
    "The Block",
@@ -82333,7 +82335,9 @@
    "Decrypt",
    "The Block",
    "CoinDesk",
-   "CoinDesk"
+   "CoinDesk",
+   "Eurasia Business News",
+   "CoinDesk price page"
   ],
   "sources": [
    {
@@ -82398,6 +82402,20 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/",
+    "name": "Eurasia Business News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/solana",
+    "name": "CoinDesk price page",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -82463,6 +82481,20 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/",
+    "name": "Eurasia Business News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/solana",
+    "name": "CoinDesk price page",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
@@ -82535,6 +82567,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk price page",
+     "url": "https://www.coindesk.com/price/solana",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
     }
    ]
   },
@@ -82609,6 +82655,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-11-28T16:13-05:00",
+    "headline": "Bitcoin slips back near $59,500 as Friday's rebound fades",
+    "summary": "Bitcoin traded around $59,700 on Saturday, down roughly 3% over 24 hours by one report, with ether near $1,657, XRP near $0.945 and solana near $71, per CoinGecko-based data. Solana was down about 2% on CoinDesk's price page.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -85330,14 +85385,18 @@
    "https://crypto.news/justin-sun-wlfi-usd1-delisting/",
    "https://www.tokenpost.com/news/investing/64098",
    "https://www.tokenpost.com/news/investing/64051",
-   "https://x.com/Cointelegraph/status/2126550720837042643"
+   "https://x.com/Cointelegraph/status/2126550720837042643",
+   "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+   "https://gazewire.com/economy/fintech-and-crypto/wlfi-token-plunges-to-record-low-amid-treasury-loan-defense"
   ],
   "source_names": [
    "CoinDesk",
    "crypto.news",
    "TokenPost",
    "TokenPost",
-   "Cointelegraph on X"
+   "Cointelegraph on X",
+   "The Block",
+   "GazeWire (rewrite of The Block)"
   ],
   "sources": [
    {
@@ -85374,6 +85433,21 @@
     "kind": "social",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://gazewire.com/economy/fintech-and-crypto/wlfi-token-plunges-to-record-low-amid-treasury-loan-defense",
+    "name": "GazeWire (rewrite of The Block)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "The Block"
    }
   ],
   "gate_sources": [
@@ -85411,15 +85485,30 @@
     "kind": "social",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://gazewire.com/economy/fintech-and-crypto/wlfi-token-plunges-to-record-low-amid-treasury-loan-defense",
+    "name": "GazeWire (rewrite of The Block)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "The Block"
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -85455,6 +85544,20 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "GazeWire (rewrite of The Block)",
+     "url": "https://gazewire.com/economy/fintech-and-crypto/wlfi-token-plunges-to-record-low-amid-treasury-loan-defense",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -85477,6 +85580,15 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-28T16:13-05:00",
+    "headline": "World Liberty Financial says it shored up its WLFI-backed Dolomite loan after selling about $20 million in ether, as WLFI sits at record lows",
+    "summary": "The Block reports World Liberty's Strategic Reserve sold roughly $20 million in ether and mETH via CoW Swap at an estimated $19.3 million loss, paid off a $10.7 million USDC balance and added about 2 billion WLFI as collateral on Dolomite, a protocol co-founded by World Liberty CTO Corey Caplan. About 4.99 billion WLFI now backs $21.5 million in USD1 debt; the project says the liquidation price fell to about $0.0063 and no WLFI was sold. WLFI traded near $0.0171 at 3 PM ET, down 52% in 24 hours, after a record low of $0.0158; USD1 briefly hit $0.94 against USDT overnight.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -85756,6 +85868,77 @@
   ],
   "market_significance": "Low",
   "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261128_6f8343",
+  "headline": "Bank of Japan explores bringing stablecoins and tokenized finance into traditional banking",
+  "summary": "Decrypt reports the Bank of Japan is exploring how stablecoins and tokenized finance could be brought into the traditional banking system.",
+  "detected_at": "2026-11-28T16:13-05:00",
+  "active_since": "2026-11-28T16:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "USDT",
+   "USDC"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking"
+  ],
+  "source_names": [
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Exploratory central bank work, no decision."
+  ],
+  "market_significance": "Daily-show lead.",
+  "trigger": "Decrypt news page",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
