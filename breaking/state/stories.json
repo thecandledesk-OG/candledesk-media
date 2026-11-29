@@ -83676,7 +83676,8 @@
    "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
    "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
    "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
-   "https://www.spendnode.io/blog/bitcoin-whales-add-121-117-btc-as-bear-market-patterns-diverge/"
+   "https://www.spendnode.io/blog/bitcoin-whales-add-121-117-btc-as-bear-market-patterns-diverge/",
+   "https://ph.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-2724576"
   ],
   "source_names": [
    "36Crypto",
@@ -83686,7 +83687,8 @@
    "CoinDesk",
    "CoinDesk",
    "Investing.com",
-   "SpendNode"
+   "SpendNode",
+   "Investing.com"
   ],
   "sources": [
    {
@@ -83741,6 +83743,13 @@
    {
     "url": "https://www.spendnode.io/blog/bitcoin-whales-add-121-117-btc-as-bear-market-patterns-diverge/",
     "name": "SpendNode",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-2724576",
+    "name": "Investing.com",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -83799,6 +83808,13 @@
    {
     "url": "https://www.spendnode.io/blog/bitcoin-whales-add-121-117-btc-as-bear-market-patterns-diverge/",
     "name": "SpendNode",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-2724576",
+    "name": "Investing.com",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -83864,6 +83880,13 @@
     {
      "name": "SpendNode",
      "url": "https://www.spendnode.io/blog/bitcoin-whales-add-121-117-btc-as-bear-market-patterns-diverge/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-2724576",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -83949,6 +83972,42 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-29T10:08-05:00",
+    "headline": "Over 11 million bitcoin now held at a loss",
+    "summary": "Here's what moved the chain today. Over eleven million bitcoin now sit at a loss.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-29T10:08-05:00",
+    "headline": "Bitcoin near $59,486 as deep loss readings fuel bottom debate",
+    "summary": "Green candles only! Loss readings this deep have historically shown up near bottoms.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-29T10:08-05:00",
+    "headline": "Bitcoin supply in profit falls from 54% to 47% in one week",
+    "summary": "Check the yields first. Supply in profit fell to forty-seven percent in one week.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-29T10:08-05:00",
+    "headline": "Binance shifts 7,500 BTC from its reserve to treasury, says it is not a sale",
+    "summary": "Psst... Binance is shifting seventy-five hundred bitcoin to treasury. Not a sale, it says.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -85998,9 +86057,19 @@
   "market_significance": "Low",
   "trigger": "The Block latest news",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-11-29T10:08-05:00",
+    "headline": "CZ calls Netflix series 'The Altruists' basically defamation and says he is talking to lawyers",
+    "summary": "And CZ calls Netflix's FTX drama, The Altruists, basically defamation. He's talking to lawyers.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -86568,6 +86637,86 @@
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261129_ddc0d0",
+  "headline": "Durov and CZ warn that security flaws on older Apple devices could expose crypto wallet credentials",
+  "summary": "Telegram's Pavel Durov and Binance co-founder CZ warned users of older Apple devices about security issues that could expose wallet credentials, per Investing.com's Nov 29 market wrap.",
+  "detected_at": "2026-11-29T10:10-05:00",
+  "active_since": "2026-11-29T10:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491"
+  ],
+  "source_names": [
+   "Investing.com"
+  ],
+  "sources": [
+   {
+    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+    "name": "Investing.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+    "name": "Investing.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Single secondary source, a warning not an incident; no confirmed losses."
+  ],
+  "market_significance": "Wallet security reminder for retail users.",
+  "trigger": "Investing.com Nov 29 wrap",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-11-29T10:10-05:00",
+    "headline": "Polymarket traders price a 57% chance bitcoin touches $55,000 before year-end",
+    "summary": "Polymarket odds show 57% for BTC touching $55,000 before year-end and 34% for $50,000, while 21Shares puts the average on-chain cost basis near $53,000.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
