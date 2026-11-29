@@ -86216,5 +86216,359 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261129_106e40",
+  "headline": "POTS Money loses about $5.7 million in a governance exploit as its IBS token collapses on BNB Chain",
+  "summary": "Attackers drained about $5.71 million from POTS Money on BNB Chain through a governance exploit, sending its IBS token toward zero. Below the $10 million hack threshold.",
+  "detected_at": "2026-11-29T07:14-05:00",
+  "active_since": "2026-11-29T07:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BNB"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 5710000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/pots-money-ibs-exploit-bnb-chain/",
+   "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token"
+  ],
+  "source_names": [
+   "crypto.news",
+   "NewsBTC"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/pots-money-ibs-exploit-bnb-chain/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token",
+    "name": "NewsBTC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/pots-money-ibs-exploit-bnb-chain/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token",
+    "name": "NewsBTC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/pots-money-ibs-exploit-bnb-chain/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "NewsBTC",
+     "url": "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small DeFi exploit under the IMPORTANT loss threshold; seen only in search results, pages could not be opened this run.",
+   "hack rule: about $6M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "low",
+  "trigger": "web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261129_ce2d4b",
+  "headline": "Bitcoin hovers near $59,300 and is on track for an eighth straight losing week",
+  "summary": "Bitcoin trades around $59,300 on Sunday ahead of the weekly close, which would be its eighth losing week in a row; RSI near 27.",
+  "detected_at": "2026-11-29T07:14-05:00",
+  "active_since": "2026-11-29T07:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptoticker.io/en/bitcoin-price-59500-eighth-losing-week-weekly-close/",
+   "https://www.marketalleys.com/post/bitcoin-at-59-318-with-rsi-26-9-2026-11-29"
+  ],
+  "source_names": [
+   "CryptoTicker",
+   "MarketAlleys"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptoticker.io/en/bitcoin-price-59500-eighth-losing-week-weekly-close/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.marketalleys.com/post/bitcoin-at-59-318-with-rsi-26-9-2026-11-29",
+    "name": "MarketAlleys",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptoticker.io/en/bitcoin-price-59500-eighth-losing-week-weekly-close/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.marketalleys.com/post/bitcoin-at-59-318-with-rsi-26-9-2026-11-29",
+    "name": "MarketAlleys",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/bitcoin-price-59500-eighth-losing-week-weekly-close/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "MarketAlleys",
+     "url": "https://www.marketalleys.com/post/bitcoin-at-59-318-with-rsi-26-9-2026-11-29",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine weekend move, well under the 7% threshold; not verified this run."
+  ],
+  "market_significance": "low",
+  "trigger": "web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261129_43b6bc",
+  "headline": "Coinbase says client assets are safe as rumors of an AI breakthrough against cryptography spread",
+  "summary": "Coinbase said there is no practical break of the cryptography protecting client assets, responding to rumors of an AI-driven breakthrough.",
+  "detected_at": "2026-11-29T07:14-05:00",
+  "active_since": "2026-11-29T07:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.4,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://exchange.news/news/coinbase-ai-cryptography-client-assets-safe-no-practical-break-pq-corekms/"
+  ],
+  "source_names": [
+   "exchange.news"
+  ],
+  "sources": [
+   {
+    "url": "https://exchange.news/news/coinbase-ai-cryptography-client-assets-safe-no-practical-break-pq-corekms/",
+    "name": "exchange.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://exchange.news/news/coinbase-ai-cryptography-client-assets-safe-no-practical-break-pq-corekms/",
+    "name": "exchange.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "exchange.news",
+     "url": "https://exchange.news/news/coinbase-ai-cryptography-client-assets-safe-no-practical-break-pq-corekms/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Reassurance statement, no incident; related to earlier AI security-fear coverage. Not verified this run."
+  ],
+  "market_significance": "low",
+  "trigger": "web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261129_f95c5d",
+  "headline": "Atoshi halts its bridge and urges a trading pause after 201 million ATOS tokens are stolen",
+  "summary": "Atoshi froze its bridge and asked exchanges to halt ATOS trading after about 201 million ATOS tokens were taken in a bridge exploit; dollar loss not confirmed.",
+  "detected_at": "2026-11-29T07:14-05:00",
+  "active_since": "2026-11-29T07:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.4,
+  "assets": [
+   "ATOS"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/atoshi-bridge-exploit-201-million-atos/",
+   "https://thecurrencyanalytics.com/altcoins/atoshi-freezes-bridge-after-201m-atos-tokens-vanish-311324"
+  ],
+  "source_names": [
+   "crypto.news",
+   "The Currency Analytics"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/atoshi-bridge-exploit-201-million-atos/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://thecurrencyanalytics.com/altcoins/atoshi-freezes-bridge-after-201m-atos-tokens-vanish-311324",
+    "name": "The Currency Analytics",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/atoshi-bridge-exploit-201-million-atos/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://thecurrencyanalytics.com/altcoins/atoshi-freezes-bridge-after-201m-atos-tokens-vanish-311324",
+    "name": "The Currency Analytics",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/atoshi-bridge-exploit-201-million-atos/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Currency Analytics",
+     "url": "https://thecurrencyanalytics.com/altcoins/atoshi-freezes-bridge-after-201m-atos-tokens-vanish-311324",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small-cap token bridge theft with no confirmed USD loss; not verified this run."
+  ],
+  "market_significance": "low",
+  "trigger": "web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
