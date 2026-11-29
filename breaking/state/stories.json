@@ -82325,7 +82325,9 @@
    "https://www.coindesk.com/latest-crypto-news",
    "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/",
    "https://www.coindesk.com/price/solana",
-   "https://www.cryptotimes.io/2026/11/28/bitcoin-price-slips-below-60k-as-411m-crypto-liquidations-hit-long-traders/"
+   "https://www.cryptotimes.io/2026/11/28/bitcoin-price-slips-below-60k-as-411m-crypto-liquidations-hit-long-traders/",
+   "https://cryptonews.net/news/bitcoin/33822196/",
+   "https://www.tokenpost.com/news/investing/64092"
   ],
   "source_names": [
    "The Block",
@@ -82339,7 +82341,9 @@
    "CoinDesk",
    "Eurasia Business News",
    "CoinDesk price page",
-   "The Crypto Times"
+   "The Crypto Times",
+   "cryptonews.net",
+   "TokenPost"
   ],
   "sources": [
    {
@@ -82422,6 +82426,20 @@
    {
     "url": "https://www.cryptotimes.io/2026/11/28/bitcoin-price-slips-below-60k-as-411m-crypto-liquidations-hit-long-traders/",
     "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/bitcoin/33822196/",
+    "name": "cryptonews.net",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/64092",
+    "name": "TokenPost",
     "kind": "other",
     "checked": false,
     "confirms": true
@@ -82508,6 +82526,20 @@
    {
     "url": "https://www.cryptotimes.io/2026/11/28/bitcoin-price-slips-below-60k-as-411m-crypto-liquidations-hit-long-traders/",
     "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/bitcoin/33822196/",
+    "name": "cryptonews.net",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/64092",
+    "name": "TokenPost",
     "kind": "other",
     "checked": false,
     "confirms": true
@@ -82604,6 +82636,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "cryptonews.net",
+     "url": "https://cryptonews.net/news/bitcoin/33822196/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/64092",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -82696,6 +82742,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-11-28T22:13-05:00",
+    "headline": "Every major crypto is down more than 20% in November as bitcoin hovers near $59,000",
+    "summary": "Bitcoin trades around $59,000 to $59,500 on Saturday, with ether near $1,650; major coins are all down more than 20% for November. Daily moves are small, around 1%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -85270,15 +85325,24 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack"
+   "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
+   "https://crypto.news/cz-says-binance-lost-focus-on-security-before-hack/"
   ],
   "source_names": [
-   "Decrypt"
+   "Decrypt",
+   "crypto.news"
   ],
   "sources": [
    {
     "url": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
     "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/cz-says-binance-lost-focus-on-security-before-hack/",
+    "name": "crypto.news",
     "kind": "secondary",
     "checked": false,
     "confirms": true
@@ -85288,6 +85352,13 @@
    {
     "url": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
     "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/cz-says-binance-lost-focus-on-security-before-hack/",
+    "name": "crypto.news",
     "kind": "secondary",
     "checked": false,
     "confirms": true
@@ -85307,6 +85378,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/cz-says-binance-lost-focus-on-security-before-hack/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -85318,7 +85396,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-11-28T22:13-05:00",
+    "headline": "CZ says Binance lost focus on security before its $6.3 billion hack",
+    "summary": "Binance co-founder Changpeng Zhao said the exchange lost focus on security in the run-up to its multibillion-dollar hack, according to crypto.news. Not independently checked this run.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
