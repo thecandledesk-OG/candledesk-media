@@ -82324,7 +82324,8 @@
    "https://www.coindesk.com/price/bitcoin",
    "https://www.coindesk.com/latest-crypto-news",
    "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/",
-   "https://www.coindesk.com/price/solana"
+   "https://www.coindesk.com/price/solana",
+   "https://www.cryptotimes.io/2026/11/28/bitcoin-price-slips-below-60k-as-411m-crypto-liquidations-hit-long-traders/"
   ],
   "source_names": [
    "The Block",
@@ -82337,7 +82338,8 @@
    "CoinDesk",
    "CoinDesk",
    "Eurasia Business News",
-   "CoinDesk price page"
+   "CoinDesk price page",
+   "The Crypto Times"
   ],
   "sources": [
    {
@@ -82416,6 +82418,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/11/28/bitcoin-price-slips-below-60k-as-411m-crypto-liquidations-hit-long-traders/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -82495,6 +82504,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/11/28/bitcoin-price-slips-below-60k-as-411m-crypto-liquidations-hit-long-traders/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
@@ -82581,6 +82597,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; opened but does not confirm the claim"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/11/28/bitcoin-price-slips-below-60k-as-411m-crypto-liquidations-hit-long-traders/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -82664,6 +82687,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-11-28T19:10-05:00",
+    "headline": "Bitcoin slips below $60,000 as about $411 million in crypto liquidations hit long traders",
+    "summary": "Bitcoin traded near $59,200 to $59,500 on Saturday, down roughly 1% in 24 hours, as liquidations of about $400 million mostly hit long positions. ETH, XRP and SOL were down 1 to 2%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -85589,6 +85621,15 @@
     "level": "NORMAL",
     "sources_added": 2,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-11-28T19:10-05:00",
+    "headline": "WLFI hits a new record low as World Liberty props up a loan on a protocol co-founded by its CTO",
+    "summary": "The Block reports WLFI fell to a record low, with tickers showing it down about 55%, and that the Trump-backed project propped up a loan on a lending protocol co-founded by its CTO.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -85939,6 +85980,148 @@
   ],
   "market_significance": "Daily-show lead.",
   "trigger": "Decrypt news page",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261128_3ef08e",
+  "headline": "FT reports a Russian venture capitalist holds a multibillion-dollar stake in Tether",
+  "summary": "The Financial Times, as reported by The Block, says a Russian venture capitalist is a multibillion-dollar stakeholder in Tether, issuer of USDT.",
+  "detected_at": "2026-11-28T19:10-05:00",
+  "active_since": "2026-11-28T19:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "USDT"
+  ],
+  "event_type": "other",
+  "event_time": "2026-11-28T17:09-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true,
+    "origin": "Financial Times"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true,
+    "origin": "Financial Times"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Ownership report about the largest stablecoin issuer; no operational or market impact reported."
+  ],
+  "market_significance": "Adds to scrutiny of who owns and controls Tether.",
+  "trigger": "The Block latest news, 5:09 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261128_ef57f5",
+  "headline": "Liquid Network hackers move 598.5 BTC after months of dormancy",
+  "summary": "Bitcoin.com News reports wallets tied to the Liquid Network hack moved 598.5 BTC after months without activity.",
+  "detected_at": "2026-11-28T19:10-05:00",
+  "active_since": "2026-11-28T19:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.4,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/"
+  ],
+  "source_names": [
+   "Bitcoin.com News"
+  ],
+  "sources": [
+   {
+    "url": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Movement of old stolen funds, not a new hack."
+  ],
+  "market_significance": "Watchers track whether the coins reach exchanges or mixers.",
+  "trigger": "Web search",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
