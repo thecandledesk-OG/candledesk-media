@@ -86933,5 +86933,75 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261129_43f207",
+  "headline": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+  "summary": "The Block reports YZi Labs, the investment firm backed by Changpeng Zhao, put more money into robotics startups than crypto companies over the past two years.",
+  "detected_at": "2026-11-29T19:09-05:00",
+  "active_since": "2026-11-29T19:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BNB"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-11-29T16:21-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Investment-mix report, no market impact"
+  ],
+  "market_significance": "low",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
