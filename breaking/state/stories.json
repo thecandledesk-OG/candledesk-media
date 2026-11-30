@@ -87003,5 +87003,270 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261130_0da6df",
+  "headline": "Bitcoin heads for its worst month since 2022, shedding about $350 billion in November",
+  "summary": "Bitcoin trades near $59,000 to $60,000 on Nov. 30 and is set for its worst month since the 2022 rout. Fear and Greed index sits at 19, extreme fear. 24h moves are small: BTC about +1%, ETH about +0.5%.",
+  "detected_at": "2026-11-30T07:09-05:00",
+  "active_since": "2026-11-30T07:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 1.1
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.tokenpost.com/news/investing/64948",
+   "https://bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout"
+  ],
+  "source_names": [
+   "TokenPost",
+   "Bloomberg"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tokenpost.com/news/investing/64948",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.tokenpost.com/news/investing/64948",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/64948",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Monthly wrap; 24h moves well below thresholds",
+   "price rule: BTC moved 1.1% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Month-end context for the daily show",
+  "trigger": "Bloomberg headline, TokenPost market update",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261130_646360",
+  "headline": "LayerZero is building a hash-based prover as a second post-quantum security path",
+  "summary": "The Block reports LayerZero is developing a hash-based prover to add a second post-quantum path, as worries about cryptographic breaks circulate.",
+  "detected_at": "2026-11-30T07:09-05:00",
+  "active_since": "2026-11-30T07:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "ZRO"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-11-30T04:28-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: In development, not live"
+  ],
+  "market_significance": "Fits the quantum and AI cryptography theme",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261130_3a30ce",
+  "headline": "MSCI removes Strategy and Metaplanet from its indexes at the Nov. 30 close",
+  "summary": "Per KuCoin's daily report, MSCI drops Strategy and Metaplanet from its indexes at today's close, which can force passive fund selling of the shares.",
+  "detected_at": "2026-11-30T07:09-05:00",
+  "active_since": "2026-11-30T07:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026"
+  ],
+  "source_names": [
+   "KuCoin News"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Previously announced index change; only one aggregator source checked"
+  ],
+  "market_significance": "Bitcoin treasury companies under pressure",
+  "trigger": "KuCoin daily report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-11-30T07:09-05:00",
+    "headline": "Malaysia's first spot bitcoin ETF is set to start trading Dec. 2",
+    "summary": "Per KuCoin's daily report, Malaysia's first spot bitcoin ETF begins trading on Dec. 2.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-30T07:09-05:00",
+    "headline": "Brazil's B3 and six financial institutions launch Open BRL, a real-backed stablecoin",
+    "summary": "Per KuCoin's daily report, Brazil's exchange operator B3 and six institutions launched a stablecoin backed by the Brazilian real.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-30T07:09-05:00",
+    "headline": "Sky co-founder says talks to sell SKY tokens to institutions to repay stUSDS debt are nearly done; SKY up about 13%",
+    "summary": "Per KuCoin's daily report, Rune said talks to sell SKY to institutional investors to repay stUSDS debt are nearing completion, and SKY rose about 13% in 24 hours.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
  }
 ]
