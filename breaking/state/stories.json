@@ -86692,10 +86692,16 @@
   "emergency": false,
   "source_urls": [
    "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-   "https://www.tokenpost.com/news/investing/64515"
+   "https://www.tokenpost.com/news/investing/64515",
+   "https://www.theblock.co/latest-crypto-news",
+   "https://decrypt.co/news",
+   "https://www.tokenpost.com/news/investing/65098"
   ],
   "source_names": [
    "Investing.com",
+   "TokenPost",
+   "The Block",
+   "Decrypt",
    "TokenPost"
   ],
   "sources": [
@@ -86711,6 +86717,27 @@
     "name": "TokenPost",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/latest-crypto-news",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/news",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/65098",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -86728,15 +86755,36 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/latest-crypto-news",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/news",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/65098",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "Investing.com",
@@ -86748,6 +86796,27 @@
     {
      "name": "TokenPost",
      "url": "https://www.tokenpost.com/news/investing/64515",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/latest-crypto-news",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/news",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/65098",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -86789,6 +86858,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-30T10:10-05:00",
+    "headline": "Bitcoin trades near $59,300 to $60,000 with small daily moves as extreme fear persists on the last day of November",
+    "summary": "BTC, ETH, XRP and SOL all moved less than about 2.5% over 24 hours. Bitcoin sits around $59,300 to $60,300; ether near $1,650; SOL near $71.50; XRP near $0.94. Sentiment indexes remain in extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -87026,11 +87104,15 @@
   "emergency": false,
   "source_urls": [
    "https://www.tokenpost.com/news/investing/64948",
-   "https://bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout"
+   "https://bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+   "https://news.bitcoin.com/featured/trump-media-883m-debt-deadline-puts-bitcoin-holdings-focus/"
   ],
   "source_names": [
    "TokenPost",
-   "Bloomberg"
+   "Bloomberg",
+   "KuCoin",
+   "Bitcoin.com"
   ],
   "sources": [
    {
@@ -87045,6 +87127,20 @@
     "name": "Bloomberg",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/featured/trump-media-883m-debt-deadline-puts-bitcoin-holdings-focus/",
+    "name": "Bitcoin.com",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -87061,6 +87157,20 @@
     "name": "Bloomberg",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/featured/trump-media-883m-debt-deadline-puts-bitcoin-holdings-focus/",
+    "name": "Bitcoin.com",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -87085,6 +87195,20 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin.com",
+     "url": "https://news.bitcoin.com/featured/trump-media-883m-debt-deadline-puts-bitcoin-holdings-focus/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -87095,9 +87219,55 @@
   "market_significance": "Month-end context for the daily show",
   "trigger": "Bloomberg headline, TokenPost market update",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-11-30T10:08-05:00",
+    "headline": "Bitcoin is back near $60,000 while fear stays extreme",
+    "summary": "Here's what moved the chain today. Bitcoin is back near sixty thousand dollars.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-30T10:08-05:00",
+    "headline": "Crypto Fear and Greed index rises from 11 to 19 overnight",
+    "summary": "Green candles only! Fear and Greed jumped from eleven to nineteen overnight!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-30T10:08-05:00",
+    "headline": "Galaxy says the bitcoin bear market is not over, watching a daily close under $58,525",
+    "summary": "Check the yields first. Galaxy says this bear market is definitely not over.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-30T10:08-05:00",
+    "headline": "Trump Media noteholders can demand $883.5 million on Nov. 30; company holds 15,649 BTC",
+    "summary": "Psst... Trump Media noteholders can demand eight hundred eighty-three million dollars today.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-30T10:08-05:00",
+    "headline": "Coinbase says client assets are safe after rumors an AI broke encryption",
+    "summary": "Wildcard: rumors an AI broke encryption spooked crypto. Coinbase says client assets are safe.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
