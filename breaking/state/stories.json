@@ -85599,7 +85599,8 @@
    "https://www.tokenpost.com/news/investing/64051",
    "https://x.com/Cointelegraph/status/2126550720837042643",
    "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-   "https://gazewire.com/economy/fintech-and-crypto/wlfi-token-plunges-to-record-low-amid-treasury-loan-defense"
+   "https://gazewire.com/economy/fintech-and-crypto/wlfi-token-plunges-to-record-low-amid-treasury-loan-defense",
+   "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119"
   ],
   "source_names": [
    "CoinDesk",
@@ -85608,7 +85609,8 @@
    "TokenPost",
    "Cointelegraph on X",
    "The Block",
-   "GazeWire (rewrite of The Block)"
+   "GazeWire (rewrite of The Block)",
+   "The Block"
   ],
   "sources": [
    {
@@ -85660,6 +85662,13 @@
     "checked": true,
     "confirms": true,
     "origin": "The Block"
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -85712,6 +85721,13 @@
     "checked": true,
     "confirms": true,
     "origin": "The Block"
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
@@ -85770,6 +85786,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -85809,6 +85832,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-11-30T16:08-05:00",
+    "headline": "TD Cowen expects Democrats to investigate World Liberty Financial after the WLFI token plunge",
+    "summary": "Analysts at TD Cowen say Democrats are likely to push for an investigation of World Liberty Financial after last week's WLFI collapse, which could complicate Clarity Act talks.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -87783,6 +87815,79 @@
    "AI proposed NORMAL: Commentary easing earlier rumors; no change to networks"
   ],
   "market_significance": "Follow-up to the AI-cryptography scare that weighed on sentiment",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261130_d36d16",
+  "headline": "Crypto mining and AI-linked stocks rally as bitcoin trades below $60,000",
+  "summary": "Bitcoin miners with AI data-center businesses rose on Monday while bitcoin stayed under $60,000, down about 2% on the day, closing its worst month since 2022.",
+  "detected_at": "2026-11-30T16:08-05:00",
+  "active_since": "2026-11-30T16:08-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-11-30T14:30-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -2.2
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine equity and price move; BTC 24h move about -2%, far below thresholds.",
+   "price rule: BTC moved 2.2% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Shows miners leaning on AI demand while BTC is weak.",
   "trigger": "The Block latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
