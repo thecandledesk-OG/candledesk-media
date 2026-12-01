@@ -85600,7 +85600,8 @@
    "https://x.com/Cointelegraph/status/2126550720837042643",
    "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
    "https://gazewire.com/economy/fintech-and-crypto/wlfi-token-plunges-to-record-low-amid-treasury-loan-defense",
-   "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119"
+   "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+   "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
   ],
   "source_names": [
    "CoinDesk",
@@ -85610,6 +85611,7 @@
    "Cointelegraph on X",
    "The Block",
    "GazeWire (rewrite of The Block)",
+   "The Block",
    "The Block"
   ],
   "sources": [
@@ -85669,6 +85671,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -85724,6 +85733,13 @@
    },
    {
     "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
     "name": "The Block",
     "kind": "secondary",
     "checked": true,
@@ -85793,6 +85809,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -85850,6 +85873,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-01T16:14-05:00",
+    "headline": "World Liberty Financial clears its WLFI-backed Dolomite loan and WLFI rebounds about 33%",
+    "summary": "World Liberty repaid the remaining debt on its WLFI-collateralized Dolomite loan and withdrew all WLFI collateral, saying it won't use WLFI as collateral again. WLFI rose over 33% but is still down over 94% since its debut.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -88081,9 +88113,11 @@
   "emergency": false,
   "source_urls": [
    "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
-   "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
+   "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+   "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317"
   ],
   "source_names": [
+   "The Block",
    "The Block",
    "The Block"
   ],
@@ -88101,6 +88135,13 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -88117,15 +88158,22 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "The Block",
@@ -88140,6 +88188,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -88156,6 +88211,15 @@
     "at": "2026-12-01T10:10-05:00",
     "headline": "Anthropic releases its lattice cryptography research and says it poses no practical threat today",
     "summary": "Anthropic published the lattice cryptography result that fueled rumors; it says the findings pose no practical threat today, per The Block.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T16:14-05:00",
+    "headline": "Anthropic releases lattice cryptography research; Coinbase and Bitget say it poses no practical threat to Bitcoin or Ethereum",
+    "summary": "Anthropic published four Claude-based papers on quantum algorithms that challenge some assumptions behind lattice-based post-quantum cryptography. Coinbase said it is not a practical break and does not affect Bitcoin's or Ethereum's current signatures.",
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 1,
@@ -88269,7 +88333,9 @@
    "https://www.chaincatcher.com/en/article/2309291",
    "https://forum.cosmos.network/t/neutron-governance-attack-cosmos-hub-response-and-recovery-update/17369",
    "https://cryptoslate.com/cosmos-restarted-to-seize-2-2-million-in-stolen-atom-but-169000-tokens-still-escaped/",
-   "https://cryptobriefing.com/cosmos-hub-restarts-25-hour-halt-stolen-tokens/"
+   "https://cryptobriefing.com/cosmos-hub-restarts-25-hour-halt-stolen-tokens/",
+   "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-after-delay",
+   "https://coinalertnews.com/news/2026/12/01/cosmos-hub-security-patch-halt"
   ],
   "source_names": [
    "Cointelegraph",
@@ -88285,7 +88351,9 @@
    "ChainCatcher",
    "Cosmos Hub Forum",
    "CryptoSlate",
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "KuCoin News (ChainCatcher)",
+   "CoinAlertNews"
   ],
   "sources": [
    {
@@ -88384,6 +88452,20 @@
     "name": "Crypto Briefing",
     "kind": "other",
     "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-after-delay",
+    "name": "KuCoin News (ChainCatcher)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinalertnews.com/news/2026/12/01/cosmos-hub-security-patch-halt",
+    "name": "CoinAlertNews",
+    "kind": "other",
+    "checked": true,
     "confirms": false
    }
   ],
@@ -88484,6 +88566,20 @@
     "name": "Crypto Briefing",
     "kind": "other",
     "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-after-delay",
+    "name": "KuCoin News (ChainCatcher)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinalertnews.com/news/2026/12/01/cosmos-hub-security-patch-halt",
+    "name": "CoinAlertNews",
+    "kind": "other",
+    "checked": true,
     "confirms": false
    }
   ],
@@ -88592,6 +88688,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin News (ChainCatcher)",
+     "url": "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-after-delay",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinAlertNews",
+     "url": "https://coinalertnews.com/news/2026/12/01/cosmos-hub-security-patch-halt",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -88629,6 +88739,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 3,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T16:14-05:00",
+    "headline": "Cosmos Hub resumes block production after a roughly 12-hour emergency halt to patch a vulnerability",
+    "summary": "Cosmos Hub stopped after block 34,125,530 at 22:51 UTC Nov 30 so validators could install emergency patch Gaia v29.2.0. ChainCatcher reports blocks resumed at height 34,125,532 around 11:05 UTC Dec 1. The team says the flaw was not exploited and funds are safe.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -89690,6 +89809,406 @@
   ],
   "market_significance": "Context for the daily show.",
   "trigger": "Search results 1 PM ET Dec 1.",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_47461f",
+  "headline": "Binance dusts more than 23,000 bitcoin addresses with court orders tied to its $6.4 billion hack",
+  "summary": "Binance sent small bitcoin amounts carrying legal notices to over 23,000 addresses linked to its October hack, holding about 21,543 BTC. The notices point to Abu Dhabi Global Market Courts freeze and surrender orders from Nov. 18.",
+  "detected_at": "2026-12-01T16:14-05:00",
+  "active_since": "2026-12-01T16:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "BNB"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-01T13:48-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+   "https://public.bnbstatic.com/static/pdf/Combined_Service_Orders_and_Claim.pdf"
+  ],
+  "source_names": [
+   "The Block",
+   "Court orders (Binance-hosted)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://public.bnbstatic.com/static/pdf/Combined_Service_Orders_and_Claim.pdf",
+    "name": "Court orders (Binance-hosted)",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://public.bnbstatic.com/static/pdf/Combined_Service_Orders_and_Claim.pdf",
+    "name": "Court orders (Binance-hosted)",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Court orders (Binance-hosted)",
+     "url": "https://public.bnbstatic.com/static/pdf/Combined_Service_Orders_and_Claim.pdf",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Legal follow-up on an earlier hack; no market-moving effect."
+  ],
+  "market_significance": "Unusual on-chain legal service tactic.",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_27456d",
+  "headline": "Senate Banking Committee advances SEC nominees Kristin Johnson and Steven Levine 24-0",
+  "summary": "The committee voted 24-0 to send the two SEC nominees to the full Senate. A day earlier the Senate Agriculture Committee advanced CFTC nominees Nathan Anonick and Matthew Rowland 23-0.",
+  "detected_at": "2026-12-01T16:14-05:00",
+  "active_since": "2026-12-01T16:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-01T15:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Procedural committee vote; full Senate vote still needed."
+  ],
+  "market_significance": "Shapes who regulates crypto at the SEC.",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_16169a",
+  "headline": "CFTC names Goldman, CME, Coinbase, Circle and Kalshi among participants for its Dec. 15 roundtable on 24/7 derivatives trading",
+  "summary": "The CFTC released the participant list for a Dec. 15 roundtable on round-the-clock U.S. derivatives trading, covering asset classes, clearing risk including stablecoins and tokenization, and weekend market structure.",
+  "detected_at": "2026-12-01T16:14-05:00",
+  "active_since": "2026-12-01T16:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-01T14:06-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://coingape.com/cftc-names-wall-street-and-crypto-giants-for-dec-15-talks-on-24-7-us-derivatives-trading/",
+   "https://www.cftc.gov/PressRoom/PressReleases/9332-26"
+  ],
+  "source_names": [
+   "CoinGape",
+   "CFTC press release"
+  ],
+  "sources": [
+   {
+    "url": "https://coingape.com/cftc-names-wall-street-and-crypto-giants-for-dec-15-talks-on-24-7-us-derivatives-trading/",
+    "name": "CoinGape",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26",
+    "name": "CFTC press release",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coingape.com/cftc-names-wall-street-and-crypto-giants-for-dec-15-talks-on-24-7-us-derivatives-trading/",
+    "name": "CoinGape",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26",
+    "name": "CFTC press release",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinGape",
+     "url": "https://coingape.com/cftc-names-wall-street-and-crypto-giants-for-dec-15-talks-on-24-7-us-derivatives-trading/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CFTC press release",
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Announcement of a discussion, not a rule."
+  ],
+  "market_significance": "Step toward 24/7 trading in U.S. derivatives.",
+  "trigger": "web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_69ed6d",
+  "headline": "Uphold acquires Germany's DLT Finance to expand tokenized securities in Europe",
+  "summary": "Uphold is buying German firm DLT Finance to grow its tokenized securities business in Europe.",
+  "detected_at": "2026-12-01T16:14-05:00",
+  "active_since": "2026-12-01T16:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small acquisition."
+  ],
+  "market_significance": "Minor.",
+  "trigger": "web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_f29a54",
+  "headline": "Krystal reports about $310,000 drained from Ethereum automation positions and pledges full refunds",
+  "summary": "DeFi platform Krystal says an attacker drained about $310,000 from Ethereum automation positions; it pledged to fully refund affected users.",
+  "detected_at": "2026-12-01T16:14-05:00",
+  "active_since": "2026-12-01T16:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 310000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptotimes.io/2026/12/01/krystal-hack-attacker-drains-310k-from-ethereum-automation-positions-full-refund-pledged/"
+  ],
+  "source_names": [
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/01/krystal-hack-attacker-drains-310k-from-ethereum-automation-positions-full-refund-pledged/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/01/krystal-hack-attacker-drains-310k-from-ethereum-automation-positions-full-refund-pledged/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/01/krystal-hack-attacker-drains-310k-from-ethereum-automation-positions-full-refund-pledged/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small loss, below hack thresholds.",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Minor.",
+  "trigger": "web search",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
