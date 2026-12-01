@@ -88266,7 +88266,10 @@
    "https://github.com/cosmos/gaia/releases/tag/v29.2.0",
    "https://panews.io/articles/01a23155-fb12-7006-8319-3ffb0cbf360f",
    "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-5-minutes-later-than-scheduled",
-   "https://www.chaincatcher.com/en/article/2309291"
+   "https://www.chaincatcher.com/en/article/2309291",
+   "https://forum.cosmos.network/t/neutron-governance-attack-cosmos-hub-response-and-recovery-update/17369",
+   "https://cryptoslate.com/cosmos-restarted-to-seize-2-2-million-in-stolen-atom-but-169000-tokens-still-escaped/",
+   "https://cryptobriefing.com/cosmos-hub-restarts-25-hour-halt-stolen-tokens/"
   ],
   "source_names": [
    "Cointelegraph",
@@ -88279,7 +88282,10 @@
    "Cosmos Gaia GitHub release v29.2.0",
    "PANews",
    "KuCoin News",
-   "ChainCatcher"
+   "ChainCatcher",
+   "Cosmos Hub Forum",
+   "CryptoSlate",
+   "Crypto Briefing"
   ],
   "sources": [
    {
@@ -88358,6 +88364,27 @@
     "kind": "other",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://forum.cosmos.network/t/neutron-governance-attack-cosmos-hub-response-and-recovery-update/17369",
+    "name": "Cosmos Hub Forum",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cryptoslate.com/cosmos-restarted-to-seize-2-2-million-in-stolen-atom-but-169000-tokens-still-escaped/",
+    "name": "CryptoSlate",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cryptobriefing.com/cosmos-hub-restarts-25-hour-halt-stolen-tokens/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -88437,6 +88464,27 @@
     "kind": "other",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://forum.cosmos.network/t/neutron-governance-attack-cosmos-hub-response-and-recovery-update/17369",
+    "name": "Cosmos Hub Forum",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cryptoslate.com/cosmos-restarted-to-seize-2-2-million-in-stolen-atom-but-169000-tokens-still-escaped/",
+    "name": "CryptoSlate",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cryptobriefing.com/cosmos-hub-restarts-25-hour-halt-stolen-tokens/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -88523,6 +88571,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cosmos Hub Forum",
+     "url": "https://forum.cosmos.network/t/neutron-governance-attack-cosmos-hub-response-and-recovery-update/17369",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoSlate",
+     "url": "https://cryptoslate.com/cosmos-restarted-to-seize-2-2-million-in-stolen-atom-but-169000-tokens-still-escaped/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/cosmos-hub-restarts-25-hour-halt-stolen-tokens/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -88551,6 +88620,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T13:13-05:00",
+    "headline": "Cosmos Hub restarts after a roughly 25-hour halt and seizes about $2.2 million in ATOM stolen in a Neutron governance attack, while about 169,000 ATOM escaped",
+    "summary": "Cosmos Hub validators restarted the chain after a halt of about 25 hours tied to a governance attack on Neutron. Reports say about 1.23 million stolen ATOM were intercepted and are held pending a Hub governance vote on refunds, while about 169,000 ATOM left the attacker's reach.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 3,
     "verification": "UNVERIFIED"
    }
   ],
@@ -89495,6 +89573,123 @@
   ],
   "market_significance": "Prediction market policy",
   "trigger": "The Block / Decrypt",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_a0c384",
+  "headline": "Bitcoin climbs back above $60,000 after record $6.2 billion in November spot ETF outflows",
+  "summary": "Bitcoin rebounded to around $60,000 to $61,000 on Dec. 1 after a record month of spot bitcoin ETF outflows, about $6.2 billion, with BlackRock's fund accounting for about $5.24 billion, according to crypto media reports.",
+  "detected_at": "2026-12-01T13:13-05:00",
+  "active_since": "2026-12-01T13:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows",
+   "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows",
+   "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/"
+  ],
+  "source_names": [
+   "crypto.news",
+   "Bitcoin.com News",
+   "CryptoSlate"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/",
+    "name": "CryptoSlate",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/",
+    "name": "CryptoSlate",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoSlate",
+     "url": "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small rebound well below move thresholds; ETF outflow total updated."
+  ],
+  "market_significance": "Context for the daily show.",
+  "trigger": "Search results 1 PM ET Dec 1.",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
