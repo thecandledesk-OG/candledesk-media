@@ -86933,12 +86933,14 @@
   "source_urls": [
    "https://phemex.com/news/article/phemex-crypto-market-daily-btc-slips-below-60k-as-fed-hike-odds-hit-95-trump-media-debt-looms-nov-29-105097",
    "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
-   "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes"
+   "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes",
+   "https://crypto.news/trump-media-plans-bitcoin-sales-after-securing-450m-btc-backed-financing/"
   ],
   "source_names": [
    "Phemex News",
    "The Block",
-   "The Defiant"
+   "The Defiant",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -86959,6 +86961,13 @@
     "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes",
     "name": "The Defiant",
     "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/trump-media-plans-bitcoin-sales-after-securing-450m-btc-backed-financing/",
+    "name": "crypto.news",
+    "kind": "other",
     "checked": false,
     "confirms": true
    }
@@ -86982,6 +86991,13 @@
     "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes",
     "name": "The Defiant",
     "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/trump-media-plans-bitcoin-sales-after-securing-450m-btc-backed-financing/",
+    "name": "crypto.news",
+    "kind": "other",
     "checked": false,
     "confirms": true
    }
@@ -87014,6 +87030,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/trump-media-plans-bitcoin-sales-after-securing-450m-btc-backed-financing/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -87033,6 +87056,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T07:15-05:00",
+    "headline": "Trump Media plans bitcoin sales after securing $450 million in BTC-backed financing",
+    "summary": "Crypto.news reports Trump Media lined up $450 million of bitcoin-backed financing and plans to sell some bitcoin, after its $883.5 million convertible note came due Nov. 30.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -88068,12 +88100,24 @@
   "source_urls": [
    "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
    "https://www.kucoin.com/news/flash/cosmos-hub-validators-pause-block-production-to-fix-security-vulnerability",
-   "https://finscans.com/news/2026/12/01/cosmos-hub-halts-block-production-at-34125530-to-patch"
+   "https://finscans.com/news/2026/12/01/cosmos-hub-halts-block-production-at-34125530-to-patch",
+   "https://crypto.news/cosmos-hub-emergency-security-patch-december-1-restart/",
+   "https://blockonomi.com/cosmos-hub-halts-chain-for-emergency-patch-says-user-funds-are-safe",
+   "https://www.coininsider.org/news/cosmos-hub-security-halt-atom-transfers-coinbase-kraken/",
+   "https://www.spendnode.io/blog/cosmos-hub-halts-for-security-patch-targets-11-00-utc-restart/",
+   "https://github.com/cosmos/gaia/releases/tag/v29.2.0",
+   "https://panews.io/articles/01a23155-fb12-7006-8319-3ffb0cbf360f"
   ],
   "source_names": [
    "Cointelegraph",
    "KuCoin News",
-   "FinScans"
+   "FinScans",
+   "crypto.news",
+   "Blockonomi",
+   "CoinInsider",
+   "SpendNode",
+   "Cosmos Gaia GitHub release v29.2.0",
+   "PANews"
   ],
   "sources": [
    {
@@ -88093,6 +88137,48 @@
    {
     "url": "https://finscans.com/news/2026/12/01/cosmos-hub-halts-block-production-at-34125530-to-patch",
     "name": "FinScans",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/cosmos-hub-emergency-security-patch-december-1-restart/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://blockonomi.com/cosmos-hub-halts-chain-for-emergency-patch-says-user-funds-are-safe",
+    "name": "Blockonomi",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coininsider.org/news/cosmos-hub-security-halt-atom-transfers-coinbase-kraken/",
+    "name": "CoinInsider",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.spendnode.io/blog/cosmos-hub-halts-for-security-patch-targets-11-00-utc-restart/",
+    "name": "SpendNode",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://github.com/cosmos/gaia/releases/tag/v29.2.0",
+    "name": "Cosmos Gaia GitHub release v29.2.0",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a23155-fb12-7006-8319-3ffb0cbf360f",
+    "name": "PANews",
     "kind": "other",
     "checked": false,
     "confirms": true
@@ -88116,6 +88202,48 @@
    {
     "url": "https://finscans.com/news/2026/12/01/cosmos-hub-halts-block-production-at-34125530-to-patch",
     "name": "FinScans",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/cosmos-hub-emergency-security-patch-december-1-restart/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://blockonomi.com/cosmos-hub-halts-chain-for-emergency-patch-says-user-funds-are-safe",
+    "name": "Blockonomi",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coininsider.org/news/cosmos-hub-security-halt-atom-transfers-coinbase-kraken/",
+    "name": "CoinInsider",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.spendnode.io/blog/cosmos-hub-halts-for-security-patch-targets-11-00-utc-restart/",
+    "name": "SpendNode",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://github.com/cosmos/gaia/releases/tag/v29.2.0",
+    "name": "Cosmos Gaia GitHub release v29.2.0",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a23155-fb12-7006-8319-3ffb0cbf360f",
+    "name": "PANews",
     "kind": "other",
     "checked": false,
     "confirms": true
@@ -88149,6 +88277,48 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/cosmos-hub-emergency-security-patch-december-1-restart/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Blockonomi",
+     "url": "https://blockonomi.com/cosmos-hub-halts-chain-for-emergency-patch-says-user-funds-are-safe",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinInsider",
+     "url": "https://www.coininsider.org/news/cosmos-hub-security-halt-atom-transfers-coinbase-kraken/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "SpendNode",
+     "url": "https://www.spendnode.io/blog/cosmos-hub-halts-for-security-patch-targets-11-00-utc-restart/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cosmos Gaia GitHub release v29.2.0",
+     "url": "https://github.com/cosmos/gaia/releases/tag/v29.2.0",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "PANews",
+     "url": "https://panews.io/articles/01a23155-fb12-7006-8319-3ffb0cbf360f",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -88158,9 +88328,474 @@
   "market_significance": "Chain halts for security patches affect ATOM transfers, staking and IBC flows across Cosmos.",
   "trigger": "Search results (Cointelegraph headline, aggregators) dated 2026-12-01",
   "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "publication_status": "HUMAN_REVIEW",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-01T07:15-05:00",
+    "headline": "Cosmos Hub validators halt block production to patch a security vulnerability",
+    "summary": "Cosmos Hub stopped at block 34,125,530 around 22:51 UTC Nov. 30. Gaia v29.2.0 emergency patch released Dec. 1, restart targeted for 11:00 UTC Dec. 1 with 67% of voting power. The Hub says funds are safe and the flaw was not exploited. Coinbase suspended ATOM transfers, Gemini paused deposits and withdrawals. A PANews headline says blocks resumed around 11:05 UTC; restart not confirmed by a credible source opened this run.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 6,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_10b3d1",
+  "headline": "Ripple unlocks the final 1 billion XRP escrow release of 2026",
+  "summary": "Ripple's monthly escrow release of 1 billion XRP for December, the last of 2026, as XRP trades just under one dollar.",
+  "detected_at": "2026-12-01T07:15-05:00",
+  "active_since": "2026-12-01T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "XRP"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/ripple-unlocks-final-1-billion-xrp-of-2026-as-price-eyes-recovery-above-1/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/ripple-unlocks-final-1-billion-xrp-of-2026-as-price-eyes-recovery-above-1/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/ripple-unlocks-final-1-billion-xrp-of-2026-as-price-eyes-recovery-above-1/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/ripple-unlocks-final-1-billion-xrp-of-2026-as-price-eyes-recovery-above-1/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine monthly escrow unlock."
+  ],
+  "market_significance": "Supply event XRP holders track monthly.",
+  "trigger": "crypto.news homepage",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_6d75ba",
+  "headline": "Russia's Sberbank completes its first pilot bitcoin and ether trades",
+  "summary": "Russia's largest bank says it completed pilot BTC and ETH trades and added a crypto wallet to its mobile app.",
+  "detected_at": "2026-12-01T07:15-05:00",
+  "active_since": "2026-12-01T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/russias-sberbank-completes-first-pilot-bitcoin-and-ethereum-trades/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/russias-sberbank-completes-first-pilot-bitcoin-and-ethereum-trades/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/russias-sberbank-completes-first-pilot-bitcoin-and-ethereum-trades/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/russias-sberbank-completes-first-pilot-bitcoin-and-ethereum-trades/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Pilot only; not opened."
+  ],
+  "market_significance": "Large bank adoption step in Russia.",
+  "trigger": "crypto.news homepage",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_6d1cd4",
+  "headline": "Circle partners with Luno to expand USDC across South Africa, Nigeria and Kenya",
+  "summary": "Circle and exchange Luno announce a partnership to grow USDC use in three African markets.",
+  "detected_at": "2026-12-01T07:15-05:00",
+  "active_since": "2026-12-01T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "USDC"
+  ],
+  "event_type": "partnership",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/circle-luno-usdc-stablecoin-payments-africa/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/circle-luno-usdc-stablecoin-payments-africa/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/circle-luno-usdc-stablecoin-payments-africa/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/circle-luno-usdc-stablecoin-payments-africa/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Regional partnership; not opened."
+  ],
+  "market_significance": "Stablecoin distribution in Africa.",
+  "trigger": "crypto.news homepage",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_2f242c",
+  "headline": "Zilliqa begins migrating ZIL to Ethereum, with a final layer-1 hard fork expected Dec. 18",
+  "summary": "Zilliqa started moving ZIL to Ethereum; its last hard fork as a layer 1 is planned for Dec. 18.",
+  "detected_at": "2026-12-01T07:15-05:00",
+  "active_since": "2026-12-01T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "ZIL"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/zilliqa-zil-ethereum-migration-december-hard-fork/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/zilliqa-zil-ethereum-migration-december-hard-fork/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/zilliqa-zil-ethereum-migration-december-hard-fork/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/zilliqa-zil-ethereum-migration-december-hard-fork/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Smaller asset; hard fork not yet happened."
+  ],
+  "market_significance": "A layer 1 winding down into Ethereum.",
+  "trigger": "crypto.news homepage",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_e7b677",
+  "headline": "Bybit leaves USDe out of its latest proof-of-reserves report as user bitcoin holdings rise",
+  "summary": "Bybit's newest proof-of-reserves report omits USDe data while user BTC holdings rose about 13.6%.",
+  "detected_at": "2026-12-01T07:15-05:00",
+  "active_since": "2026-12-01T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.45,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/bybit-omits-usde-reserves-bitcoin-holdings-rise/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/bybit-omits-usde-reserves-bitcoin-holdings-rise/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/bybit-omits-usde-reserves-bitcoin-holdings-rise/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bybit-omits-usde-reserves-bitcoin-holdings-rise/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Reporting detail; not opened."
+  ],
+  "market_significance": "Exchange transparency.",
+  "trigger": "crypto.news homepage",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_84a9e0",
+  "headline": "Crypto hack losses reach $8.7 billion in 2026, more than estimated on-chain revenue",
+  "summary": "A tally puts 2026 hack losses at $8.7 billion, above the estimated $5.6 billion in annual on-chain revenue; the Binance hack alone is over $6 billion.",
+  "detected_at": "2026-12-01T07:15-05:00",
+  "active_since": "2026-12-01T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://gokhshtein.com/news/2026-12-01-crypto-hack-losses-hit-87b-in-2026-outpacing-annual-on",
+   "https://crypto.news/"
+  ],
+  "source_names": [
+   "Gokhshtein",
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://gokhshtein.com/news/2026-12-01-crypto-hack-losses-hit-87b-in-2026-outpacing-annual-on",
+    "name": "Gokhshtein",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://gokhshtein.com/news/2026-12-01-crypto-hack-losses-hit-87b-in-2026-outpacing-annual-on",
+    "name": "Gokhshtein",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Gokhshtein",
+     "url": "https://gokhshtein.com/news/2026-12-01-crypto-hack-losses-hit-87b-in-2026-outpacing-annual-on",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Aggregate statistic, no new incident."
+  ],
+  "market_significance": "Year-end security context.",
+  "trigger": "web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-01T07:15-05:00",
+    "headline": "Bitcoin, ether, XRP and solana trade in a narrow range as bitcoin holds near $60,000",
+    "summary": "BTC around $60,400-$61,000, ETH about $1,700, SOL about $70-73, XRP about $0.92-0.96; 24h moves within roughly 3% either way on the pages read.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
