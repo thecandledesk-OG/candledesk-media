@@ -85842,6 +85842,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-11-30T19:09-05:00",
+    "headline": "TD Cowen expects Democrats to investigate World Liberty Financial after the WLFI token plunge",
+    "summary": "An analyst note from TD Cowen, reported by The Block, says it expects congressional Democrats to probe World Liberty Financial. This is an expectation, not an announced investigation.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -86922,10 +86931,14 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://phemex.com/news/article/phemex-crypto-market-daily-btc-slips-below-60k-as-fed-hike-odds-hit-95-trump-media-debt-looms-nov-29-105097"
+   "https://phemex.com/news/article/phemex-crypto-market-daily-btc-slips-below-60k-as-fed-hike-odds-hit-95-trump-media-debt-looms-nov-29-105097",
+   "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+   "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes"
   ],
   "source_names": [
-   "Phemex News"
+   "Phemex News",
+   "The Block",
+   "The Defiant"
   ],
   "sources": [
    {
@@ -86933,6 +86946,20 @@
     "name": "Phemex News",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes",
+    "name": "The Defiant",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -86943,15 +86970,29 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes",
+    "name": "The Defiant",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "Phemex News",
@@ -86959,6 +87000,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -86970,7 +87025,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-11-30T19:09-05:00",
+    "headline": "Trump Media repays its $883.5 million convertible notes with a $450 million bitcoin-backed loan as WLFI and TRUMP tokens slide",
+    "summary": "Trump Media says it cleared the $883.5 million in convertible notes due Nov. 30 using a bitcoin-backed loan, rather than selling its BTC. WLFI and TRUMP tokens fell on the day.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -87138,13 +87203,15 @@
    "https://www.tokenpost.com/news/investing/64948",
    "https://bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
    "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
-   "https://news.bitcoin.com/featured/trump-media-883m-debt-deadline-puts-bitcoin-holdings-focus/"
+   "https://news.bitcoin.com/featured/trump-media-883m-debt-deadline-puts-bitcoin-holdings-focus/",
+   "https://decrypt.co/news"
   ],
   "source_names": [
    "TokenPost",
    "Bloomberg",
    "KuCoin",
-   "Bitcoin.com"
+   "Bitcoin.com",
+   "Decrypt ticker"
   ],
   "sources": [
    {
@@ -87171,6 +87238,13 @@
    {
     "url": "https://news.bitcoin.com/featured/trump-media-883m-debt-deadline-puts-bitcoin-holdings-focus/",
     "name": "Bitcoin.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/news",
+    "name": "Decrypt ticker",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -87204,15 +87278,22 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/news",
+    "name": "Decrypt ticker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "TokenPost",
@@ -87241,6 +87322,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Decrypt ticker",
+     "url": "https://decrypt.co/news",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -87297,6 +87385,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-30T19:09-05:00",
+    "headline": "Bitcoin ends its worst month since 2022 below $60,000 while ether, XRP and solana post small gains",
+    "summary": "Bitcoin closes November under $60,000; on the day the major coins moved only a few percent, with ether, XRP and solana slightly higher.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
