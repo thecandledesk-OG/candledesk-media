@@ -87488,9 +87488,13 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026"
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+   "https://www.ittimes.com/news/articleView.html?idxno=88259",
+   "https://www.kucoin.com/news/flash/bitcoin-price-falls-below-59-000-as-strategy-exits-msci-indices"
   ],
   "source_names": [
+   "KuCoin News",
+   "IT Times",
    "KuCoin News"
   ],
   "sources": [
@@ -87500,6 +87504,20 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.ittimes.com/news/articleView.html?idxno=88259",
+    "name": "IT Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/bitcoin-price-falls-below-59-000-as-strategy-exits-msci-indices",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -87508,6 +87526,20 @@
     "name": "KuCoin News",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.ittimes.com/news/articleView.html?idxno=88259",
+    "name": "IT Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/bitcoin-price-falls-below-59-000-as-strategy-exits-msci-indices",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -87522,6 +87554,20 @@
     {
      "name": "KuCoin News",
      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "IT Times",
+     "url": "https://www.ittimes.com/news/articleView.html?idxno=88259",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/bitcoin-price-falls-below-59-000-as-strategy-exits-msci-indices",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -87562,6 +87608,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-11-30T22:13-05:00",
+    "headline": "Bitcoin slips about 2% as November closes with Strategy out of MSCI indexes",
+    "summary": "Bitcoin fell about 2% over 24 hours into Dec. 1 and briefly traded below $59,000 after MSCI removed Strategy at the Nov. 30 close.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -87988,6 +88043,122 @@
   "trigger": "The Block latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261130_dd4fdd",
+  "headline": "Cosmos Hub validators halt block production to patch a security vulnerability",
+  "summary": "Reports dated Dec. 1 say Cosmos Hub validators paused the chain at block 34,125,530 to apply a security patch. Restart time and details of the flaw not yet confirmed.",
+  "detected_at": "2026-11-30T22:13-05:00",
+  "active_since": "2026-11-30T22:13-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.55,
+  "assets": [
+   "ATOM"
+  ],
+  "event_type": "outage",
+  "event_time": "2026-12-01T02:00:00Z",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+   "https://www.kucoin.com/news/flash/cosmos-hub-validators-pause-block-production-to-fix-security-vulnerability",
+   "https://finscans.com/news/2026/12/01/cosmos-hub-halts-block-production-at-34125530-to-patch"
+  ],
+  "source_names": [
+   "Cointelegraph",
+   "KuCoin News",
+   "FinScans"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/cosmos-hub-validators-pause-block-production-to-fix-security-vulnerability",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://finscans.com/news/2026/12/01/cosmos-hub-halts-block-production-at-34125530-to-patch",
+    "name": "FinScans",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/cosmos-hub-validators-pause-block-production-to-fix-security-vulnerability",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://finscans.com/news/2026/12/01/cosmos-hub-halts-block-production-at-34125530-to-patch",
+    "name": "FinScans",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/cosmos-hub-validators-pause-block-production-to-fix-security-vulnerability",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "FinScans",
+     "url": "https://finscans.com/news/2026/12/01/cosmos-hub-halts-block-production-at-34125530-to-patch",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Network halt on a large layer-one for a security fix; only search snippets seen this run, pages could not be opened."
+  ],
+  "market_significance": "Chain halts for security patches affect ATOM transfers, staking and IBC flows across Cosmos.",
+  "trigger": "Search results (Cointelegraph headline, aggregators) dated 2026-12-01",
+  "content_created": false,
+  "publication_status": "BLOCKED_UNVERIFIED",
   "related_story_ids": [],
   "updates": [],
   "posts": [],
