@@ -85875,15 +85875,33 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.spendnode.io/blog/bitcoin-whales-add-121-117-btc-as-bear-market-patterns-diverge/"
+   "https://www.spendnode.io/blog/bitcoin-whales-add-121-117-btc-as-bear-market-patterns-diverge/",
+   "https://en.cryptonomist.ch/2026/12/01/solana-price-can-clear-hourly-resistance-daily-december-1-2026/",
+   "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-global-market-cap-at-usd-208-trillion-as-bitcoin-dominance-hits-576"
   ],
   "source_names": [
-   "SpendNode"
+   "SpendNode",
+   "Cryptonomist",
+   "Analytics Insight"
   ],
   "sources": [
    {
     "url": "https://www.spendnode.io/blog/bitcoin-whales-add-121-117-btc-as-bear-market-patterns-diverge/",
     "name": "SpendNode",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.cryptonomist.ch/2026/12/01/solana-price-can-clear-hourly-resistance-daily-december-1-2026/",
+    "name": "Cryptonomist",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-global-market-cap-at-usd-208-trillion-as-bitcoin-dominance-hits-576",
+    "name": "Analytics Insight",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -85893,6 +85911,20 @@
    {
     "url": "https://www.spendnode.io/blog/bitcoin-whales-add-121-117-btc-as-bear-market-patterns-diverge/",
     "name": "SpendNode",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.cryptonomist.ch/2026/12/01/solana-price-can-clear-hourly-resistance-daily-december-1-2026/",
+    "name": "Cryptonomist",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-global-market-cap-at-usd-208-trillion-as-bitcoin-dominance-hits-576",
+    "name": "Analytics Insight",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -85912,6 +85944,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cryptonomist",
+     "url": "https://en.cryptonomist.ch/2026/12/01/solana-price-can-clear-hourly-resistance-daily-december-1-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Analytics Insight",
+     "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-global-market-cap-at-usd-208-trillion-as-bitcoin-dominance-hits-576",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -85923,7 +85969,44 @@
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-01T10:08-05:00",
+    "headline": "Crypto Fear and Greed index hits 12, extreme fear",
+    "summary": "Here's what moved the chain today. Fear and Greed just hit twelve. Extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T10:08-05:00",
+    "headline": "Bitcoin bounces nearly 3% back above $61,000",
+    "summary": "Green candles only! Bitcoin bounced nearly three percent, back above sixty-one thousand dollars!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T10:08-05:00",
+    "headline": "Traders expect a Fed rate hike on December 9",
+    "summary": "Check the yields first. Traders widely expect a Fed rate hike on December ninth.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T10:08-05:00",
+    "headline": "Strategy buys 1,195 BTC for about $71.5 million",
+    "summary": "Psst... Strategy quietly scooped up eleven hundred ninety-five bitcoin, about seventy-one million dollars.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -85945,10 +86028,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/"
+   "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/",
+   "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
   ],
   "source_names": [
-   "crypto.news"
+   "crypto.news",
+   "The Block"
   ],
   "sources": [
    {
@@ -85956,6 +86041,13 @@
     "name": "crypto.news",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -85965,6 +86057,13 @@
     "name": "crypto.news",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -85982,6 +86081,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -85993,7 +86099,17 @@
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-01T10:10-05:00",
+    "headline": "Spot bitcoin ETFs post a record $6.2 billion in November outflows",
+    "summary": "The Block reports US spot bitcoin ETFs had their worst month on record in November, with about $6.2 billion in net outflows.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -87066,6 +87182,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T10:10-05:00",
+    "headline": "Trump Media clears its $883.5 million debt with a bitcoin-backed loan",
+    "summary": "Trump Media repaid its $883.5 million convertible note using a bitcoin-backed loan, The Block reports, as WLFI and TRUMP tokens slid.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
    }
   ],
   "posts": [],
@@ -87955,9 +88080,11 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079"
+   "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+   "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
   ],
   "source_names": [
+   "The Block",
    "The Block"
   ],
   "sources": [
@@ -87967,11 +88094,25 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
    }
   ],
   "gate_sources": [
    {
     "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
     "name": "The Block",
     "kind": "secondary",
     "checked": false,
@@ -87992,6 +88133,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -88003,7 +88151,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-01T10:10-05:00",
+    "headline": "Anthropic releases its lattice cryptography research and says it poses no practical threat today",
+    "summary": "Anthropic published the lattice cryptography result that fueled rumors; it says the findings pose no practical threat today, per The Block.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -88106,7 +88264,9 @@
    "https://www.coininsider.org/news/cosmos-hub-security-halt-atom-transfers-coinbase-kraken/",
    "https://www.spendnode.io/blog/cosmos-hub-halts-for-security-patch-targets-11-00-utc-restart/",
    "https://github.com/cosmos/gaia/releases/tag/v29.2.0",
-   "https://panews.io/articles/01a23155-fb12-7006-8319-3ffb0cbf360f"
+   "https://panews.io/articles/01a23155-fb12-7006-8319-3ffb0cbf360f",
+   "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-5-minutes-later-than-scheduled",
+   "https://www.chaincatcher.com/en/article/2309291"
   ],
   "source_names": [
    "Cointelegraph",
@@ -88117,7 +88277,9 @@
    "CoinInsider",
    "SpendNode",
    "Cosmos Gaia GitHub release v29.2.0",
-   "PANews"
+   "PANews",
+   "KuCoin News",
+   "ChainCatcher"
   ],
   "sources": [
    {
@@ -88179,6 +88341,20 @@
    {
     "url": "https://panews.io/articles/01a23155-fb12-7006-8319-3ffb0cbf360f",
     "name": "PANews",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-5-minutes-later-than-scheduled",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.chaincatcher.com/en/article/2309291",
+    "name": "ChainCatcher",
     "kind": "other",
     "checked": false,
     "confirms": true
@@ -88244,6 +88420,20 @@
    {
     "url": "https://panews.io/articles/01a23155-fb12-7006-8319-3ffb0cbf360f",
     "name": "PANews",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-5-minutes-later-than-scheduled",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.chaincatcher.com/en/article/2309291",
+    "name": "ChainCatcher",
     "kind": "other",
     "checked": false,
     "confirms": true
@@ -88319,6 +88509,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-5-minutes-later-than-scheduled",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "ChainCatcher",
+     "url": "https://www.chaincatcher.com/en/article/2309291",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -88338,6 +88542,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 6,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T10:10-05:00",
+    "headline": "Cosmos Hub resumes block production after a roughly 12-hour security halt",
+    "summary": "Reports say Cosmos Hub restarted around 11:05 UTC Dec. 1 after validators applied the gaia v29.2.0 patch; the project said user funds were safe and the flaw was not exploited.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -88796,6 +89009,496 @@
     "verification": "UNVERIFIED"
    }
   ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_885218",
+  "headline": "Official Shib account denies link to a Grok meme coin",
+  "summary": "Wildcard: the official Shib account denied any link to a new Grok meme coin.",
+  "detected_at": "2026-12-01T10:08-05:00",
+  "active_since": "2026-12-01T10:08-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "SHIB"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.tokenpost.com/news/investing/65175",
+   "https://u.today/shiba-inu-shib-blasts-grok-themed-meme-coin-main-crypto-news-this-morning"
+  ],
+  "source_names": [
+   "TokenPost",
+   "U.Today"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tokenpost.com/news/investing/65175",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://u.today/shiba-inu-shib-blasts-grok-themed-meme-coin-main-crypto-news-this-morning",
+    "name": "U.Today",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.tokenpost.com/news/investing/65175",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://u.today/shiba-inu-shib-blasts-grok-themed-meme-coin-main-crypto-news-this-morning",
+    "name": "U.Today",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/65175",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "U.Today",
+     "url": "https://u.today/shiba-inu-shib-blasts-grok-themed-meme-coin-main-crypto-news-this-morning",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_2e6629",
+  "headline": "Eric Trump-backed American Bitcoin rises after a Hut 8 deal worth up to $460 million",
+  "summary": "American Bitcoin shares rose after a deal with Hut 8 worth up to $460 million, The Block reports.",
+  "detected_at": "2026-12-01T10:10-05:00",
+  "active_since": "2026-12-01T10:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Miner corporate deal"
+  ],
+  "market_significance": "Mining sector consolidation",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_d32fce",
+  "headline": "Fireblocks publishes open-source research on cheap quantum-safe bitcoin transactions",
+  "summary": "Fireblocks released open-source research it says makes quantum-safe bitcoin transactions cheap.",
+  "detected_at": "2026-12-01T10:10-05:00",
+  "active_since": "2026-12-01T10:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Research release"
+  ],
+  "market_significance": "Post-quantum theme",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_7f492b",
+  "headline": "Las Vegas man sentenced to 12 years over a $24 million fake AI crypto mining Ponzi",
+  "summary": "A Las Vegas businessman got 12 years in prison for a $24 million fraud built on fake AI crypto mining.",
+  "detected_at": "2026-12-01T10:10-05:00",
+  "active_since": "2026-12-01T10:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.65,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "legal",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
+   "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining"
+  ],
+  "source_names": [
+   "The Block",
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Individual fraud sentencing"
+  ],
+  "market_significance": "Enforcement",
+  "trigger": "The Block / Decrypt",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_850e2f",
+  "headline": "Netmarble and Kakao team up on a stablecoin payment system for games",
+  "summary": "South Korean game maker Netmarble is working with Kakao on a stablecoin payment ecosystem for games.",
+  "detected_at": "2026-12-01T10:10-05:00",
+  "active_since": "2026-12-01T10:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "USDT",
+   "USDC"
+  ],
+  "event_type": "partnership",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Regional partnership"
+  ],
+  "market_significance": "Stablecoin adoption in Korea",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_245331",
+  "headline": "House Democrats plan a bill to ban top officials from prediction markets",
+  "summary": "House Democrats are seeking a broader ban on prediction market trading by the president, lawmakers and justices.",
+  "detected_at": "2026-12-01T10:10-05:00",
+  "active_since": "2026-12-01T10:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+   "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets"
+  ],
+  "source_names": [
+   "The Block",
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Proposed bill, not law"
+  ],
+  "market_significance": "Prediction market policy",
+  "trigger": "The Block / Decrypt",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
   "posts": [],
   "needs_followup": false
  }
