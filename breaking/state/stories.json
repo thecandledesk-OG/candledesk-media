@@ -89846,7 +89846,8 @@
    "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
    "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
    "https://www.tokenpost.com/news/investing/66624",
-   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026"
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026",
+   "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields"
   ],
   "source_names": [
    "crypto.news",
@@ -89857,7 +89858,8 @@
    "CoinDesk",
    "Decrypt",
    "TokenPost",
-   "KuCoin News"
+   "KuCoin News",
+   "Bitcoin Magazine"
   ],
   "sources": [
    {
@@ -89921,6 +89923,13 @@
     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026",
     "name": "KuCoin News",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -89987,6 +89996,13 @@
     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026",
     "name": "KuCoin News",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -90061,6 +90077,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -90070,7 +90093,7 @@
   "market_significance": "Context for the daily show.",
   "trigger": "Search results 1 PM ET Dec 1.",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -90098,6 +90121,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-02T10:08-05:00",
+    "headline": "Treasury yields top 5% as Fear & Greed sits at 12",
+    "summary": "Check the yields first. Treasury yields topped five percent, and fear sits at twelve.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -91397,6 +91429,726 @@
   ],
   "market_significance": "Tokenized stock debate reaches the SEC from a listed company.",
   "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_52e7eb",
+  "headline": "Bitcoin ETFs lost $6.2 billion in November",
+  "summary": "Here's what moved the chain today. Bitcoin ETFs lost six point two billion dollars in November.",
+  "detected_at": "2026-12-02T10:08-05:00",
+  "active_since": "2026-12-02T10:08-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "etf",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/",
+   "https://swisswhaleintelligence.com/daily/2026-12-01/"
+  ],
+  "source_names": [
+   "crypto.news",
+   "Swiss Whale Intelligence"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://swisswhaleintelligence.com/daily/2026-12-01/",
+    "name": "Swiss Whale Intelligence",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://swisswhaleintelligence.com/daily/2026-12-01/",
+    "name": "Swiss Whale Intelligence",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Swiss Whale Intelligence",
+     "url": "https://swisswhaleintelligence.com/daily/2026-12-01/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-02T10:08-05:00",
+    "headline": "Bitcoin punched back above $60,000",
+    "summary": "Green candles only! Bitcoin punched back above sixty thousand dollars yesterday!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_cf7993",
+  "headline": "Bitcoin ETFs see $314 million outflow, tenth straight day",
+  "summary": "Psst... bitcoin ETFs leaked three hundred fourteen million dollars yesterday. Ten days straight.",
+  "detected_at": "2026-12-02T10:08-05:00",
+  "active_since": "2026-12-02T10:08-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "etf",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://en.coin-turk.com/bitcoin-etfs-see-314-million-outflows-ethereum-funds-nearly-flat-in-december-start/",
+   "https://en.coinotag.com/bitcoin-btc-etf-outflows-314m-tenth-straight-day"
+  ],
+  "source_names": [
+   "CoinTurk",
+   "Coinotag"
+  ],
+  "sources": [
+   {
+    "url": "https://en.coin-turk.com/bitcoin-etfs-see-314-million-outflows-ethereum-funds-nearly-flat-in-december-start/",
+    "name": "CoinTurk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.coinotag.com/bitcoin-btc-etf-outflows-314m-tenth-straight-day",
+    "name": "Coinotag",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://en.coin-turk.com/bitcoin-etfs-see-314-million-outflows-ethereum-funds-nearly-flat-in-december-start/",
+    "name": "CoinTurk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.coinotag.com/bitcoin-btc-etf-outflows-314m-tenth-straight-day",
+    "name": "Coinotag",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinTurk",
+     "url": "https://en.coin-turk.com/bitcoin-etfs-see-314-million-outflows-ethereum-funds-nearly-flat-in-december-start/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Coinotag",
+     "url": "https://en.coinotag.com/bitcoin-btc-etf-outflows-314m-tenth-straight-day",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_529724",
+  "headline": "Binance serves North Korean hackers court orders via 23,444 tiny bitcoin payments",
+  "summary": "Binance served North Korean hackers court orders through twenty-three thousand tiny bitcoin payments.",
+  "detected_at": "2026-12-02T10:08-05:00",
+  "active_since": "2026-12-02T10:08-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "BNB"
+  ],
+  "event_type": "legal",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_e1e15c",
+  "headline": "Bitcoin slips back toward $59,600 as spot ETF outflows hit 10 straight days",
+  "summary": "BTC fell about 2.4% in 24 hours after a brief rebound to $61,400 faded; ETH, XRP and SOL each down roughly 2%. Spot bitcoin ETFs saw $314M net outflows on Dec 1, a 10-day streak totaling about $4.2B. Fear & Greed at 11.",
+  "detected_at": "2026-12-02T10:14-05:00",
+  "active_since": "2026-12-02T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -2.4
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "The Company Chronicle"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine daily move, under all thresholds",
+   "price rule: BTC moved 2.4% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "low",
+  "trigger": "price check",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_977981",
+  "headline": "CoinShares says bitcoin could trade between $60,000 and $90,000 in 2027",
+  "summary": "CoinShares' 2027 outlook sees a $60K-$90K range for bitcoin as analysts flag recovery hurdles.",
+  "detected_at": "2026-12-02T10:14-05:00",
+  "active_since": "2026-12-02T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Outlook report, not an event"
+  ],
+  "market_significance": "low",
+  "trigger": "The Block latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_6e5c8b",
+  "headline": "FDIC chair says the deposit insurance fund should not cover uninsured stablecoin-issuing bank failures",
+  "summary": "FDIC chair says the insurance fund should not backstop failures of uninsured stablecoin-issuing banks.",
+  "detected_at": "2026-12-02T10:14-05:00",
+  "active_since": "2026-12-02T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "USDT",
+   "USDC"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Regulator comment, no rule change"
+  ],
+  "market_significance": "low",
+  "trigger": "The Block latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_f74585",
+  "headline": "New York court adopts Kalshi's proposal limiting sports prediction markets to users 21 and older",
+  "summary": "A New York court adopted Kalshi's proposed 21+ age limit for sports prediction markets.",
+  "detected_at": "2026-12-02T10:14-05:00",
+  "active_since": "2026-12-02T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "legal",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Prediction-market court detail, minor for crypto"
+  ],
+  "market_significance": "low",
+  "trigger": "The Block latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_3e5674",
+  "headline": "FBI warns fake European VCs are luring US startups into crypto scams",
+  "summary": "FBI warning that fraudsters posing as European venture capital firms target US startups with crypto scams.",
+  "detected_at": "2026-12-02T10:14-05:00",
+  "active_since": "2026-12-02T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams"
+  ],
+  "source_names": [
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Scam warning"
+  ],
+  "market_significance": "low",
+  "trigger": "Decrypt news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_919a2d",
+  "headline": "Unocoin sets Dec. 4 return after a nearly month-long shutdown following a $200,000 hack",
+  "summary": "Indian exchange Unocoin plans to resume on Dec 4 after a near month-long shutdown following a $200K hack.",
+  "detected_at": "2026-12-02T10:14-05:00",
+  "active_since": "2026-12-02T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 200000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptotimes.io/2026/12/02/unocoin-sets-december-4-return-date-after-nearly-month-long-shutdown-following-200000-hack/"
+  ],
+  "source_names": [
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/02/unocoin-sets-december-4-return-date-after-nearly-month-long-shutdown-following-200000-hack/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/02/unocoin-sets-december-4-return-date-after-nearly-month-long-shutdown-following-200000-hack/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/02/unocoin-sets-december-4-return-date-after-nearly-month-long-shutdown-following-200000-hack/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small exchange, small loss"
+  ],
+  "market_significance": "low",
+  "trigger": "search",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
