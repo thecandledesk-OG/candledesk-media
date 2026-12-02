@@ -89844,7 +89844,9 @@
    "https://econotimes.com/Solana-and-XRP-Rise-as-Bitcoin-Gains-in-Dec-1-Crypto-Snapshot-1782368",
    "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/",
    "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-   "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k"
+   "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
+   "https://www.tokenpost.com/news/investing/66624",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026"
   ],
   "source_names": [
    "crypto.news",
@@ -89853,7 +89855,9 @@
    "EconoTimes",
    "The Motley Fool",
    "CoinDesk",
-   "Decrypt"
+   "Decrypt",
+   "TokenPost",
+   "KuCoin News"
   ],
   "sources": [
    {
@@ -89902,6 +89906,21 @@
     "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
     "name": "Decrypt",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/66624",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-02T00:04-05:00"
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026",
+    "name": "KuCoin News",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -89953,6 +89972,21 @@
     "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
     "name": "Decrypt",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/66624",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-02T00:04-05:00"
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026",
+    "name": "KuCoin News",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -90013,6 +90047,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/66624",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -90038,6 +90086,15 @@
     "at": "2026-12-01T22:09-05:00",
     "headline": "Bitcoin, ether, XRP and solana rise about 2-3% as altcoins lead a December bounce",
     "summary": "Bitcoin traded near $61,000, up roughly 3% in 24 hours; ether about +3%, XRP about +2%, solana about +3%. Fear and Greed rose to 12 from 9.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-02T07:15-05:00",
+    "headline": "Bitcoin slips back under $60,000 as total crypto market cap falls to about $2.09 trillion",
+    "summary": "Bitcoin traded near $60,200, down about 0.6% over 24 hours, after failing to hold above $61,200. Ether was near $1,676, XRP near 95 cents and Solana near $73, all modestly lower.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
@@ -90470,12 +90527,14 @@
   "source_urls": [
    "https://www.thestreet.com/crypto/markets/binance-suddenly-faces-withdrawal-disruption",
    "https://x.com/binance/status/2127771490112401722",
-   "https://crypto.news/binance-faces-fresh-withdrawal-disruption-days-after-6-3b-hack-recovery/"
+   "https://crypto.news/binance-faces-fresh-withdrawal-disruption-days-after-6-3b-hack-recovery/",
+   "https://finance.yahoo.com/markets/crypto/articles/binance-resolves-unexpected-withdrawal-disruption-175217437.html"
   ],
   "source_names": [
    "TheStreet",
    "Binance on X",
-   "crypto.news"
+   "crypto.news",
+   "Yahoo Finance (TheStreet)"
   ],
   "sources": [
    {
@@ -90498,6 +90557,15 @@
     "kind": "other",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/binance-resolves-unexpected-withdrawal-disruption-175217437.html",
+    "name": "Yahoo Finance (TheStreet)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "TheStreet",
+    "published": "2026-12-01T12:52-05:00"
    }
   ],
   "gate_sources": [
@@ -90521,15 +90589,24 @@
     "kind": "other",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/binance-resolves-unexpected-withdrawal-disruption-175217437.html",
+    "name": "Yahoo Finance (TheStreet)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "TheStreet",
+    "published": "2026-12-01T12:52-05:00"
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "TheStreet",
@@ -90551,6 +90628,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Yahoo Finance (TheStreet)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/binance-resolves-unexpected-withdrawal-disruption-175217437.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -90562,7 +90646,7 @@
   "market_significance": "Short disruption at the largest exchange",
   "trigger": "search",
   "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "publication_status": "HUMAN_REVIEW",
   "related_story_ids": [],
   "updates": [
    {
@@ -90572,6 +90656,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-02T07:15-05:00",
+    "headline": "Binance withdrawal disruption lasted about 72 minutes before the backlog cleared",
+    "summary": "Binance reported a withdrawal problem at 9:27 AM ET on Dec. 1, said it was resolved at 9:47 AM, and said all pending withdrawals were cleared by 10:39 AM. It gave no cause beyond a technical issue.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -91134,6 +91227,176 @@
   ],
   "market_significance": "Ethereum layer-2 interoperability",
   "trigger": "crypto.news latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_15410f",
+  "headline": "OCC says it will look into World Liberty's USD1 stablecoin after its weekend depeg",
+  "summary": "At a House Financial Services Committee hearing on Tuesday, Comptroller Jonathan Gould said the OCC plans to look into USD1, which briefly fell to about 94 cents over the weekend. USD1 is issued by OCC-supervised BitGo Bank & Trust. Gould said World Liberty's trust bank charter approval is preliminary, not final. World Liberty separately said it repaid its WLFI-backed Dolomite debt.",
+  "detected_at": "2026-12-02T07:15-05:00",
+  "active_since": "2026-12-02T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "WLFI",
+   "USD1"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-01T14:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+   "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress"
+  ],
+  "source_names": [
+   "The Block",
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-02T02:05-05:00"
+   },
+   {
+    "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-02T05:53-05:00"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-02T02:05-05:00"
+   },
+   {
+    "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-02T05:53-05:00"
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Regulator says it will look into the issue; no formal action yet, and the hearing was Tuesday daytime (older than 12 hours)."
+  ],
+  "market_significance": "Federal bank regulator scrutiny of a roughly $3.85 billion stablecoin tied to the Trump family's crypto venture.",
+  "trigger": "The Block and Decrypt reports on Dec. 2",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_9aa3d5",
+  "headline": "AMC CEO Adam Aron sends SEC a letter on tokenized stocks, targeting Robinhood",
+  "summary": "AMC CEO Adam Aron sent the SEC a four-page comment letter proposing changes to its innovation exemption for tokenized U.S. stocks, including issuer consent and one-to-one backing. Robinhood says its AMC tokens are debt securities not offered to U.S. investors.",
+  "detected_at": "2026-12-02T07:15-05:00",
+  "active_since": "2026-12-02T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-02T03:51-05:00"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-02T03:51-05:00"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Comment letter, no regulatory decision."
+  ],
+  "market_significance": "Tokenized stock debate reaches the SEC from a listed company.",
+  "trigger": "The Block latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
