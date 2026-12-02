@@ -85601,7 +85601,8 @@
    "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
    "https://gazewire.com/economy/fintech-and-crypto/wlfi-token-plunges-to-record-low-amid-treasury-loan-defense",
    "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
-   "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
+   "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+   "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
   ],
   "source_names": [
    "CoinDesk",
@@ -85612,7 +85613,8 @@
    "The Block",
    "GazeWire (rewrite of The Block)",
    "The Block",
-   "The Block"
+   "The Block",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -85675,6 +85677,13 @@
    {
     "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -85741,6 +85750,13 @@
    {
     "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -85816,6 +85832,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -85881,6 +85904,15 @@
     "summary": "World Liberty repaid the remaining debt on its WLFI-collateralized Dolomite loan and withdrew all WLFI collateral, saying it won't use WLFI as collateral again. WLFI rose over 33% but is still down over 94% since its debut.",
     "new_development": true,
     "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-01T19:10-05:00",
+    "headline": "World Liberty Financial clears its Dolomite loan debt as WLFI rebounds about 25 to 33%",
+    "summary": "World Liberty Financial repaid its remaining Dolomite debt and exited its collateral position; WLFI rose about 25% per CoinDesk and 33% per The Block.",
+    "new_development": true,
+    "level": "BREAKING",
     "sources_added": 1,
     "verification": "VERIFIED"
    }
@@ -88335,7 +88367,8 @@
    "https://cryptoslate.com/cosmos-restarted-to-seize-2-2-million-in-stolen-atom-but-169000-tokens-still-escaped/",
    "https://cryptobriefing.com/cosmos-hub-restarts-25-hour-halt-stolen-tokens/",
    "https://www.kucoin.com/news/flash/cosmos-hub-resumes-block-production-after-delay",
-   "https://coinalertnews.com/news/2026/12/01/cosmos-hub-security-patch-halt"
+   "https://coinalertnews.com/news/2026/12/01/cosmos-hub-security-patch-halt",
+   "https://www.tronweekly.com/cosmos-hub-releases-emergency-patch-as-network-restart-approaches/"
   ],
   "source_names": [
    "Cointelegraph",
@@ -88353,7 +88386,8 @@
    "CryptoSlate",
    "Crypto Briefing",
    "KuCoin News (ChainCatcher)",
-   "CoinAlertNews"
+   "CoinAlertNews",
+   "Tronweekly"
   ],
   "sources": [
    {
@@ -88464,6 +88498,13 @@
    {
     "url": "https://coinalertnews.com/news/2026/12/01/cosmos-hub-security-patch-halt",
     "name": "CoinAlertNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
+   },
+   {
+    "url": "https://www.tronweekly.com/cosmos-hub-releases-emergency-patch-as-network-restart-approaches/",
+    "name": "Tronweekly",
     "kind": "other",
     "checked": true,
     "confirms": false
@@ -88578,6 +88619,13 @@
    {
     "url": "https://coinalertnews.com/news/2026/12/01/cosmos-hub-security-patch-halt",
     "name": "CoinAlertNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
+   },
+   {
+    "url": "https://www.tronweekly.com/cosmos-hub-releases-emergency-patch-as-network-restart-approaches/",
+    "name": "Tronweekly",
     "kind": "other",
     "checked": true,
     "confirms": false
@@ -88702,6 +88750,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Tronweekly",
+     "url": "https://www.tronweekly.com/cosmos-hub-releases-emergency-patch-as-network-restart-approaches/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -88748,6 +88803,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T19:10-05:00",
+    "headline": "Cosmos Hub resumes block production after an emergency v29.2.0 security patch",
+    "summary": "Cosmos Hub restarted at block 34,125,532 around 11:05 UTC on Dec. 1, about 12 hours after validators halted it to patch an unexploited vulnerability. Coinbase had paused ATOM deposits and withdrawals during the halt.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -89320,10 +89384,14 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230"
+   "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+   "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+   "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "The Block",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -89331,6 +89399,20 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -89341,15 +89423,29 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "The Block",
@@ -89357,6 +89453,20 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -89368,7 +89478,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-01T19:10-05:00",
+    "headline": "Hut 8 signs an 18-year, $7.2 billion data center lease with a frontier AI lab",
+    "summary": "Bitcoin miner Hut 8 signed a $7.2 billion, 18-year data center lease with an AI model developer; its stock rose about 12%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -89720,12 +89840,16 @@
   "source_urls": [
    "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows",
    "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows",
-   "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/"
+   "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/",
+   "https://econotimes.com/Solana-and-XRP-Rise-as-Bitcoin-Gains-in-Dec-1-Crypto-Snapshot-1782368",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/"
   ],
   "source_names": [
    "crypto.news",
    "Bitcoin.com News",
-   "CryptoSlate"
+   "CryptoSlate",
+   "EconoTimes",
+   "The Motley Fool"
   ],
   "sources": [
    {
@@ -89748,6 +89872,20 @@
     "kind": "other",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://econotimes.com/Solana-and-XRP-Rise-as-Bitcoin-Gains-in-Dec-1-Crypto-Snapshot-1782368",
+    "name": "EconoTimes",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -89771,6 +89909,20 @@
     "kind": "other",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://econotimes.com/Solana-and-XRP-Rise-as-Bitcoin-Gains-in-Dec-1-Crypto-Snapshot-1782368",
+    "name": "EconoTimes",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -89801,6 +89953,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "EconoTimes",
+     "url": "https://econotimes.com/Solana-and-XRP-Rise-as-Bitcoin-Gains-in-Dec-1-Crypto-Snapshot-1782368",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -89812,7 +89978,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-01T19:10-05:00",
+    "headline": "Bitcoin holds near $60,000 to $61,000 as majors trade flat to slightly higher on the day",
+    "summary": "By the evening of Dec. 1, BTC, ETH, XRP and SOL were all within about one percent of where they were 24 hours earlier, after bitcoin reclaimed $60,000 in the morning.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -90209,6 +90385,293 @@
   ],
   "market_significance": "Minor.",
   "trigger": "web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_a0395a",
+  "headline": "Binance briefly pauses withdrawals over a technical issue, clears backlog within about an hour",
+  "summary": "Binance said at 9:27 a.m. ET it had a technical issue affecting withdrawals, said it was fixed at 9:47 a.m., and said at 10:39 a.m. the backlog was fully cleared. No cause was given.",
+  "detected_at": "2026-12-01T19:10-05:00",
+  "active_since": "2026-12-01T19:10-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BNB",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "outage",
+  "event_time": "2026-12-01T09:27-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "outage_minutes": 20
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.thestreet.com/crypto/markets/binance-suddenly-faces-withdrawal-disruption"
+  ],
+  "source_names": [
+   "TheStreet"
+  ],
+  "sources": [
+   {
+    "url": "https://www.thestreet.com/crypto/markets/binance-suddenly-faces-withdrawal-disruption",
+    "name": "TheStreet",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.thestreet.com/crypto/markets/binance-suddenly-faces-withdrawal-disruption",
+    "name": "TheStreet",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TheStreet",
+     "url": "https://www.thestreet.com/crypto/markets/binance-suddenly-faces-withdrawal-disruption",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: About 20-minute withdrawal issue, resolved quickly; only Binance X posts and TheStreet",
+   "outage rule: 20 min, major network=True -> IMPORTANT",
+   "final level IMPORTANT (changed from AI's NORMAL)"
+  ],
+  "market_significance": "Short disruption at the largest exchange",
+  "trigger": "search",
+  "content_created": false,
+  "publication_status": "BLOCKED_UNVERIFIED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_a9ee07",
+  "headline": "Fidelity confirms a Hyperliquid Fund trust filing in Delaware but stays quiet on a spot HYPE ETF",
+  "summary": "Fidelity formed a Delaware statutory trust called Fidelity Hyperliquid Fund on Nov. 19 and confirmed it, but there is no SEC ETF filing yet.",
+  "detected_at": "2026-12-01T19:10-05:00",
+  "active_since": "2026-12-01T19:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "HYPE"
+  ],
+  "event_type": "etf",
+  "event_time": "2026-12-01T11:29-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: State trust registration only, no SEC filing"
+  ],
+  "market_significance": "Possible early step toward a HYPE ETF",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_06528c",
+  "headline": "Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027",
+  "summary": "Two House Democrats say the crypto market structure bill could be revived next year after it stalled in the Senate.",
+  "detected_at": "2026-12-01T19:10-05:00",
+  "active_since": "2026-12-01T19:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-01T11:13-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Comments on future legislation, no action"
+  ],
+  "market_significance": "Market structure bill outlook",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_405b79",
+  "headline": "Binance admits it was slow to fire an executive tied to suspicious fund transfers",
+  "summary": "Binance says it was slow to dismiss an executive linked to questionable fund movements after its US settlement, but says its compliance controls worked.",
+  "detected_at": "2026-12-01T19:10-05:00",
+  "active_since": "2026-12-01T19:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BNB"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-01T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://coinspectator.com/cointelegraph/2026/12/01/binance-admits-delay-in-firing-executive-over-suspicious-transfers/"
+  ],
+  "source_names": [
+   "Cointelegraph (via CoinSpectator)"
+  ],
+  "sources": [
+   {
+    "url": "https://coinspectator.com/cointelegraph/2026/12/01/binance-admits-delay-in-firing-executive-over-suspicious-transfers/",
+    "name": "Cointelegraph (via CoinSpectator)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Cointelegraph"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coinspectator.com/cointelegraph/2026/12/01/binance-admits-delay-in-firing-executive-over-suspicious-transfers/",
+    "name": "Cointelegraph (via CoinSpectator)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Cointelegraph"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph (via CoinSpectator)",
+     "url": "https://coinspectator.com/cointelegraph/2026/12/01/binance-admits-delay-in-firing-executive-over-suspicious-transfers/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Company response to a media report; no regulatory action"
+  ],
+  "market_significance": "Binance compliance scrutiny",
+  "trigger": "search",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
