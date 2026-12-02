@@ -89842,14 +89842,18 @@
    "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows",
    "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/",
    "https://econotimes.com/Solana-and-XRP-Rise-as-Bitcoin-Gains-in-Dec-1-Crypto-Snapshot-1782368",
-   "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/"
+   "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/",
+   "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+   "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k"
   ],
   "source_names": [
    "crypto.news",
    "Bitcoin.com News",
    "CryptoSlate",
    "EconoTimes",
-   "The Motley Fool"
+   "The Motley Fool",
+   "CoinDesk",
+   "Decrypt"
   ],
   "sources": [
    {
@@ -89884,6 +89888,20 @@
     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/",
     "name": "The Motley Fool",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
+    "name": "Decrypt",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -89923,15 +89941,29 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "crypto.news",
@@ -89967,6 +89999,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -89987,6 +90033,15 @@
     "level": "NORMAL",
     "sources_added": 2,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-01T22:09-05:00",
+    "headline": "Bitcoin, ether, XRP and solana rise about 2-3% as altcoins lead a December bounce",
+    "summary": "Bitcoin traded near $61,000, up roughly 3% in 24 hours; ether about +3%, XRP about +2%, solana about +3%. Fear and Greed rose to 12 from 9.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -90413,10 +90468,14 @@
   },
   "emergency": false,
   "source_urls": [
-   "https://www.thestreet.com/crypto/markets/binance-suddenly-faces-withdrawal-disruption"
+   "https://www.thestreet.com/crypto/markets/binance-suddenly-faces-withdrawal-disruption",
+   "https://x.com/binance/status/2127771490112401722",
+   "https://crypto.news/binance-faces-fresh-withdrawal-disruption-days-after-6-3b-hack-recovery/"
   ],
   "source_names": [
-   "TheStreet"
+   "TheStreet",
+   "Binance on X",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -90424,6 +90483,20 @@
     "name": "TheStreet",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/binance/status/2127771490112401722",
+    "name": "Binance on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/binance-faces-fresh-withdrawal-disruption-days-after-6-3b-hack-recovery/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -90433,6 +90506,20 @@
     "name": "TheStreet",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/binance/status/2127771490112401722",
+    "name": "Binance on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/binance-faces-fresh-withdrawal-disruption-days-after-6-3b-hack-recovery/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -90450,6 +90537,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Binance on X",
+     "url": "https://x.com/binance/status/2127771490112401722",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/binance-faces-fresh-withdrawal-disruption-days-after-6-3b-hack-recovery/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -90463,7 +90564,17 @@
   "content_created": false,
   "publication_status": "BLOCKED_UNVERIFIED",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-01T22:09-05:00",
+    "headline": "Binance briefly pauses withdrawals over a technical issue, clears backlog within about an hour",
+    "summary": "Re-check: Binance reported a withdrawal technical issue at 9:27 AM ET, said it was fixed at 9:47 AM and that all pending withdrawals were cleared by 10:39 AM ET. Still covered only by Binance's own X posts and smaller outlets; no CoinDesk, The Block, Decrypt, Reuters or Bloomberg coverage found, and no Binance announcement page.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -90672,6 +90783,357 @@
   ],
   "market_significance": "Binance compliance scrutiny",
   "trigger": "search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_7626c4",
+  "headline": "Russia rules out bitcoin for its reserves as regulated crypto trading opens",
+  "summary": "crypto.news reports Russia has ruled out holding bitcoin in state reserves as licensed crypto trading begins.",
+  "detected_at": "2026-12-01T22:09-05:00",
+  "active_since": "2026-12-01T22:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/russia-bitcoin-reserves-crypto-trading-launch/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/russia-bitcoin-reserves-crypto-trading-launch/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/russia-bitcoin-reserves-crypto-trading-launch/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/russia-bitcoin-reserves-crypto-trading-launch/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Policy statement, no market impact"
+  ],
+  "market_significance": "Sovereign adoption context",
+  "trigger": "crypto.news latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_522003",
+  "headline": "Ripple pulls XRPL lending amendment votes, resetting the launch countdown",
+  "summary": "crypto.news reports Ripple withdrew its validator votes on the XRPL lending amendment, resetting its activation countdown.",
+  "detected_at": "2026-12-01T22:09-05:00",
+  "active_since": "2026-12-01T22:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "XRP"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/ripple-xrpl-lending-vote-reset/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/ripple-xrpl-lending-vote-reset/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/ripple-xrpl-lending-vote-reset/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/ripple-xrpl-lending-vote-reset/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Upgrade timing change"
+  ],
+  "market_significance": "Delays XRPL native lending",
+  "trigger": "crypto.news latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_c943f8",
+  "headline": "Blockfrost to shut down its Cardano mainnet API on Jan. 31",
+  "summary": "Cardano infrastructure provider Blockfrost plans to shut down its mainnet API on January 31.",
+  "detected_at": "2026-12-01T22:09-05:00",
+  "active_since": "2026-12-01T22:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "ADA"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/blockfrost-cardano-mainnet-api-shutdown/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/blockfrost-cardano-mainnet-api-shutdown/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/blockfrost-cardano-mainnet-api-shutdown/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/blockfrost-cardano-mainnet-api-shutdown/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Infrastructure change"
+  ],
+  "market_significance": "Cardano developers must migrate",
+  "trigger": "crypto.news latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_f273f5",
+  "headline": "Fireblocks seeks a U.S. trust charter as Crypto.com pursues Fed account access",
+  "summary": "Fireblocks applied for a national trust charter while Crypto.com pursues a Federal Reserve master account.",
+  "detected_at": "2026-12-01T22:09-05:00",
+  "active_since": "2026-12-01T22:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/fireblocks-crypto-com-occ-fed-master-account/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/fireblocks-crypto-com-occ-fed-master-account/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/fireblocks-crypto-com-occ-fed-master-account/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/fireblocks-crypto-com-occ-fed-master-account/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Applications, not approvals"
+  ],
+  "market_significance": "Crypto firms moving into bank regulation",
+  "trigger": "crypto.news latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261201_1a6033",
+  "headline": "OP Labs proposes linking OP Mainnet and Unichain",
+  "summary": "OP Labs proposed an upgrade to connect OP Mainnet and Unichain for interoperability.",
+  "detected_at": "2026-12-01T22:09-05:00",
+  "active_since": "2026-12-01T22:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "ETH",
+   "OP"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/optimism-upgrade-22-unichain-interop/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/optimism-upgrade-22-unichain-interop/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/optimism-upgrade-22-unichain-interop/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/optimism-upgrade-22-unichain-interop/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Proposal only"
+  ],
+  "market_significance": "Ethereum layer-2 interoperability",
+  "trigger": "crypto.news latest",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
