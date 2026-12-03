@@ -91763,13 +91763,17 @@
    "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
    "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026",
    "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
-   "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
+   "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+   "https://www.coindesk.com/price/bitcoin",
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026"
   ],
   "source_names": [
    "CoinDesk",
    "The Company Chronicle",
    "CoinDesk",
-   "CoinDesk markets"
+   "CoinDesk markets",
+   "CoinDesk",
+   "CoinMarketCap"
   ],
   "sources": [
    {
@@ -91797,6 +91801,20 @@
     "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
     "name": "CoinDesk markets",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026",
+    "name": "CoinMarketCap",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -91827,6 +91845,20 @@
     "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
     "name": "CoinDesk markets",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026",
+    "name": "CoinMarketCap",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -91866,6 +91898,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/price/bitcoin",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -91883,6 +91929,15 @@
     "at": "2026-12-02T13:19-05:00",
     "headline": "Bitcoin holds near $59,500, down about 2% in 24 hours, as the 10-year Treasury yield tops 5%",
     "summary": "Bitcoin traded near $59,500, down about 2% over 24 hours, with ether down about 1.4%, XRP and SOL down about 2.2%. Markets price a Fed rate hike on Dec. 9 and the dollar index hit its highest since March 2025.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-02T22:24-05:00",
+    "headline": "Bitcoin dips about 1% near $59,400 as crypto fear index sits at extreme fear",
+    "summary": "Bitcoin traded near $59,350, down about 0.8% in 24 hours late Wednesday; ether was down about 0.8% near $1,670 and the total market was about $2.05 trillion.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
@@ -93357,6 +93412,147 @@
   ],
   "market_significance": "Small step for Gulf institutional access to crypto ETFs.",
   "trigger": "Search results for crypto ETF news Dec 2",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_a81ae3",
+  "headline": "FalconX weighs a capital raise ahead of a potential U.S. listing, with Cantor advising",
+  "summary": "Crypto prime broker FalconX is discussing whether to raise capital before a possible U.S. listing, according to a person with direct knowledge; a spokesperson said it has not filed an S-1 and remains IPO ready.",
+  "detected_at": "2026-12-02T22:24-05:00",
+  "active_since": "2026-12-02T22:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-02T14:48-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Single-outlet report based on an anonymous source; no listing decision yet."
+  ],
+  "market_significance": "Signals the state of the cooling crypto IPO market.",
+  "trigger": "CoinDesk report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_2fa267",
+  "headline": "Fed's Bowman says stablecoin rules may not be final before the GENIUS Act takes effect Jan. 18",
+  "summary": "Fed Vice Chair for Supervision Michelle Bowman said the Fed may not finalize its stablecoin rules before the GENIUS Act takes effect on Jan. 18, 2027; comment periods closed Nov. 30.",
+  "detected_at": "2026-12-02T22:24-05:00",
+  "active_since": "2026-12-02T22:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "USDT",
+   "USDC"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026"
+  ],
+  "source_names": [
+   "CoinMarketCap"
+  ],
+  "sources": [
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026",
+    "name": "CoinMarketCap",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026",
+    "name": "CoinMarketCap",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Timing comment, no rule decision."
+  ],
+  "market_significance": "Stablecoin issuers may face a gap between the law and final Fed rules.",
+  "trigger": "CoinMarketCap daily roundup",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
