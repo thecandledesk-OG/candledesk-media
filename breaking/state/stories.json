@@ -93774,7 +93774,10 @@
    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
    "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
    "https://www.tokenpost.com/news/investing/67627",
-   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-54k-two-113408571.html"
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-54k-two-113408571.html",
+   "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+   "https://www.financemagnates.com/trending/do-not-ignore-this-ai-security-warnings-rattle-bitcoin-as-it-falls-below-51000/",
+   "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656"
   ],
   "source_names": [
    "CoinDesk",
@@ -93783,7 +93786,10 @@
    "NSA joint statement",
    "CoinDesk",
    "TokenPost",
-   "Yahoo Finance (Stocktwits)"
+   "Yahoo Finance (Stocktwits)",
+   "The Block",
+   "Finance Magnates",
+   "The Block"
   ],
   "sources": [
    {
@@ -93834,6 +93840,27 @@
     "name": "Yahoo Finance (Stocktwits)",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.financemagnates.com/trending/do-not-ignore-this-ai-security-warnings-rattle-bitcoin-as-it-falls-below-51000/",
+    "name": "Finance Magnates",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -93886,6 +93913,27 @@
     "name": "Yahoo Finance (Stocktwits)",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.financemagnates.com/trending/do-not-ignore-this-ai-security-warnings-rattle-bitcoin-as-it-falls-below-51000/",
+    "name": "Finance Magnates",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -93945,6 +93993,27 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Finance Magnates",
+     "url": "https://www.financemagnates.com/trending/do-not-ignore-this-ai-security-warnings-rattle-bitcoin-as-it-falls-below-51000/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -93980,6 +94049,42 @@
     "at": "2026-12-03T10:15-05:00",
     "headline": "Solana says its assets will be secured with post-quantum cryptography by end of Q1 2027",
     "summary": "Reported amid the quantum-driven sell-off; Solana Foundation earlier outlined a phased Falcon-signature rollout.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-03T13:15-05:00",
+    "headline": "Bitcoin's slide deepens to a 24-hour drop of about 12% after briefly falling below $51,000",
+    "summary": "Bitcoin briefly fell below $51,000, its lowest since August 2024, and was quoted around $52,000 to $53,500 by midday, down roughly 10 to 12% over 24 hours. CoinGlass data cited by The Block show more than $2 billion in liquidations, mostly longs. The selloff follows the Dec. 2 U.S. agency warning on AI-found cryptography advances, which said there is no immediate, widespread threat.",
+    "new_development": false,
+    "level": "BREAKING",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-03T13:15-05:00",
+    "headline": "Strategy and Coinbase shares plunge as bitcoin hits its realized price for the first time since 2023",
+    "summary": "Crypto stocks fell sharply as bitcoin dropped to its realized price, the average cost basis of coins on chain, for the first time since 2023; Strategy was down about 15% in early trading.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "Bitcoin's slide deepens to a 24-hour drop of about 12% after briefly falling below $51,000",
+    "summary": "Bitcoin briefly fell below $51,000, its lowest since August 2024, and was quoted around $52,000 to $53,500 by midday, down roughly 10 to 12% over 24 hours. CoinGlass data cited by The Block show more than $2 billion in liquidations, mostly longs. The selloff follows the Dec. 2 U.S. agency warning on AI-found cryptography advances, which said there is no immediate, widespread threat.",
+    "new_development": false,
+    "level": "BREAKING",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "Strategy and Coinbase shares plunge as bitcoin hits its realized price for the first time since 2023",
+    "summary": "Crypto stocks fell sharply as bitcoin dropped to its realized price, the average cost basis of coins on chain, for the first time since 2023; Strategy was down about 15% in early trading.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
@@ -94154,6 +94259,938 @@
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_02b9c2",
+  "headline": "SEC Chair Atkins signals broader tokenized securities rulemaking in the coming months",
+  "summary": "At an SEC Investor Advisory Committee meeting, Chair Paul Atkins called onchain finance his top priority and said he expects staff to move quickly on notice-and-comment rulemaking for tokenized securities, beyond the innovation exemption launched in September.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-03T10:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: A signal of future rulemaking, not a decision."
+  ],
+  "market_significance": "Regulatory direction on tokenization",
+  "trigger": "SEC remarks",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "SEC Chair Atkins signals broader tokenized securities rulemaking in the coming months",
+    "summary": "At an SEC Investor Advisory Committee meeting, Chair Paul Atkins called onchain finance his top priority and said he expects staff to move quickly on notice-and-comment rulemaking for tokenized securities, beyond the innovation exemption launched in September.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_c38f40",
+  "headline": "Iran's central bank suspends online withdrawals at eight crypto exchanges from Dec. 5 to Dec. 8",
+  "summary": "Iran's central bank said online withdrawals will be suspended at eight unnamed crypto exchanges from Dec. 5 to Dec. 8, citing arbitrary stablecoin pricing and rule breaches, extending a crackdown that began in November.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "USDT"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-03T08:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptonews.net/news/market/33844979/",
+   "https://cryptobriefing.com/iran-central-bank-suspends-crypto-exchange-withdrawals/"
+  ],
+  "source_names": [
+   "Cryptonews.net (via Crypto Briefing)",
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptonews.net/news/market/33844979/",
+    "name": "Cryptonews.net (via Crypto Briefing)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/iran-central-bank-suspends-crypto-exchange-withdrawals/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptonews.net/news/market/33844979/",
+    "name": "Cryptonews.net (via Crypto Briefing)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/iran-central-bank-suspends-crypto-exchange-withdrawals/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cryptonews.net (via Crypto Briefing)",
+     "url": "https://cryptonews.net/news/market/33844979/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/iran-central-bank-suspends-crypto-exchange-withdrawals/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Local regulatory action with limited global market impact."
+  ],
+  "market_significance": "Stablecoin use under pressure in Iran",
+  "trigger": "central bank announcement",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "Iran's central bank suspends online withdrawals at eight crypto exchanges from Dec. 5 to Dec. 8",
+    "summary": "Iran's central bank said online withdrawals will be suspended at eight unnamed crypto exchanges from Dec. 5 to Dec. 8, citing arbitrary stablecoin pricing and rule breaches, extending a crackdown that began in November.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_07af4a",
+  "headline": "Polkadot DeFi protocol Hydration loses about $2.23 million in ETH to a fake price-feed exploit",
+  "summary": "An attacker used a fake Wormhole price feed to drain about $2.23 million in ETH from Hydration, a DeFi protocol on Polkadot, which has offered a bounty for the funds' return.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "DOT",
+   "ETH"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-03T06:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 2230000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptotimes.io/2026/12/03/hydration-exploit-fake-wormhole-price-feed-lets-hacker-drain-2-23m-in-eth/",
+   "https://blockonomi.com/hydration-exploit-prompts-bounty-offer-after-2-23-million-loss/"
+  ],
+  "source_names": [
+   "The Crypto Times",
+   "Blockonomi"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/03/hydration-exploit-fake-wormhole-price-feed-lets-hacker-drain-2-23m-in-eth/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://blockonomi.com/hydration-exploit-prompts-bounty-offer-after-2-23-million-loss/",
+    "name": "Blockonomi",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/03/hydration-exploit-fake-wormhole-price-feed-lets-hacker-drain-2-23m-in-eth/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://blockonomi.com/hydration-exploit-prompts-bounty-offer-after-2-23-million-loss/",
+    "name": "Blockonomi",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/03/hydration-exploit-fake-wormhole-price-feed-lets-hacker-drain-2-23m-in-eth/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Blockonomi",
+     "url": "https://blockonomi.com/hydration-exploit-prompts-bounty-offer-after-2-23-million-loss/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Loss well below the $10 million threshold.",
+   "hack rule: about $2M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Oracle manipulation risk",
+  "trigger": "exploit report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "Polkadot DeFi protocol Hydration loses about $2.23 million in ETH to a fake price-feed exploit",
+    "summary": "An attacker used a fake Wormhole price feed to drain about $2.23 million in ETH from Hydration, a DeFi protocol on Polkadot, which has offered a bounty for the funds' return.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_591194",
+  "headline": "South Korea delays its crypto income tax for a fourth time",
+  "summary": "South Korea has again postponed its planned tax on crypto income, the fourth delay of the levy.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-03T06:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Expected policy delay."
+  ],
+  "market_significance": "Tax policy in a major retail market",
+  "trigger": "policy news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "South Korea delays its crypto income tax for a fourth time",
+    "summary": "South Korea has again postponed its planned tax on crypto income, the fourth delay of the levy.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_ca3be9",
+  "headline": "Lido expands into lending with checks for stolen crypto collateral",
+  "summary": "Lido launched a lending product that screens collateral for links to stolen crypto.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "ETH",
+   "LDO"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-03T08:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine product launch."
+  ],
+  "market_significance": "DeFi product expansion",
+  "trigger": "product launch",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "Lido expands into lending with checks for stolen crypto collateral",
+    "summary": "Lido launched a lending product that screens collateral for links to stolen crypto.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_0b5cdc",
+  "headline": "Wintermute joins Alpaca's network to mint and redeem tokenized U.S. stocks around the clock",
+  "summary": "Market maker Wintermute joined Alpaca's network to mint and redeem tokenized U.S. equities 24/7.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-03T08:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine partnership."
+  ],
+  "market_significance": "Tokenized equities",
+  "trigger": "announcement",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "Wintermute joins Alpaca's network to mint and redeem tokenized U.S. stocks around the clock",
+    "summary": "Market maker Wintermute joined Alpaca's network to mint and redeem tokenized U.S. equities 24/7.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_8006e3",
+  "headline": "StarkWare pitches a quantum-resistant vault to replace Ethereum as Starknet's settlement layer",
+  "summary": "StarkWare proposed a quantum-resistant vault that would replace Ethereum as Starknet's settlement layer.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "STRK",
+   "ETH"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-03T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Proposal only."
+  ],
+  "market_significance": "Post-quantum response",
+  "trigger": "proposal",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "StarkWare pitches a quantum-resistant vault to replace Ethereum as Starknet's settlement layer",
+    "summary": "StarkWare proposed a quantum-resistant vault that would replace Ethereum as Starknet's settlement layer.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_ce3f0d",
+  "headline": "Zcash lines up a quantum-safe transaction upgrade targeted within weeks",
+  "summary": "Zcash developers are preparing quantum-resistant upgrades, with a new upgrade targeted in the coming weeks.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "ZEC"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-03T07:00-05:00",
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Planned upgrade, not live."
+  ],
+  "market_significance": "Post-quantum response",
+  "trigger": "developer update",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "Zcash lines up a quantum-safe transaction upgrade targeted within weeks",
+    "summary": "Zcash developers are preparing quantum-resistant upgrades, with a new upgrade targeted in the coming weeks.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_98a780",
+  "headline": "Polygon brings payments to rival Base even though its POL token earns no fees",
+  "summary": "Polygon is extending its payments product to Coinbase's Base network, though POL does not earn fees from it.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "POL"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-03T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine product expansion."
+  ],
+  "market_significance": "Payments",
+  "trigger": "announcement",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "Polygon brings payments to rival Base even though its POL token earns no fees",
+    "summary": "Polygon is extending its payments product to Coinbase's Base network, though POL does not earn fees from it.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_edaba1",
+  "headline": "Sequoia backs new crypto trading tech platform Twilight",
+  "summary": "Sequoia invested in Twilight, a new crypto trading technology platform.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-03T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Funding round."
+  ],
+  "market_significance": "VC interest",
+  "trigger": "funding",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "Sequoia backs new crypto trading tech platform Twilight",
+    "summary": "Sequoia invested in Twilight, a new crypto trading technology platform.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_4b2723",
+  "headline": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
+  "summary": "BlackRock said wider blockchain adoption does not by itself guarantee value for native crypto tokens.",
+  "detected_at": "2026-12-03T13:15-05:00",
+  "active_since": "2026-12-03T13:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-03T10:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Commentary."
+  ],
+  "market_significance": "Institutional view",
+  "trigger": "report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-03T13:16-05:00",
+    "headline": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
+    "summary": "BlackRock said wider blockchain adoption does not by itself guarantee value for native crypto tokens.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
