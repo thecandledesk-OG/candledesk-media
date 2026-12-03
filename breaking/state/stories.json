@@ -87114,13 +87114,17 @@
    "https://phemex.com/news/article/phemex-crypto-market-daily-btc-slips-below-60k-as-fed-hike-odds-hit-95-trump-media-debt-looms-nov-29-105097",
    "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
    "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes",
-   "https://crypto.news/trump-media-plans-bitcoin-sales-after-securing-450m-btc-backed-financing/"
+   "https://crypto.news/trump-media-plans-bitcoin-sales-after-securing-450m-btc-backed-financing/",
+   "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+   "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038692/djt20261202_425.htm"
   ],
   "source_names": [
    "Phemex News",
    "The Block",
    "The Defiant",
-   "crypto.news"
+   "crypto.news",
+   "The Block",
+   "SEC filing"
   ],
   "sources": [
    {
@@ -87150,6 +87154,20 @@
     "kind": "other",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038692/djt20261202_425.htm",
+    "name": "SEC filing",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -87180,6 +87198,20 @@
     "kind": "other",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038692/djt20261202_425.htm",
+    "name": "SEC filing",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -87217,6 +87249,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "SEC filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038692/djt20261202_425.htm",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
     }
    ]
   },
@@ -87254,6 +87300,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-03T07:10-05:00",
+    "headline": "Trump Media borrowed $450 million from Coinbase and Blockchain.com against bitcoin to retire $883.5 million in notes",
+    "summary": "A new filing shows Trump Media took $250 million from Coinbase and $200 million from Blockchain.com, both secured by bitcoin, and used it with cash to repurchase all of its roughly $883.5 million convertible notes on Nov. 30.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -93553,6 +93608,228 @@
   ],
   "market_significance": "Stablecoin issuers may face a gap between the law and final Fed rules.",
   "trigger": "CoinMarketCap daily roundup",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_d0ca02",
+  "headline": "Bitcoin drops about 10% to a two-year low below $53,000 after a U.S. warning on AI and cryptography",
+  "summary": "Bitcoin fell roughly 10% in 24 hours to below $53,000, its lowest since 2024, after the NSA, CISA and the White House cyber office said AI-company discoveries affect some cryptography in use and urged a faster move to post-quantum standards. The agencies said there is no immediate, widespread threat. Ether fell about 8%, solana about 9%, and about $1.8 billion in futures were liquidated, mostly longs.",
+  "detected_at": "2026-12-03T07:10-05:00",
+  "active_since": "2026-12-03T07:10-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.9,
+  "assets": [
+   "BTC",
+   "ETH",
+   "SOL",
+   "XRP",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-03T06:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 10.0
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+   "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+   "https://investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+   "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "The Block",
+   "Reuters (via Investing.com)",
+   "NSA joint statement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+    "name": "Reuters (via Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+    "name": "NSA joint statement",
+    "kind": "primary",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+    "name": "Reuters (via Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+    "name": "NSA joint statement",
+    "kind": "primary",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "NSA joint statement",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); opened but does not confirm the claim"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Market-wide drop of about 10% in BTC and about 8.6% in total market cap, beyond the IMPORTANT thresholds (7%) but below BREAKING (12%).",
+   "price rule: BTC moved 10.0% in 24h (thresholds 7%/12%) -> IMPORTANT"
+  ],
+  "market_significance": "Bitcoin at its lowest level since 2024; 1.8 billion dollars in liquidations; the trigger is a government cryptography warning that touches how blockchains are secured.",
+  "trigger": "Joint ONCD/NSA/CISA statement of Dec. 2 on AI advances in cryptography, plus Cloudflare CEO comments and an industry joint statement",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b115d70a852863982b19412"
+  ],
+  "needs_followup": false,
+  "post_tiktok": "6b115d712981d89f6ce63f16",
+  "post_instagram": "6b115d716d9f9c8fbe09769b"
+ },
+ {
+  "id": "st_20261203_0b1251",
+  "headline": "Bitcoin mined in 2009 moves after 17 years as dormant coins wake amid quantum worries",
+  "summary": "About 300 BTC in early 2009-2010 mining rewards and a separate 800 BTC wallet moved for the first time in over a decade, according to on-chain analysts cited by The Block. No sign the coins reached exchanges.",
+  "detected_at": "2026-12-03T07:10-05:00",
+  "active_since": "2026-12-03T07:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: On-chain curiosity; no confirmed sale or market impact."
+  ],
+  "market_significance": "Possible move of quantum-exposed old coins to newer address types.",
+  "trigger": "On-chain analysts on X, reported by The Block",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],

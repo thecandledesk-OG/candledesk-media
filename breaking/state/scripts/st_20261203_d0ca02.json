@@ -1,0 +1,86 @@
+{
+ "story_id": "st_20261203_d0ca02",
+ "date_label": "DEC 3",
+ "headline": "Bitcoin drops about 10% to a two-year low after a U.S. cryptography warning",
+ "sources": [
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+  },
+  {
+   "name": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614"
+  },
+  {
+   "name": "Reuters",
+   "url": "https://investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "Bitcoin just fell about ten percent overnight to its lowest level since twenty twenty-four. Here's what changed.",
+   "chunks": [
+    "Bitcoin down *ten percent*",
+    "Lowest since 2024",
+    "Here's what changed"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "The NSA and the White House cyber office said AI companies found advances affecting some cryptography in use. Bitcoin slid below fifty-three thousand dollars, and about one point eight billion dollars in bets were liquidated.",
+   "chunks": [
+    "*U.S. cyber warning*",
+    "Below fifty-three K",
+    "1.8 billion liquidated"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "CoinDesk · The Block · Reuters"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. Blockchains rely on this kind of math to secure wallets, so any hint of weakness hits confidence. Ether and solana fell too.",
+   "chunks": [
+    "Keys rely on math",
+    "*Confidence hit*",
+    "Ether, solana down"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. The agencies said this is not an immediate, widespread threat, and the statement never mentions bitcoin. Nobody has published what was actually found.",
+   "chunks": [
+    "*Not immediate*",
+    "Bitcoin not named",
+    "Findings unpublished"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch for details from the AI labs, replies from bitcoin developers, and whether the selling slows.",
+   "chunks": [
+    "AI lab details",
+    "*Developer replies*",
+    "Does selling slow"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
