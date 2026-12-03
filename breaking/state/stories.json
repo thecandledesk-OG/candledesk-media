@@ -88234,12 +88234,14 @@
   "source_urls": [
    "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
    "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
-   "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317"
+   "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+   "https://cryptopotato.com/bitcoin-crashes-to-56k-as-us-agencies-warn-of-new-cryptography-threat-is-btc-actually-safe/"
   ],
   "source_names": [
    "The Block",
    "The Block",
-   "The Block"
+   "The Block",
+   "CryptoPotato"
   ],
   "sources": [
    {
@@ -88259,6 +88261,13 @@
    {
     "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptopotato.com/bitcoin-crashes-to-56k-as-us-agencies-warn-of-new-cryptography-threat-is-btc-actually-safe/",
+    "name": "CryptoPotato",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -88282,6 +88291,13 @@
    {
     "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptopotato.com/bitcoin-crashes-to-56k-as-us-agencies-warn-of-new-cryptography-threat-is-btc-actually-safe/",
+    "name": "CryptoPotato",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -88315,6 +88331,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CryptoPotato",
+     "url": "https://cryptopotato.com/bitcoin-crashes-to-56k-as-us-agencies-warn-of-new-cryptography-threat-is-btc-actually-safe/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -88324,7 +88347,7 @@
   "market_significance": "Follow-up to the AI-cryptography scare that weighed on sentiment",
   "trigger": "The Block latest news",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -88341,6 +88364,15 @@
     "headline": "Anthropic releases lattice cryptography research; Coinbase and Bitget say it poses no practical threat to Bitcoin or Ethereum",
     "summary": "Anthropic published four Claude-based papers on quantum algorithms that challenge some assumptions behind lattice-based post-quantum cryptography. Coinbase said it is not a practical break and does not affect Bitcoin's or Ethereum's current signatures.",
     "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-03T10:08-05:00",
+    "headline": "US agencies say no immediate cryptography threat to bitcoin; Anthropic lattice research does not break Bitcoin",
+    "summary": "Agencies say no immediate threat, and Anthropic says Bitcoin isn't broken. Green candles only!",
+    "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
@@ -91543,11 +91575,15 @@
   "emergency": false,
   "source_urls": [
    "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/",
-   "https://swisswhaleintelligence.com/daily/2026-12-01/"
+   "https://swisswhaleintelligence.com/daily/2026-12-01/",
+   "https://www.kucoin.com/news/flash/bitcoin-hits-two-year-low-amid-crypto-liquidations-exceeding-1-76-billion",
+   "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/"
   ],
   "source_names": [
    "crypto.news",
-   "Swiss Whale Intelligence"
+   "Swiss Whale Intelligence",
+   "KuCoin",
+   "Trending Topics"
   ],
   "sources": [
    {
@@ -91560,6 +91596,20 @@
    {
     "url": "https://swisswhaleintelligence.com/daily/2026-12-01/",
     "name": "Swiss Whale Intelligence",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/bitcoin-hits-two-year-low-amid-crypto-liquidations-exceeding-1-76-billion",
+    "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/",
+    "name": "Trending Topics",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -91576,6 +91626,20 @@
    {
     "url": "https://swisswhaleintelligence.com/daily/2026-12-01/",
     "name": "Swiss Whale Intelligence",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/bitcoin-hits-two-year-low-amid-crypto-liquidations-exceeding-1-76-billion",
+    "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/",
+    "name": "Trending Topics",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -91602,6 +91666,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/flash/bitcoin-hits-two-year-low-amid-crypto-liquidations-exceeding-1-76-billion",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -91621,6 +91699,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-03T10:08-05:00",
+    "headline": "Crypto liquidations hit $1.76 billion in 24 hours as bitcoin falls to a two-year low",
+    "summary": "Here's what moved the chain today. One point seven six billion dollars, liquidated.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -91646,11 +91733,13 @@
   "emergency": false,
   "source_urls": [
    "https://en.coin-turk.com/bitcoin-etfs-see-314-million-outflows-ethereum-funds-nearly-flat-in-december-start/",
-   "https://en.coinotag.com/bitcoin-btc-etf-outflows-314m-tenth-straight-day"
+   "https://en.coinotag.com/bitcoin-btc-etf-outflows-314m-tenth-straight-day",
+   "https://www.tokenpost.com/news/investing/67558"
   ],
   "source_names": [
    "CoinTurk",
-   "Coinotag"
+   "Coinotag",
+   "TokenPost"
   ],
   "sources": [
    {
@@ -91663,6 +91752,13 @@
    {
     "url": "https://en.coinotag.com/bitcoin-btc-etf-outflows-314m-tenth-straight-day",
     "name": "Coinotag",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/67558",
+    "name": "TokenPost",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -91679,6 +91775,13 @@
    {
     "url": "https://en.coinotag.com/bitcoin-btc-etf-outflows-314m-tenth-straight-day",
     "name": "Coinotag",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/67558",
+    "name": "TokenPost",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -91705,6 +91808,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/67558",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -91716,7 +91826,17 @@
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-03T10:08-05:00",
+    "headline": "BlackRock's IBIT pulls in $221 million, snapping a 10-day bitcoin ETF outflow streak",
+    "summary": "Psst... BlackRock's ETF pulled in two hundred twenty-one million, snapping a ten-day outflow streak.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -91977,7 +92097,7 @@
   "market_significance": "low",
   "trigger": "price check",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -91996,6 +92116,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-03T10:08-05:00",
+    "headline": "Metaplanet's Superplanet debuts on Nasdaq holding 2,155 BTC",
+    "summary": "Metaplanet's Superplanet debuts on Nasdaq today, holding two thousand one hundred fifty-five bitcoin.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -93642,13 +93771,19 @@
    "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
    "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
    "https://investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
-   "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+   "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+   "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+   "https://www.tokenpost.com/news/investing/67627",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-54k-two-113408571.html"
   ],
   "source_names": [
    "CoinDesk",
    "The Block",
    "Reuters (via Investing.com)",
-   "NSA joint statement"
+   "NSA joint statement",
+   "CoinDesk",
+   "TokenPost",
+   "Yahoo Finance (Stocktwits)"
   ],
   "sources": [
    {
@@ -93679,6 +93814,27 @@
     "kind": "primary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/67627",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-54k-two-113408571.html",
+    "name": "Yahoo Finance (Stocktwits)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -93710,15 +93866,36 @@
     "kind": "primary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/67627",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-54k-two-113408571.html",
+    "name": "Yahoo Finance (Stocktwits)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -93747,6 +93924,27 @@
      "category": "primary",
      "counts": false,
      "note": "primary (known official domain); opened but does not confirm the claim"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/67627",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Yahoo Finance (Stocktwits)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-54k-two-113408571.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -93759,7 +93957,35 @@
   "content_created": true,
   "publication_status": "DRAFTED",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-03T10:15-05:00",
+    "headline": "Crypto stocks tumble as Strategy falls about 15% with bitcoin near $52,000",
+    "summary": "Strategy (MSTR) fell about 13% premarket and 14.7% in early trading as bitcoin sank to about $52,000; Coinbase, Circle and Bitmine also fell sharply before the open. Same sell-off already drafted as st_20261203_d0ca02.",
+    "new_development": false,
+    "level": "IMPORTANT",
+    "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-03T10:15-05:00",
+    "headline": "Post-quantum tokens QRL and ALGO jump as the market sells off on quantum fears",
+    "summary": "QRL rose about 53% to $1.55 and ALGO about 17% while most of the market fell; CoinShares called the sell-off 'misplaced hysteria', saying breaking bitcoin signatures needs over 1,200 error-corrected qubits.",
+    "new_development": false,
+    "level": "BREAKING",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-03T10:15-05:00",
+    "headline": "Solana says its assets will be secured with post-quantum cryptography by end of Q1 2027",
+    "summary": "Reported amid the quantum-driven sell-off; Solana Foundation earlier outlined a phased Falcon-signature rollout.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [
    "6b115d70a852863982b19412"
   ],
@@ -93832,6 +94058,100 @@
   "trigger": "On-chain analysts on X, reported by The Block",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_a72a8a",
+  "headline": "Fed hike odds near 90% for Dec. 9 as 10-year yields top 5%, weighing on bitcoin",
+  "summary": "Ninety percent Fed hike odds, ten-year yields over five percent. Check the yields first.",
+  "detected_at": "2026-12-03T10:08-05:00",
+  "active_since": "2026-12-03T10:08-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "macro",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/he-yi-bitcoin-ethereum-quantum-threat-crypto-crash/",
+   "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+  ],
+  "source_names": [
+   "crypto.news",
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/he-yi-bitcoin-ethereum-quantum-threat-crypto-crash/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/he-yi-bitcoin-ethereum-quantum-threat-crypto-crash/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/he-yi-bitcoin-ethereum-quantum-threat-crypto-crash/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [],
   "posts": [],
