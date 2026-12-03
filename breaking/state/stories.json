@@ -93102,5 +93102,266 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261202_f9b833",
+  "headline": "ApeChain pauses after an exploit unlocks about $9.9 million in APE, and ApeCoin falls about 18%",
+  "summary": "An attacker unlocked roughly 138 million APE, valued near $9.9 million by Blockaid, through a bug in ApeChain. Yuga Labs paused the chain, froze 130 million APE on ApeChain and offered a 10% bounty. APE fell about 18% in 24 hours.",
+  "detected_at": "2026-12-02T19:10-05:00",
+  "active_since": "2026-12-02T19:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "APE"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-02T13:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 9870000,
+   "pct_move_24h": -18
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+   "https://cryptobriefing.com/apecoin-bridge-exploited-138-million-ape/"
+  ],
+  "source_names": [
+   "Cointelegraph",
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/apecoin-bridge-exploited-138-million-ape/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/apecoin-bridge-exploited-138-million-ape/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/apecoin-bridge-exploited-138-million-ape/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Loss is just under the $10M IMPORTANT hack threshold and APE is not a major asset; the only official statement is a Yuga exec post on X.",
+   "hack rule: about $10M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Small-cap layer-3 exploit with a chain pause; relevant to NFT/ApeCoin holders, not market-wide.",
+  "trigger": "Search results for crypto exploits Dec 2",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_fc33c9",
+  "headline": "California sues Kalshi, calling its sports event contracts an illegal gambling platform",
+  "summary": "California Attorney General Rob Bonta filed suit in Sacramento County Superior Court seeking to end Kalshi's sports contracts in the state, plus penalties, restitution and disgorgement. Kalshi says its event contracts fall under the CFTC.",
+  "detected_at": "2026-12-02T19:10-05:00",
+  "active_since": "2026-12-02T19:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.9,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-02T15:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports",
+   "https://www.kcra.com/article/california-bonta-files-lawsuit-against-kalshi-sports-betting/74591707"
+  ],
+  "source_names": [
+   "California Attorney General",
+   "KCRA"
+  ],
+  "sources": [
+   {
+    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports",
+    "name": "California Attorney General",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kcra.com/article/california-bonta-files-lawsuit-against-kalshi-sports-betting/74591707",
+    "name": "KCRA",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports",
+    "name": "California Attorney General",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kcra.com/article/california-bonta-files-lawsuit-against-kalshi-sports-betting/74591707",
+    "name": "KCRA",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "California Attorney General",
+     "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "KCRA",
+     "url": "https://www.kcra.com/article/california-bonta-files-lawsuit-against-kalshi-sports-betting/74591707",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: State lawsuit against a prediction market, not a crypto asset; one more state in an ongoing series of Kalshi suits."
+  ],
+  "market_significance": "Adds to the federal-versus-state fight over prediction markets that crypto platforms are also entering.",
+  "trigger": "The Block latest news, 3:58 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261202_9de4fe",
+  "headline": "Abu Dhabi Securities Exchange to cross-list Grayscale's bitcoin and ether ETFs from Dec. 9",
+  "summary": "The UAE Capital Markets Authority approved cross-listings of the Grayscale Bitcoin Trust ETF and Grayscale Ethereum Staking ETF on the Abu Dhabi Securities Exchange, its first crypto ETFs, with trading set to start Dec. 9.",
+  "detected_at": "2026-12-02T19:10-05:00",
+  "active_since": "2026-12-02T19:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "etf",
+  "event_time": "2026-12-09T00:00+04:00",
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://en.coin-turk.com/abu-dhabi-securities-exchange-to-list-grayscale-bitcoin-and-ethereum-etfs-in-december-2026/"
+  ],
+  "source_names": [
+   "CoinTurk"
+  ],
+  "sources": [
+   {
+    "url": "https://en.coin-turk.com/abu-dhabi-securities-exchange-to-list-grayscale-bitcoin-and-ethereum-etfs-in-december-2026/",
+    "name": "CoinTurk",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://en.coin-turk.com/abu-dhabi-securities-exchange-to-list-grayscale-bitcoin-and-ethereum-etfs-in-december-2026/",
+    "name": "CoinTurk",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinTurk",
+     "url": "https://en.coin-turk.com/abu-dhabi-securities-exchange-to-list-grayscale-bitcoin-and-ethereum-etfs-in-december-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Cross-listing of existing funds, not yet trading, and only one source opened."
+  ],
+  "market_significance": "Small step for Gulf institutional access to crypto ETFs.",
+  "trigger": "Search results for crypto ETF news Dec 2",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
