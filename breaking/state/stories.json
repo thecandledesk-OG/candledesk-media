@@ -93777,7 +93777,9 @@
    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-54k-two-113408571.html",
    "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
    "https://www.financemagnates.com/trending/do-not-ignore-this-ai-security-warnings-rattle-bitcoin-as-it-falls-below-51000/",
-   "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656"
+   "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+   "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+   "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-slump-btc-encryption-and-why-even-crypto-diehards-are-bailing"
   ],
   "source_names": [
    "CoinDesk",
@@ -93789,7 +93791,9 @@
    "Yahoo Finance (Stocktwits)",
    "The Block",
    "Finance Magnates",
-   "The Block"
+   "The Block",
+   "CNBC",
+   "Bloomberg"
   ],
   "sources": [
    {
@@ -93862,6 +93866,20 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-slump-btc-encryption-and-why-even-crypto-diehards-are-bailing",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -93935,6 +93953,20 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-slump-btc-encryption-and-why-even-crypto-diehards-are-bailing",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
@@ -94014,6 +94046,20 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-slump-btc-encryption-and-why-even-crypto-diehards-are-bailing",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -94088,6 +94134,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-03T16:14-05:00",
+    "headline": "Bitcoin's drop reaches about 13% as CNBC and Bloomberg report crypto diehards selling on cryptography fears",
+    "summary": "Follow-up on the same sell-off: CNBC reports bitcoin down about 13% in a day on quantum and cryptography security worries; The Block's ticker showed bitcoin near $52,400, down about 12% in 24 hours. No new primary facts beyond the existing event.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -95191,6 +95246,169 @@
     "verification": "UNVERIFIED"
    }
   ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_ac382a",
+  "headline": "CFTC proposes consumer-protection rules for prediction markets, targeting influencer marketing and gambling-like trading",
+  "summary": "The CFTC released a 226-page proposed rule for exchanges and clearinghouses, including prediction markets like Kalshi and Polymarket. It would require marketing compliance programs, bar undisclosed influencer promotion and casino-like trading, and require customer funds to be kept separate. Comments are due in 60 days.",
+  "detected_at": "2026-12-03T16:14-05:00",
+  "active_since": "2026-12-03T16:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-03T15:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+   "https://www.legalsportsreport.com/289781/cftc-proposes-sportsbook-style-restrictions-on-ads-bonuses-for-prediction-markets/"
+  ],
+  "source_names": [
+   "The Block",
+   "Legal Sports Report"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.legalsportsreport.com/289781/cftc-proposes-sportsbook-style-restrictions-on-ads-bonuses-for-prediction-markets/",
+    "name": "Legal Sports Report",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.legalsportsreport.com/289781/cftc-proposes-sportsbook-style-restrictions-on-ads-bonuses-for-prediction-markets/",
+    "name": "Legal Sports Report",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Legal Sports Report",
+     "url": "https://www.legalsportsreport.com/289781/cftc-proposes-sportsbook-style-restrictions-on-ads-bonuses-for-prediction-markets/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Proposed rule, not final; prediction markets are crypto-adjacent"
+  ],
+  "market_significance": "Shapes how Polymarket and Kalshi can market to U.S. users",
+  "trigger": "The Block report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261203_a6ed90",
+  "headline": "JPMorgan says bitcoin short covering has begun after extreme bearish positioning, as spot ETFs take in about $190 million",
+  "summary": "JPMorgan analysts led by Nikolaos Panigirtzoglou say momentum traders built extreme short positions in bitcoin and gold and now appear to be covering them. U.S. spot bitcoin ETFs took in about $190 million on Wednesday after record November outflows of $6.2 billion, per SoSoValue.",
+  "detected_at": "2026-12-03T16:14-05:00",
+  "active_since": "2026-12-03T16:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-03T15:46-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Analyst note and one day of ETF inflows"
+  ],
+  "market_significance": "First sign of stabilizing flows after a record outflow month",
+  "trigger": "The Block report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
   "posts": [],
   "needs_followup": false
  }
