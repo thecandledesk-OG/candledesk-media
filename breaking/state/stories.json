@@ -93787,7 +93787,9 @@
    "https://www.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-5065978",
    "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-3-2026-bitcoin-slides-12-on-fears-ai-could-crack-crypto-security-nasdaq-gains-0-3-gold-jumps-to-3733/",
    "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026",
-   "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707"
+   "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+   "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+   "https://stockanalysis.com/news/bitcoin-nears-50000-quantum-safe-tokens-rise/"
   ],
   "source_names": [
    "CoinDesk",
@@ -93809,7 +93811,9 @@
    "Reuters via Investing.com",
    "Eurasia Business News",
    "KuCoin News",
-   "The Block"
+   "The Block",
+   "The Block",
+   "StockAnalysis (Reuters)"
   ],
   "sources": [
    {
@@ -93953,6 +93957,21 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://stockanalysis.com/news/bitcoin-nears-50000-quantum-safe-tokens-rise/",
+    "name": "StockAnalysis (Reuters)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
    }
   ],
   "gate_sources": [
@@ -94097,6 +94116,21 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://stockanalysis.com/news/bitcoin-nears-50000-quantum-safe-tokens-rise/",
+    "name": "StockAnalysis (Reuters)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
    }
   ],
   "verification_status": "VERIFIED",
@@ -94246,6 +94280,20 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "StockAnalysis (Reuters)",
+     "url": "https://stockanalysis.com/news/bitcoin-nears-50000-quantum-safe-tokens-rise/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -94365,6 +94413,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-04T07:20-05:00",
+    "headline": "Bitcoin slides toward $50,000, its lowest since August 2024, as spot ETFs shed $716 million",
+    "summary": "Bitcoin fell to about $50,330 early Friday, its lowest since August 2024, about 15% lower over two days but around 3% on the day. Spot bitcoin ETFs saw $715.6 million in net outflows on Thursday on more than $10 billion in volume; ether ETFs lost $155 million. Glassnode called Thursday the largest capitulation day ever, with about $4 billion in realized losses. Ether hit a 20-month low near $1,550.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -96144,6 +96201,407 @@
   ],
   "market_significance": "Leadership change at a major DeFi protocol.",
   "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_dca0c4",
+  "headline": "Metaplanet says it may sell about 15% of its bitcoin and drops its 100,000 BTC year-end target",
+  "summary": "Japan's Metaplanet, the second-largest public bitcoin treasury company, revised its capital allocation policy on Dec. 4 to allow selling roughly 15% of its bitcoin holdings (about 6,600 BTC based on its last reported 44,000 BTC, roughly $340-400 million). No sale has been decided; any sales would be staged. It withdrew its 100,000 BTC end-2026 target and removed the end-2027 deadline for 210,000 BTC. Proceeds could fund share buybacks or preferred share redemptions. Its shares fell about 6.9% in Tokyo.",
+  "detected_at": "2026-12-04T07:20-05:00",
+  "active_since": "2026-12-04T07:20-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.85,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-04T04:00Z",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+   "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal/",
+   "https://finance.yahoo.com/markets/crypto/articles/metaplanet-may-sell-15-bitcoin-105216128.html",
+   "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+   "https://www.bloomberg.com/news/articles/2026-12-04/second-biggest-bitcoin-hoarder-metaplanet-weighs-crypto-sales"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "Unchained",
+   "Yahoo Finance (CCN)",
+   "Metaplanet disclosure",
+   "Bloomberg"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/metaplanet-may-sell-15-bitcoin-105216128.html",
+    "name": "Yahoo Finance (CCN)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "CCN"
+   },
+   {
+    "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+    "name": "Metaplanet disclosure",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/second-biggest-bitcoin-hoarder-metaplanet-weighs-crypto-sales",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/metaplanet-may-sell-15-bitcoin-105216128.html",
+    "name": "Yahoo Finance (CCN)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "CCN"
+   },
+   {
+    "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+    "name": "Metaplanet disclosure",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/second-biggest-bitcoin-hoarder-metaplanet-weighs-crypto-sales",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 3,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance (CCN)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/metaplanet-may-sell-15-bitcoin-105216128.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Metaplanet disclosure",
+     "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/second-biggest-bitcoin-hoarder-metaplanet-weighs-crypto-sales",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Official policy revision by the second-largest corporate bitcoin holder, confirmed by CoinDesk and Unchained, with the company's disclosure PDF cited."
+  ],
+  "market_significance": "First major bitcoin treasury company to formally write possible BTC sales into its policy, during a two-year-low sell-off; a shift in the corporate-treasury buyer story.",
+  "trigger": "Metaplanet capital allocation policy revision, Dec. 4 2026",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b12b151a92ecef4d70a26a1",
+   "6b12b152de3aca96b11da804",
+   "6b12b1524634e9bf7eed8695"
+  ],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_4cbaf8",
+  "headline": "Ripple pulls the XRP Ledger's post-quantum target forward to 2027 as XRP drops below $0.85",
+  "summary": "Ripple CEO Brad Garlinghouse said 2028 is no longer soon enough and moved the XRPL post-quantum target to 2027, with a full roadmap promised by the end of 2026. XRP fell to about $0.84, its lowest since November 2024, down about 8% in 24 hours.",
+  "detected_at": "2026-12-04T07:20-05:00",
+  "active_since": "2026-12-04T07:20-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "XRP"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -8.2
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://news.bitcoin.com/crypto-news/ripple-xrp-quantum-safe-2027-garlinghouse-xrp-price/",
+   "https://x.com/bgarlinghouse/status/2128639787938492692"
+  ],
+  "source_names": [
+   "Bitcoin.com News",
+   "Brad Garlinghouse on X"
+  ],
+  "sources": [
+   {
+    "url": "https://news.bitcoin.com/crypto-news/ripple-xrp-quantum-safe-2027-garlinghouse-xrp-price/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/bgarlinghouse/status/2128639787938492692",
+    "name": "Brad Garlinghouse on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://news.bitcoin.com/crypto-news/ripple-xrp-quantum-safe-2027-garlinghouse-xrp-price/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/bgarlinghouse/status/2128639787938492692",
+    "name": "Brad Garlinghouse on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/crypto-news/ripple-xrp-quantum-safe-2027-garlinghouse-xrp-price/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Brad Garlinghouse on X",
+     "url": "https://x.com/bgarlinghouse/status/2128639787938492692",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Roadmap announcement, nothing live yet; XRP move below threshold."
+  ],
+  "market_significance": "Daily-show lead.",
+  "trigger": "Garlinghouse post Dec. 3",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_f97b23",
+  "headline": "Hyperliquid says it will move its layer-1 to post-quantum cryptography, with a proposal due in Q1 2027",
+  "summary": "Hyperliquid said it is moving its L1 to post-quantum cryptography, that assets are safe against known attacks today and users need take no action; a proposal is expected in Q1 2027.",
+  "detected_at": "2026-12-04T07:20-05:00",
+  "active_since": "2026-12-04T07:20-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "HYPE"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://x.com/HyperliquidX/status/2128757622732197970"
+  ],
+  "source_names": [
+   "Hyperliquid on X"
+  ],
+  "sources": [
+   {
+    "url": "https://x.com/HyperliquidX/status/2128757622732197970",
+    "name": "Hyperliquid on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://x.com/HyperliquidX/status/2128757622732197970",
+    "name": "Hyperliquid on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Hyperliquid on X",
+     "url": "https://x.com/HyperliquidX/status/2128757622732197970",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Roadmap only, social source."
+  ],
+  "market_significance": "Daily-show lead.",
+  "trigger": "Hyperliquid post",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_fe9841",
+  "headline": "21-year-old charged with stealing over $6 million from Coinbase users by posing as support",
+  "summary": "Christian Nieves, 21, was arrested in Pennsylvania on Dec. 3 and charged with stealing more than $6 million from over 50 Coinbase users by impersonating support staff.",
+  "detected_at": "2026-12-04T07:20-05:00",
+  "active_since": "2026-12-04T07:20-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [],
+  "event_type": "legal",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://x.com/Cointelegraph/status/2128738663567597798"
+  ],
+  "source_names": [
+   "Cointelegraph on X"
+  ],
+  "sources": [
+   {
+    "url": "https://x.com/Cointelegraph/status/2128738663567597798",
+    "name": "Cointelegraph on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://x.com/Cointelegraph/status/2128738663567597798",
+    "name": "Cointelegraph on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph on X",
+     "url": "https://x.com/Cointelegraph/status/2128738663567597798",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Single social-sourced report."
+  ],
+  "market_significance": "Scam-awareness lead.",
+  "trigger": "Arrest Dec. 3",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],

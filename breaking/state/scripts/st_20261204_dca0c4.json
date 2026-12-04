@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261204_dca0c4",
+ "date_label": "DEC 4",
+ "headline": "Metaplanet may sell about 15% of its bitcoin and drops its 100,000 BTC target",
+ "sources": [
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
+  },
+  {
+   "name": "Unchained",
+   "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal/"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "One of the biggest corporate bitcoin buyers just said it may start selling. Here's what changed.",
+   "chunks": [
+    "Big buyer *may sell*",
+    "Corporate bitcoin",
+    "Here's what changed"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "Japan's Metaplanet changed its policy to allow selling about fifteen percent of its bitcoin, roughly sixty-six hundred coins. It also dropped its goal of holding one hundred thousand bitcoin by the end of this year.",
+   "chunks": [
+    "*Up to fifteen percent*",
+    "About 6,600 coins",
+    "100K goal dropped"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "CoinDesk · Unchained"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. Companies stacking bitcoin were a steady source of buying. A top holder writing sales into its rules changes that story.",
+   "chunks": [
+    "Treasury buyers",
+    "*Steady demand*",
+    "That story shifts"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. No sale has been decided. Any selling would come in stages, and the money could go to buying back its own shares, which fell about seven percent in Tokyo.",
+   "chunks": [
+    "*No sale decided*",
+    "Would come in stages",
+    "Shares down 7%"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch Metaplanet's next holdings update, any coins on the move, and whether other treasury companies follow.",
+   "chunks": [
+    "Next holdings update",
+    "*Coins moving?*",
+    "Do others follow"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
