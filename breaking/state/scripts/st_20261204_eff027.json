@@ -1,0 +1,31 @@
+{
+ "story_id": "st_20261204_eff027",
+ "date_label": "DEC 4",
+ "headline": "Bitcoin falls below $50,000 for the first time since 2024",
+ "sources": [
+  {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"},
+  {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-breaks-key-50000-level-and-dips-lower-as-quantum-computing-fears-mount-203914033.html"}
+ ],
+ "scenes": [
+  {"beat": "hook", "who": "ledger",
+   "vo": "Bitcoin just lost fifty thousand dollars for the first time since twenty twenty-four. Here's what changed.",
+   "chunks": ["Bitcoin *below 50K*", "First time since 2024", "Here's what changed"]},
+  {"beat": "what_happened", "who": "ledger",
+   "vo": "Bitcoin slid to about forty-eight thousand dollars on Friday, down around eight percent in a day. Its total value fell under one trillion dollars. Ether, XRP and solana dropped too.",
+   "chunks": ["*Near 48K*", "Down about 8%", "Under $1 trillion"],
+   "stat": {"label": "Sources", "text": "CoinDesk · Yahoo Finance"}},
+  {"beat": "why_it_matters", "who": "bruno",
+   "vo": "Here's why traders are watching it. Fear readings hit their lowest in over three years, and some big holders were buying during Thursday's drop.",
+   "chunks": ["*Extreme fear*", "Lowest in 3 years", "Big holders buying"]},
+  {"beat": "why_it_matters", "who": "ursa",
+   "vo": "The catch. The selling is tied to fears that AI and future quantum computers could weaken bitcoin's encryption, plus falling tech stocks. Neither worry has gone away.",
+   "chunks": ["*Encryption fears*", "Tech stocks falling", "Not resolved yet"]},
+  {"beat": "watch_next", "who": "moby",
+   "vo": "Here's what happens next. Watch the weekend price action, spot ETF flows on Monday, and the bitcoin developers' quantum plan due by the end of January.",
+   "chunks": ["Weekend trading", "*ETF flows Monday*", "Quantum plan in Jan"]},
+  {"beat": "cta", "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"}
+ ]
+}
