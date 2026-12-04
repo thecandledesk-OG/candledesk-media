@@ -93789,7 +93789,10 @@
    "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026",
    "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
    "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-   "https://stockanalysis.com/news/bitcoin-nears-50000-quantum-safe-tokens-rise/"
+   "https://stockanalysis.com/news/bitcoin-nears-50000-quantum-safe-tokens-rise/",
+   "https://cryptobriefing.com/quantum-resistant-ledger-surges-nsa-advisory/",
+   "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+   "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
   ],
   "source_names": [
    "CoinDesk",
@@ -93813,7 +93816,10 @@
    "KuCoin News",
    "The Block",
    "The Block",
-   "StockAnalysis (Reuters)"
+   "StockAnalysis (Reuters)",
+   "Crypto Briefing",
+   "CoinDesk",
+   "FinanceFeeds"
   ],
   "sources": [
    {
@@ -93972,6 +93978,27 @@
     "checked": true,
     "confirms": true,
     "origin": "Reuters"
+   },
+   {
+    "url": "https://cryptobriefing.com/quantum-resistant-ledger-surges-nsa-advisory/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/",
+    "name": "FinanceFeeds",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -94131,6 +94158,27 @@
     "checked": true,
     "confirms": true,
     "origin": "Reuters"
+   },
+   {
+    "url": "https://cryptobriefing.com/quantum-resistant-ledger-surges-nsa-advisory/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/",
+    "name": "FinanceFeeds",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
@@ -94294,6 +94342,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/quantum-resistant-ledger-surges-nsa-advisory/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -94423,6 +94492,33 @@
     "level": "NORMAL",
     "sources_added": 2,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-04T10:13-05:00",
+    "headline": "Quantum Resistant Ledger jumps about 50% after NSA advisory",
+    "summary": "Quantum-safe coins ripped. Quantum Resistant Ledger jumped about fifty percent in a day.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-04T10:15-05:00",
+    "headline": "Bitcoin tests $50,000 and heads for a ninth straight weekly loss as an AI stock sell-off spreads",
+    "summary": "Bitcoin touched about $50,100, its lowest since 2024, as Nasdaq futures fell on an OpenAI revenue report; the Fear and Greed index hit 4. Move today is about 4-6%, below thresholds; continuation of Thursday's drop.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-04T10:15-05:00",
+    "headline": "Spot bitcoin ETFs lose $715.6 million on Thursday, the largest daily outflow since May",
+    "summary": "U.S. spot bitcoin ETFs saw $715.6 million in net outflows on Dec. 3, the most since May.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [
@@ -94450,15 +94546,24 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608"
+   "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+   "https://www.kucoin.com/news/flash/early-miner-transfers-3-700-btc-worth-195m-dormant-since-2009"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "KuCoin"
   ],
   "sources": [
    {
     "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/early-miner-transfers-3-700-btc-worth-195m-dormant-since-2009",
+    "name": "KuCoin",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -94468,6 +94573,13 @@
    {
     "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/early-miner-transfers-3-700-btc-worth-195m-dormant-since-2009",
+    "name": "KuCoin",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -94487,6 +94599,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/flash/early-miner-transfers-3-700-btc-worth-195m-dormant-since-2009",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -94496,9 +94615,19 @@
   "market_significance": "Possible move of quantum-exposed old coins to newer address types.",
   "trigger": "On-chain analysts on X, reported by The Block",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-04T10:13-05:00",
+    "headline": "3,700 BTC mined in 2009 moves after 17 years dormant",
+    "summary": "Psst... coins mined in two thousand nine just moved. Thirty-seven hundred Bitcoin!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -95226,10 +95355,14 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift"
+   "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+   "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+   "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
   ],
   "source_names": [
-   "CoinDesk"
+   "CoinDesk",
+   "CoinDesk",
+   "KuCoin"
   ],
   "sources": [
    {
@@ -95237,6 +95370,20 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -95247,15 +95394,29 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -95263,6 +95424,20 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -95282,6 +95457,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-04T10:15-05:00",
+    "headline": "Zcash jumps about 26% as quantum-resistant tokens rally while bitcoin falls",
+    "summary": "ZEC rose about 26% over 24 hours on quantum-resistant upgrade proposals; Algorand and Starknet also gained.",
+    "new_development": false,
+    "level": "BREAKING",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -96602,6 +96786,378 @@
   ],
   "market_significance": "Scam-awareness lead.",
   "trigger": "Arrest Dec. 3",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_eff027",
+  "headline": "Bitcoin sinks about 12% to near $52,000, a two-year low",
+  "summary": "Here's what moved the chain today. Bitcoin sank twelve percent, to fifty-two thousand dollars.",
+  "detected_at": "2026-12-04T10:13-05:00",
+  "active_since": "2026-12-04T10:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion",
+   "https://www.tokenpost.com/news/investing/67948",
+   "https://cryptoticker.io/en/crypto-crash-crypto-news-quantum-warning-bitcoin-low-2024/"
+  ],
+  "source_names": [
+   "Analytics Insight",
+   "TokenPost",
+   "CryptoTicker"
+  ],
+  "sources": [
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion",
+    "name": "Analytics Insight",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/67948",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-crash-crypto-news-quantum-warning-bitcoin-low-2024/",
+    "name": "CryptoTicker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion",
+    "name": "Analytics Insight",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/67948",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-crash-crypto-news-quantum-warning-bitcoin-low-2024/",
+    "name": "CryptoTicker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Analytics Insight",
+     "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/67948",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-crash-crypto-news-quantum-warning-bitcoin-low-2024/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-04T10:13-05:00",
+    "headline": "Coinbase says bitcoin signatures are not affected by the new quantum research",
+    "summary": "Green candles only! No quantum computer has ever forged a Bitcoin signature. Not one!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-04T10:13-05:00",
+    "headline": "Fed hike odds near 89% as jobs data lands today",
+    "summary": "Check the yields first. Fed hike odds sit near eighty-nine percent, and jobs data lands today.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_07b703",
+  "headline": "U.S. unexpectedly loses 6,000 jobs in November as bitcoin bounces back toward $52,500",
+  "summary": "November payrolls showed a loss of 6,000 jobs against an expected gain of about 90,000; unemployment fell to 4%. Bitcoin briefly rose to about $52,500 after dipping near $50,000. Fed hike odds for Dec. 9 stayed above 90%.",
+  "detected_at": "2026-12-04T10:15-05:00",
+  "active_since": "2026-12-04T10:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "macro",
+  "event_time": "2026-12-04T08:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.tokenpost.com/news/investing/68583",
+   "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data"
+  ],
+  "source_names": [
+   "TokenPost",
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tokenpost.com/news/investing/68583",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.tokenpost.com/news/investing/68583",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/68583",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Macro data point with a modest crypto reaction; no crypto-specific event."
+  ],
+  "market_significance": "Shapes rate expectations ahead of the Dec. 9 Fed meeting.",
+  "trigger": "BLS November jobs report, 8:30 AM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_14d2a9",
+  "headline": "Glassnode data show $4 billion in realized bitcoin losses in its largest capitulation day on record",
+  "summary": "CNBC, citing Glassnode, reported about $4 billion in realized losses on Thursday, called the largest capitulation day ever.",
+  "detected_at": "2026-12-04T10:15-05:00",
+  "active_since": "2026-12-04T10:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.marketalleys.com/post/bitcoin-sees-largest-capitulation-day-on-record-cnbc-reports-2026-12-04"
+  ],
+  "source_names": [
+   "MarketAlleys (citing CNBC)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.marketalleys.com/post/bitcoin-sees-largest-capitulation-day-on-record-cnbc-reports-2026-12-04",
+    "name": "MarketAlleys (citing CNBC)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CNBC"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.marketalleys.com/post/bitcoin-sees-largest-capitulation-day-on-record-cnbc-reports-2026-12-04",
+    "name": "MarketAlleys (citing CNBC)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CNBC"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "MarketAlleys (citing CNBC)",
+     "url": "https://www.marketalleys.com/post/bitcoin-sees-largest-capitulation-day-on-record-cnbc-reports-2026-12-04",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: On-chain stat tied to Thursday's drop; only a secondary summary opened."
+  ],
+  "market_significance": "Context for the sell-off.",
+  "trigger": "on-chain data",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_e10639",
+  "headline": "Coinbase Exchange schedules a four-hour system upgrade for Dec. 5",
+  "summary": "Coinbase Exchange plans a four-hour system upgrade on Dec. 5.",
+  "detected_at": "2026-12-04T10:15-05:00",
+  "active_since": "2026-12-04T10:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-05",
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptobriefing.com/coinbase-exchange-system-upgrade-december-5/"
+  ],
+  "source_names": [
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptobriefing.com/coinbase-exchange-system-upgrade-december-5/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptobriefing.com/coinbase-exchange-system-upgrade-december-5/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/coinbase-exchange-system-upgrade-december-5/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Scheduled maintenance, not yet happened."
+  ],
+  "market_significance": "Traders may see a trading pause.",
+  "trigger": "exchange notice",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
