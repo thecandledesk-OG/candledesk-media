@@ -1,31 +1,82 @@
 {
  "story_id": "st_20261204_eff027",
  "date_label": "DEC 4",
- "headline": "Bitcoin drops below $46,000, down about 14% in 24 hours",
+ "headline": "Bitcoin briefly hits about $41,700 as forced selling sweeps crypto",
  "sources": [
-  {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"},
-  {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html"}
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+  },
+  {
+   "name": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+  }
  ],
  "scenes": [
-  {"beat": "hook", "who": "ledger",
-   "vo": "Bitcoin just fell below forty-six thousand dollars, its lowest level since early twenty twenty-four. Here's what changed.",
-   "chunks": ["Bitcoin *below 46K*", "Lowest since early 2024", "Here's what changed"]},
-  {"beat": "what_happened", "who": "ledger",
-   "vo": "Friday evening the slide deepened. Bitcoin touched about forty-two thousand seven hundred, down roughly fourteen percent in a day. Ether, XRP and solana fell even harder in percentage terms.",
-   "chunks": ["*Low near 42.7K*", "Down about 14%", "Altcoins hit harder"],
-   "stat": {"label": "Sources", "text": "CoinDesk · Yahoo Finance"}},
-  {"beat": "why_it_matters", "who": "bruno",
-   "vo": "Here's why traders are watching it. Bitcoin has now given back every gain since the spot ETFs launched, and fear gauges sit near record lows.",
-   "chunks": ["*All ETF-era gains gone*", "Fear near record lows", "Traders on alert"]},
-  {"beat": "why_it_matters", "who": "ursa",
-   "vo": "The catch. The selling is tied to fears that AI could speed up threats to bitcoin's encryption. Officials say there's no immediate threat, but the fear hasn't faded.",
-   "chunks": ["*Encryption fears*", "No immediate threat", "Fear still there"]},
-  {"beat": "watch_next", "who": "moby",
-   "vo": "Here's what happens next. Watch weekend trading, spot ETF flows on Monday, and the Federal Reserve's rate decision on December ninth.",
-   "chunks": ["Weekend trading", "*ETF flows Monday*", "Fed decision Dec 9"]},
-  {"beat": "cta", "who": "all",
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "Bitcoin briefly fell to about forty-one thousand seven hundred dollars Friday night, as forced selling swept the market. Here's what changed.",
+   "chunks": [
+    "Bitcoin *near 41.7K*",
+    "Forced selling",
+    "Here's what changed"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "After the plunge, bitcoin steadied near forty-four thousand. CoinDesk puts the daily drop near sixteen percent. Ether, XRP and solana fell about as hard.",
+   "chunks": [
+    "Steadied near 44K",
+    "*Down about 16%*",
+    "Altcoins fell too"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "CoinDesk · The Block"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. Some buyers stepped in. Twenty One Capital added about a hundred bitcoin Friday, and one lender says borrowers are meeting margin calls so far.",
+   "chunks": [
+    "Some *buyers stepped in*",
+    "Twenty One added BTC",
+    "Calls being met"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. Margin calls are going out across the industry. Trump Media sent twenty-five million dollars to cover one, Reuters reports. Another slide could force more selling.",
+   "chunks": [
+    "*Margin calls* out",
+    "Trump Media paid 25M",
+    "Risk of more selling"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch weekend trading, spot ETF flows on Monday, and the Fed's rate decision on December ninth.",
+   "chunks": [
+    "Weekend trading",
+    "*ETF flows Monday*",
+    "Fed decision Dec 9"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
    "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
-   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
-   "foot": "NOT FINANCIAL ADVICE"}
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
  ]
 }

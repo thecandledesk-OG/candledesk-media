@@ -96894,10 +96894,10 @@
   "headline": "Bitcoin sinks about 12% to near $52,000, a two-year low",
   "summary": "Here's what moved the chain today. Bitcoin sank twelve percent, to fifty-two thousand dollars.",
   "detected_at": "2026-12-04T10:13-05:00",
-  "active_since": "2026-12-04T19:20-05:00",
+  "active_since": "2026-12-04T22:10-05:00",
   "classification": "BREAKING",
   "proposed_level": "NORMAL",
-  "confidence": 0.85,
+  "confidence": 0.9,
   "assets": [
    "BTC",
    "TOTAL_MARKET"
@@ -96917,7 +96917,10 @@
    "https://cryptobriefing.com/bitcoin-falls-below-50000-since-august-2024/",
    "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
    "https://cryptobriefing.com/bitcoin-below-45000-ethereum-below-1400/",
-   "https://tass.com/economy/2230001"
+   "https://tass.com/economy/2230001",
+   "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+   "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000"
   ],
   "source_names": [
    "Analytics Insight",
@@ -96929,7 +96932,10 @@
    "Crypto Briefing",
    "Yahoo Finance",
    "Crypto Briefing",
-   "TASS"
+   "TASS",
+   "CoinDesk",
+   "The Block",
+   "Bitcoin Magazine"
   ],
   "sources": [
    {
@@ -97001,33 +97007,54 @@
     "kind": "other",
     "checked": true,
     "confirms": true
-   }
-  ],
-  "gate_sources": [
+   },
    {
-    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
    },
    {
-    "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
-    "name": "Yahoo Finance",
+    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+    "name": "The Block",
     "kind": "secondary",
     "checked": true,
     "confirms": true
    },
    {
-    "url": "https://cryptobriefing.com/bitcoin-below-45000-ethereum-below-1400/",
-    "name": "Crypto Briefing",
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+    "name": "Bitcoin Magazine",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+    "name": "CoinDesk",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    },
    {
-    "url": "https://tass.com/economy/2230001",
-    "name": "TASS",
+    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+    "name": "CoinDesk (markets)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+    "name": "Bitcoin Magazine",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -97043,28 +97070,28 @@
    "sources_checked": [
     {
      "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk (markets)",
      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
     },
     {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
     },
     {
-     "name": "Crypto Briefing",
-     "url": "https://cryptobriefing.com/bitcoin-below-45000-ethereum-below-1400/",
-     "category": "other",
-     "counts": false,
-     "note": "not on the credible list — logged as evidence only"
-    },
-    {
-     "name": "TASS",
-     "url": "https://tass.com/economy/2230001",
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -97119,6 +97146,15 @@
     "level": "BREAKING",
     "sources_added": 3,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-04T22:10-05:00",
+    "headline": "Bitcoin crashes below $45,000 in an evening liquidation cascade, down about 13% to 16% in a day",
+    "summary": "Bitcoin dropped about 13% in roughly 35 minutes after 5:30 PM ET Friday, touching about $41,700 before steadying near $44,000 to $44,600. It is down roughly 13% to 16% over 24 hours and trades at its lowest level since early 2024. Ether, XRP and solana fell about as hard. Margin calls went out across lenders, including one on Trump Media's bitcoin-backed loan. No single trigger has been confirmed; an online rumor about an OpenAI cryptography breakthrough was denied by an OpenAI researcher.",
+    "new_development": true,
+    "level": "BREAKING",
+    "sources_added": 3,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [
@@ -97127,7 +97163,10 @@
    "6b132e2c8375ebce2d84f4a0",
    "6b1359e2440ea314294694e6",
    "6b1359e3440ea31429469533",
-   "6b1359e47dfe7571aa126c50"
+   "6b1359e47dfe7571aa126c50",
+   "6b1382a1a9e9f3efc0f8f0ca",
+   "6b1382a2440ea3142957d1cf",
+   "6b1382a2553e4aa09ce37b81"
   ],
   "needs_followup": false
  },
@@ -97758,9 +97797,13 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
+   "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+   "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
   ],
   "source_names": [
+   "CoinDesk",
+   "The Block",
    "CoinDesk"
   ],
   "sources": [
@@ -97771,11 +97814,43 @@
     "checked": true,
     "confirms": true,
     "origin": "Reuters"
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
    }
   ],
   "gate_sources": [
    {
     "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
@@ -97797,6 +97872,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -97808,7 +97897,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-04T22:10-05:00",
+    "headline": "Trump Media sends $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan",
+    "summary": "Reuters reported, and The Block and CoinDesk relayed, that Trump Media sent $25 million to meet a margin call from Blockchain.com after bitcoin's slide. Maple Finance says margin calls are going out to institutional borrowers across the industry.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -97945,6 +98044,217 @@
   ],
   "market_significance": "Largest corporate bitcoin holder under pressure.",
   "trigger": "news report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_25e0d1",
+  "headline": "Fidelity files for NEAR and Hyperliquid ETFs",
+  "summary": "Fidelity has filed for exchange-traded funds tied to the NEAR and Hyperliquid tokens, per The Block.",
+  "detected_at": "2026-12-04T22:10-05:00",
+  "active_since": "2026-12-04T22:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "NEAR",
+   "HYPE"
+  ],
+  "event_type": "etf",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: An ETF filing, not a decision."
+  ],
+  "market_significance": "More altcoin ETF filings from a major issuer.",
+  "trigger": "Filing",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_9a8f91",
+  "headline": "Democrats push to block World Liberty Financial's bank charter after crypto turmoil",
+  "summary": "Democratic lawmakers are seeking to stop World Liberty Financial from getting a bank charter, per The Block.",
+  "detected_at": "2026-12-04T22:10-05:00",
+  "active_since": "2026-12-04T22:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Lawmaker pressure, no regulatory decision."
+  ],
+  "market_significance": "Political scrutiny of a Trump-linked crypto firm.",
+  "trigger": "Letter/push by Democrats",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261204_6ab17e",
+  "headline": "Twenty One Capital passes Metaplanet as the second-largest public bitcoin treasury",
+  "summary": "Twenty One Capital bought about 101 BTC on Friday, bringing it to roughly 44,035 BTC and past Metaplanet, which has said it may sell up to 15% of its bitcoin.",
+  "detected_at": "2026-12-04T22:10-05:00",
+  "active_since": "2026-12-04T22:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Treasury ranking change."
+  ],
+  "market_significance": "Corporate buyers still adding during the sell-off.",
+  "trigger": "Purchase disclosure",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
