@@ -91577,13 +91577,15 @@
    "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/",
    "https://swisswhaleintelligence.com/daily/2026-12-01/",
    "https://www.kucoin.com/news/flash/bitcoin-hits-two-year-low-amid-crypto-liquidations-exceeding-1-76-billion",
-   "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/"
+   "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/",
+   "https://crypto.news/bitcoin-etf-outflows-december-4-2026/"
   ],
   "source_names": [
    "crypto.news",
    "Swiss Whale Intelligence",
    "KuCoin",
-   "Trending Topics"
+   "Trending Topics",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -91610,6 +91612,13 @@
    {
     "url": "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/",
     "name": "Trending Topics",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
+    "name": "crypto.news",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -91640,6 +91649,13 @@
    {
     "url": "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/",
     "name": "Trending Topics",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
+    "name": "crypto.news",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -91680,6 +91696,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -91708,6 +91731,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-05T10:08-05:00",
+    "headline": "Bitcoin ETFs lose $1.8 billion this week",
+    "summary": "Psst... big wallets are moving. Bitcoin ETFs lost one point eight billion dollars this week.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -94747,11 +94779,13 @@
   "emergency": false,
   "source_urls": [
    "https://crypto.news/he-yi-bitcoin-ethereum-quantum-threat-crypto-crash/",
-   "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+   "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+   "https://cryptoticker.io/en/fed-rate-decision-us-inflation-bitcoin-two-dates/"
   ],
   "source_names": [
    "crypto.news",
-   "CoinDesk"
+   "CoinDesk",
+   "CryptoTicker"
   ],
   "sources": [
    {
@@ -94764,6 +94798,13 @@
    {
     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
     "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/fed-rate-decision-us-inflation-bitcoin-two-dates/",
+    "name": "CryptoTicker",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -94780,6 +94821,13 @@
    {
     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
     "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/fed-rate-decision-us-inflation-bitcoin-two-dates/",
+    "name": "CryptoTicker",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -94806,6 +94854,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/fed-rate-decision-us-inflation-bitcoin-two-dates/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -94817,7 +94872,17 @@
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-05T10:08-05:00",
+    "headline": "Fed hike odds top 90% before the Dec. 9 meeting",
+    "summary": "Check the yields first. Fed hike odds top ninety percent before the December ninth meeting.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -96923,7 +96988,9 @@
    "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
    "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
    "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
-   "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f"
+   "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f",
+   "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx",
+   "https://futureaitechx.com/crypto/daily-market-update-december-5-2026"
   ],
   "source_names": [
    "Analytics Insight",
@@ -96941,7 +97008,9 @@
    "Bitcoin Magazine",
    "Yahoo Finance",
    "GN Crypto",
-   "Stockcircle"
+   "Stockcircle",
+   "TheStreet",
+   "FutureAITechX"
   ],
   "sources": [
    {
@@ -97055,6 +97124,20 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx",
+    "name": "TheStreet",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://futureaitechx.com/crypto/daily-market-update-december-5-2026",
+    "name": "FutureAITechX",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97104,6 +97187,20 @@
     "url": "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f",
     "name": "Stockcircle",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx",
+    "name": "TheStreet",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://futureaitechx.com/crypto/daily-market-update-december-5-2026",
+    "name": "FutureAITechX",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -97161,6 +97258,20 @@
     {
      "name": "Stockcircle",
      "url": "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TheStreet",
+     "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "FutureAITechX",
+     "url": "https://futureaitechx.com/crypto/daily-market-update-december-5-2026",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -97232,6 +97343,15 @@
     "new_development": false,
     "level": "BREAKING",
     "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-05T10:08-05:00",
+    "headline": "Bitcoin drops 14%, briefly under $42,000",
+    "summary": "Here's what moved the chain today. Bitcoin dropped fourteen percent, briefly under forty-two thousand.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -97360,10 +97480,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.marketalleys.com/post/bitcoin-sees-largest-capitulation-day-on-record-cnbc-reports-2026-12-04"
+   "https://www.marketalleys.com/post/bitcoin-sees-largest-capitulation-day-on-record-cnbc-reports-2026-12-04",
+   "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months"
   ],
   "source_names": [
-   "MarketAlleys (citing CNBC)"
+   "MarketAlleys (citing CNBC)",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -97373,6 +97495,13 @@
     "checked": true,
     "confirms": true,
     "origin": "CNBC"
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97383,15 +97512,22 @@
     "checked": true,
     "confirms": true,
     "origin": "CNBC"
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "MarketAlleys (citing CNBC)",
@@ -97399,6 +97535,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -97408,9 +97551,19 @@
   "market_significance": "Context for the sell-off.",
   "trigger": "on-chain data",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-05T10:08-05:00",
+    "headline": "Record $4 billion capitulation day as Ark buys Coinbase and Circle shares",
+    "summary": "Green candles only! Record capitulation day, and Ark scooped up Coinbase and Circle shares.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -98333,6 +98486,260 @@
   ],
   "market_significance": "Corporate buyers still adding during the sell-off.",
   "trigger": "Purchase disclosure",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261205_23d62e",
+  "headline": "OpenAI denies viral rumor of an encryption breakthrough",
+  "summary": "A viral rumor claimed an OpenAI encryption breakthrough. OpenAI says: we do not have this result.",
+  "detected_at": "2026-12-05T10:08-05:00",
+  "active_since": "2026-12-05T10:08-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptonews.net/news/bitcoin/33853737/",
+   "https://www.business-standard.com/markets/cryptocurrency/bitcoin-tumbles-below-42-000-for-first-time-in-nearly-three-years-126120500228_1.html",
+   "https://ph.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-2737236",
+   "https://www.ibtimes.com.au/bitcoin-plunges-quantum-encryption-fears-selloff-1879828",
+   "https://forklog.com/en/bitcoin-drops-below-42000-as-crypto-market-liquidations-hit-3-93-billion/"
+  ],
+  "source_names": [
+   "CoinDesk via cryptonews.net",
+   "Business Standard (Bloomberg)",
+   "Investing.com",
+   "IBTimes Australia",
+   "ForkLog"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptonews.net/news/bitcoin/33853737/",
+    "name": "CoinDesk via cryptonews.net",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.business-standard.com/markets/cryptocurrency/bitcoin-tumbles-below-42-000-for-first-time-in-nearly-three-years-126120500228_1.html",
+    "name": "Business Standard (Bloomberg)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-2737236",
+    "name": "Investing.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.ibtimes.com.au/bitcoin-plunges-quantum-encryption-fears-selloff-1879828",
+    "name": "IBTimes Australia",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://forklog.com/en/bitcoin-drops-below-42000-as-crypto-market-liquidations-hit-3-93-billion/",
+    "name": "ForkLog",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptonews.net/news/bitcoin/33853737/",
+    "name": "CoinDesk via cryptonews.net",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.business-standard.com/markets/cryptocurrency/bitcoin-tumbles-below-42-000-for-first-time-in-nearly-three-years-126120500228_1.html",
+    "name": "Business Standard (Bloomberg)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-2737236",
+    "name": "Investing.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.ibtimes.com.au/bitcoin-plunges-quantum-encryption-fears-selloff-1879828",
+    "name": "IBTimes Australia",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://forklog.com/en/bitcoin-drops-below-42000-as-crypto-market-liquidations-hit-3-93-billion/",
+    "name": "ForkLog",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk via cryptonews.net",
+     "url": "https://cryptonews.net/news/bitcoin/33853737/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Business Standard (Bloomberg)",
+     "url": "https://www.business-standard.com/markets/cryptocurrency/bitcoin-tumbles-below-42-000-for-first-time-in-nearly-three-years-126120500228_1.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-2737236",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "IBTimes Australia",
+     "url": "https://www.ibtimes.com.au/bitcoin-plunges-quantum-encryption-fears-selloff-1879828",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "ForkLog",
+     "url": "https://forklog.com/en/bitcoin-drops-below-42000-as-crypto-market-liquidations-hit-3-93-billion/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-05T10:10-05:00",
+    "headline": "Bitcoin falls as much as 22% to below $42,000, its lowest since January 2024, as its market value drops under $1 trillion",
+    "summary": "Bitcoin slid to about $41,985 overnight, its lowest since January 2024, and traded near $42,000-$45,000 Saturday morning, down roughly 14-16% in 24 hours. Crypto liquidations topped $3.6-3.9 billion in 24 hours. Ether fell to about $1,313, its lowest since January 2023. Drivers cited: AI and quantum security fears, a weak jobs report, an AI stock sell-off.",
+    "new_development": false,
+    "level": "BREAKING",
+    "sources_added": 4,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-05T10:10-05:00",
+    "headline": "Tether passes ether as the second-largest crypto by market value",
+    "summary": "With ether down sharply, Tether's market value of about $172.5 billion pushed past ether's roughly $171 billion, making USDT the No. 2 crypto asset, according to Bloomberg.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261205_8caa9b",
+  "headline": "Ether hits its lowest since January 2023 as one Aave borrower loses about 35,000 WETH to liquidation",
+  "summary": "Ether fell to about $1,313 on Coinbase, its lowest since January 2023, and a single Aave borrower was liquidated for about 35,000 wrapped ether, according to TokenPost.",
+  "detected_at": "2026-12-05T10:10-05:00",
+  "active_since": "2026-12-05T10:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-05T05:06-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.tokenpost.com/news/investing/69210"
+  ],
+  "source_names": [
+   "TokenPost"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tokenpost.com/news/investing/69210",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.tokenpost.com/news/investing/69210",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/69210",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: DeFi stress detail inside the broader sell-off; single source."
+  ],
+  "market_significance": "Shows leverage unwinding in DeFi",
+  "trigger": "TokenPost report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
