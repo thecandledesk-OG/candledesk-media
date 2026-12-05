@@ -96990,7 +96990,9 @@
    "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
    "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f",
    "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx",
-   "https://futureaitechx.com/crypto/daily-market-update-december-5-2026"
+   "https://futureaitechx.com/crypto/daily-market-update-december-5-2026",
+   "https://usnewsamerica.com/bitcoin-falls-13-8-to-41399-on-saturday-as-liquidations-and-etf-outflows-mount/",
+   "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/"
   ],
   "source_names": [
    "Analytics Insight",
@@ -97010,7 +97012,9 @@
    "GN Crypto",
    "Stockcircle",
    "TheStreet",
-   "FutureAITechX"
+   "FutureAITechX",
+   "US News America (Reuters data)",
+   "Crypto Briefing"
   ],
   "sources": [
    {
@@ -97138,6 +97142,21 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://usnewsamerica.com/bitcoin-falls-13-8-to-41399-on-saturday-as-liquidations-and-etf-outflows-mount/",
+    "name": "US News America (Reuters data)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97200,6 +97219,21 @@
    {
     "url": "https://futureaitechx.com/crypto/daily-market-update-december-5-2026",
     "name": "FutureAITechX",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://usnewsamerica.com/bitcoin-falls-13-8-to-41399-on-saturday-as-liquidations-and-etf-outflows-mount/",
+    "name": "US News America (Reuters data)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
+    "name": "Crypto Briefing",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -97272,6 +97306,20 @@
     {
      "name": "FutureAITechX",
      "url": "https://futureaitechx.com/crypto/daily-market-update-december-5-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "US News America (Reuters data)",
+     "url": "https://usnewsamerica.com/bitcoin-falls-13-8-to-41399-on-saturday-as-liquidations-and-etf-outflows-mount/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -97351,6 +97399,15 @@
     "summary": "Here's what moved the chain today. Bitcoin dropped fourteen percent, briefly under forty-two thousand.",
     "new_development": false,
     "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-05T13:10-05:00",
+    "headline": "Bitcoin slides to about $41,400 Saturday morning, down roughly 14% in 24 hours",
+    "summary": "Reuters data cited by several outlets put bitcoin at $41,399.77 at 8:05 a.m. ET Saturday, down about 13.8%, extending Friday night's crash to the lowest level since January 2024. Same event as the existing crash story; no new driver.",
+    "new_development": false,
+    "level": "BREAKING",
     "sources_added": 2,
     "verification": "VERIFIED"
    }
@@ -98740,6 +98797,146 @@
   ],
   "market_significance": "Shows leverage unwinding in DeFi",
   "trigger": "TokenPost report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261205_198949",
+  "headline": "FinCEN delays its U.S. transfer ban on crypto exchange MEXC by 30 days to Jan. 9",
+  "summary": "FinCEN pushed back the order barring U.S. financial institutions from moving funds to or from MEXC Global from Dec. 10 to Jan. 9, 2027. MEXC's CEO credited constructive talks with FinCEN.",
+  "detected_at": "2026-12-05T13:10-05:00",
+  "active_since": "2026-12-05T13:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-05T09:28-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Deadline extension on an existing order; no new enforcement decision."
+  ],
+  "market_significance": "Offshore exchange regulatory update",
+  "trigger": "CoinDesk report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261205_93b96b",
+  "headline": "Kraken parent Payward wins conditional OCC approval for a national trust bank",
+  "summary": "The OCC granted conditional approval to charter Payward National Trust Company, a digital-asset custody trust bank. Final approval is still pending.",
+  "detected_at": "2026-12-05T13:10-05:00",
+  "active_since": "2026-12-05T13:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.65,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-04T18:08-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Conditional, not final, approval; first reported Dec. 4 evening, so it belongs in the daily show."
+  ],
+  "market_significance": "Exchange moves into regulated banking",
+  "trigger": "CoinDesk report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
