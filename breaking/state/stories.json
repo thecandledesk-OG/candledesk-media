@@ -94675,11 +94675,13 @@
   "emergency": false,
   "source_urls": [
    "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
-   "https://www.kucoin.com/news/flash/early-miner-transfers-3-700-btc-worth-195m-dormant-since-2009"
+   "https://www.kucoin.com/news/flash/early-miner-transfers-3-700-btc-worth-195m-dormant-since-2009",
+   "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
   ],
   "source_names": [
    "The Block",
-   "KuCoin"
+   "KuCoin",
+   "The Block"
   ],
   "sources": [
    {
@@ -94692,6 +94694,13 @@
    {
     "url": "https://www.kucoin.com/news/flash/early-miner-transfers-3-700-btc-worth-195m-dormant-since-2009",
     "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "name": "The Block",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -94708,6 +94717,13 @@
    {
     "url": "https://www.kucoin.com/news/flash/early-miner-transfers-3-700-btc-worth-195m-dormant-since-2009",
     "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "name": "The Block",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -94734,6 +94750,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -94750,6 +94773,15 @@
     "at": "2026-12-04T10:13-05:00",
     "headline": "3,700 BTC mined in 2009 moves after 17 years dormant",
     "summary": "Psst... coins mined in two thousand nine just moved. Thirty-seven hundred Bitcoin!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-05T16:09-05:00",
+    "headline": "9,450 of the earliest mined bitcoin, worth about $414 million, have now moved for the first time",
+    "summary": "The Block counts 189 untouched 2009-2010 mining rewards (9,450 BTC) moved to new addresses between Wednesday night and 12:42 p.m. ET Saturday. Arkham says most are likely one entity, not Satoshi; none have gone to exchange wallets yet.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -96992,7 +97024,9 @@
    "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx",
    "https://futureaitechx.com/crypto/daily-market-update-december-5-2026",
    "https://usnewsamerica.com/bitcoin-falls-13-8-to-41399-on-saturday-as-liquidations-and-etf-outflows-mount/",
-   "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/"
+   "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
+   "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
+   "https://cryptoticker.io/en/crypto-crash-crypto-news-liquidations-bitcoin-low-january-2024/"
   ],
   "source_names": [
    "Analytics Insight",
@@ -97014,7 +97048,9 @@
    "TheStreet",
    "FutureAITechX",
    "US News America (Reuters data)",
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "Bitcoin.com News",
+   "CryptoTicker"
   ],
   "sources": [
    {
@@ -97157,6 +97193,20 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-crash-crypto-news-liquidations-bitcoin-low-january-2024/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97235,6 +97285,20 @@
     "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
     "name": "Crypto Briefing",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-crash-crypto-news-liquidations-bitcoin-low-january-2024/",
+    "name": "CryptoTicker",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -97323,6 +97387,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-crash-crypto-news-liquidations-bitcoin-low-january-2024/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -97408,6 +97486,15 @@
     "summary": "Reuters data cited by several outlets put bitcoin at $41,399.77 at 8:05 a.m. ET Saturday, down about 13.8%, extending Friday night's crash to the lowest level since January 2024. Same event as the existing crash story; no new driver.",
     "new_development": false,
     "level": "BREAKING",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-05T16:09-05:00",
+    "headline": "Bitcoin hovers near $43,000-$44,000 after an intraday low near $40,800 as liquidations top $4 billion",
+    "summary": "Bitcoin.com reports an intraday low of $40,782 on Bitstamp Saturday morning and about $4.34 billion in 24h liquidations; The Block's afternoon figures imply BTC near $43,800. Continuation of the sell-off already drafted as a breaking Short.",
+    "new_development": false,
+    "level": "NORMAL",
     "sources_added": 2,
     "verification": "VERIFIED"
    }
@@ -97642,10 +97729,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://cryptobriefing.com/coinbase-exchange-system-upgrade-december-5/"
+   "https://cryptobriefing.com/coinbase-exchange-system-upgrade-december-5/",
+   "https://wisevoter.com/world/us/2026/12/05/coinbase-exchange-offline-post-quantum-upgrade"
   ],
   "source_names": [
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "Wisevoter"
   ],
   "sources": [
    {
@@ -97654,6 +97743,13 @@
     "kind": "secondary",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://wisevoter.com/world/us/2026/12/05/coinbase-exchange-offline-post-quantum-upgrade",
+    "name": "Wisevoter",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97663,6 +97759,13 @@
     "kind": "secondary",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://wisevoter.com/world/us/2026/12/05/coinbase-exchange-offline-post-quantum-upgrade",
+    "name": "Wisevoter",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -97679,6 +97782,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/05/coinbase-exchange-offline-post-quantum-upgrade",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -97690,7 +97800,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-05T16:09-05:00",
+    "headline": "Coinbase Exchange's scheduled four-hour post-quantum key system upgrade window on Dec. 5",
+    "summary": "Coinbase planned to take trading, transfers, APIs and Prime offline 10 a.m. to 2 p.m. ET Saturday to move to PQ-CoreKMS. No reports found of overruns or problems; completion not independently confirmed.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
