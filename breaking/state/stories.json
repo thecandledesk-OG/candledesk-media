@@ -96920,7 +96920,10 @@
    "https://tass.com/economy/2230001",
    "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
    "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-   "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000"
+   "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+   "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+   "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
+   "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f"
   ],
   "source_names": [
    "Analytics Insight",
@@ -96935,7 +96938,10 @@
    "TASS",
    "CoinDesk",
    "The Block",
-   "Bitcoin Magazine"
+   "Bitcoin Magazine",
+   "Yahoo Finance",
+   "GN Crypto",
+   "Stockcircle"
   ],
   "sources": [
    {
@@ -97028,6 +97034,27 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+    "name": "Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
+    "name": "GN Crypto",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f",
+    "name": "Stockcircle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97058,15 +97085,36 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+    "name": "Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
+    "name": "GN Crypto",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f",
+    "name": "Stockcircle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -97092,6 +97140,27 @@
     {
      "name": "Bitcoin Magazine",
      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "GN Crypto",
+     "url": "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Stockcircle",
+     "url": "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -97152,6 +97221,15 @@
     "headline": "Bitcoin crashes below $45,000 in an evening liquidation cascade, down about 13% to 16% in a day",
     "summary": "Bitcoin dropped about 13% in roughly 35 minutes after 5:30 PM ET Friday, touching about $41,700 before steadying near $44,000 to $44,600. It is down roughly 13% to 16% over 24 hours and trades at its lowest level since early 2024. Ether, XRP and solana fell about as hard. Margin calls went out across lenders, including one on Trump Media's bitcoin-backed loan. No single trigger has been confirmed; an online rumor about an OpenAI cryptography breakthrough was denied by an OpenAI researcher.",
     "new_development": true,
+    "level": "BREAKING",
+    "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-05T07:14-05:00",
+    "headline": "Bitcoin plunges about 17% below $42,000, its lowest since early 2024, as $3.6 billion in leveraged bets are liquidated",
+    "summary": "Bitcoin fell from about $47,500 to below $42,000 in roughly half an hour Friday night (low about $41,700), down about 16.5-17.6% over 24 hours, before steadying near $43,000-45,000. Ether, Solana and XRP fell 11-15%. CoinDesk ties the drop mainly to forced selling of leveraged futures (CoinGlass: about $8.3B net futures selling since Thursday), on top of NSA post-quantum cryptography fears, a 2.4% Nasdaq drop and an unproven X rumor that OpenAI had proved P=BQP, which OpenAI researchers denied.",
+    "new_development": false,
     "level": "BREAKING",
     "sources_added": 3,
     "verification": "VERIFIED"

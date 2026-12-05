@@ -6338,3 +6338,5 @@
 {"ts": "2026-12-04T22:19-05:00", "run": "run_20261204_2219", "story": "st_20261204_eff027", "step": "update", "detail": "post = 6b1382a2440ea3142957d1cf"}
 {"ts": "2026-12-04T22:19-05:00", "run": "run_20261204_2219", "story": "st_20261204_eff027", "step": "update", "detail": "post = 6b1382a2553e4aa09ce37b81"}
 {"ts": "2026-12-04T22:19-05:00", "run": "run_20261204_2219", "story": "st_20261204_eff027", "step": "publishing", "detail": "Buffer drafts (BREAKING follow-up 10 PM): YT 6b1382a1a9e9f3efc0f8f0ca, TT 6b1382a2440ea3142957d1cf, IG 6b1382a2553e4aa09ce37b81"}
+{"ts": "2026-12-05T07:14-05:00", "run": "run_20261205_0714", "story": "st_20261204_eff027", "step": "duplicate_check", "detail": "merged into existing event — explicitly linked to st_20261204_eff027; 3 new source(s)", "data": {"headline": "Bitcoin plunges about 17% below $42,000, its lowest since early 2024, as $3.6 billion in leveraged bets are liquidated"}}
+{"ts": "2026-12-05T07:14-05:00", "run": "run_20261205_0714", "story": "st_20261204_eff027", "step": "note", "detail": "7 AM Dec 5 check: overnight reports re-confirm the 10 PM follow-up (low ~$41,700, ~-16.5% 24h); no new facts, no new Short"}
