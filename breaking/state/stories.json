@@ -97183,7 +97183,10 @@
    "https://api.alternative.me/fng/?limit=3",
    "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
    "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
-   "https://metamask.com/price/bitcoin"
+   "https://metamask.com/price/bitcoin",
+   "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/",
+   "https://www.coindesk.com/price/ethereum",
+   "https://cryptoticker.io/en/ethereum-price-rebounds-1440-outperforms-bitcoin/"
   ],
   "source_names": [
    "Analytics Insight",
@@ -97214,7 +97217,10 @@
    "Alternative.me",
    "crypto.news",
    "Bitcoin.com News",
-   "MetaMask price page"
+   "MetaMask price page",
+   "Bitcoin.com News",
+   "CoinDesk",
+   "CryptoTicker"
   ],
   "sources": [
    {
@@ -97420,6 +97426,27 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/ethereum",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/ethereum-price-rebounds-1440-outperforms-bitcoin/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97560,6 +97587,27 @@
    {
     "url": "https://metamask.com/price/bitcoin",
     "name": "MetaMask price page",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/ethereum",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/ethereum-price-rebounds-1440-outperforms-bitcoin/",
+    "name": "CryptoTicker",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -97712,6 +97760,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/price/ethereum",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/ethereum-price-rebounds-1440-outperforms-bitcoin/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -97850,6 +97919,15 @@
     "headline": "Bitcoin rebounds above $46,000, up about 8 to 12% in 24 hours from Saturday's low near $40,800",
     "summary": "After a weekly drop of roughly 26% on quantum and AI cryptography fears, bitcoin bounced Sunday to about $46,000-$46,700, roughly 14.7% above Saturday's low near $40,800. Ether, XRP and solana rose about 7-15% in 24 hours. 24h figures vary by snapshot (+8% to +12% for BTC).",
     "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-06T16:09-05:00",
+    "headline": "Crypto rebounds Sunday, with bitcoin back near $46,500, but the market is still down about 20% on the week",
+    "summary": "Bitcoin recovered roughly 14% from Saturday's low near $40,800 to around $46,500, up about 8% in 24 hours. Ether rose about 8% to near $1,445, solana about 10% and XRP about 5%. Total crypto market value is still down roughly 20% over the week.",
+    "new_development": false,
     "level": "IMPORTANT",
     "sources_added": 3,
     "verification": "VERIFIED"
@@ -99903,16 +99981,34 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks"
+   "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+   "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
+   "https://github.com/EspressoSystems/PQSB"
   ],
   "source_names": [
-   "Decrypt"
+   "Decrypt",
+   "Bitcoin.com News",
+   "Espresso PQSB repo"
   ],
   "sources": [
    {
     "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
     "name": "Decrypt",
     "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://github.com/EspressoSystems/PQSB",
+    "name": "Espresso PQSB repo",
+    "kind": "primary",
     "checked": false,
     "confirms": false
    }
@@ -99922,6 +100018,20 @@
     "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
     "name": "Decrypt",
     "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://github.com/EspressoSystems/PQSB",
+    "name": "Espresso PQSB repo",
+    "kind": "primary",
     "checked": false,
     "confirms": false
    }
@@ -99940,6 +100050,20 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Espresso PQSB repo",
+     "url": "https://github.com/EspressoSystems/PQSB",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
     }
    ]
   },
@@ -99948,6 +100072,86 @@
   ],
   "market_significance": "Part of the week's quantum-security theme.",
   "trigger": "Decrypt article",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-06T16:09-05:00",
+    "headline": "Major bitcoin miners process Espresso's experimental post-quantum test transactions on mainnet",
+    "summary": "Antpool, F2Pool, MARA, Foundry USA and ViaBTC processed experimental transactions using Espresso's PQSB construction, which uses hash-based one-time signatures. The code is experimental and unaudited.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261206_120e57",
+  "headline": "Saylor says bitcoin's cryptography remains secure and endorses no coin freeze, while hinting at another purchase",
+  "summary": "Michael Saylor posted on X that bitcoin's existing cryptography remains secure and no protocol change is needed today. He backs post-quantum research but endorses no BIP, fork or coin freeze. A separate 'one dot at a time' post hints at another Strategy purchase, which is not confirmed until a filing.",
+  "detected_at": "2026-12-06T16:09-05:00",
+  "active_since": "2026-12-06T16:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/"
+  ],
+  "source_names": [
+   "Bitcoin.com News"
+  ],
+  "sources": [
+   {
+    "url": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Executive commentary; purchase unconfirmed until an SEC filing."
+  ],
+  "market_significance": "Part of the quantum debate around BIP-361.",
+  "trigger": "Bitcoin.com News",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
