@@ -99063,5 +99063,181 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261205_9c7186",
+  "headline": "OpenAI and Anthropic say their AI models found weaknesses in some internet cryptography, not an immediate threat",
+  "summary": "In a joint statement on Saturday, OpenAI and Anthropic said researchers testing unreleased models separately found weaknesses in some of the cryptography that protects the internet. They said the weaknesses are in the underlying math and have always existed, are not an immediate threat to the public, and do not affect NIST's post-quantum standards. Both are speeding their own move to post-quantum cryptography to the first half of 2027. The statement does not name bitcoin or elliptic-curve cryptography. Bitcoin rebounded from about $41,000 to near $44,000 after a week down about 25%.",
+  "detected_at": "2026-12-05T19:10-05:00",
+  "active_since": "2026-12-05T19:10-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "ETH",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-05T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.anthropic.com/news/joint-statement-cryptography",
+   "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+   "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+   "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+  ],
+  "source_names": [
+   "Anthropic",
+   "OpenAI",
+   "The Block",
+   "CoinDesk",
+   "Engadget"
+  ],
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "name": "Anthropic",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "name": "OpenAI",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+    "name": "Engadget",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "name": "Anthropic",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "name": "OpenAI",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+    "name": "Engadget",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 4,
+   "has_primary": true,
+   "score": 1.0,
+   "reason": "4 independent credible sources confirm it (incl. a primary source)",
+   "sources_checked": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (claimed official source; domain not on the known list)"
+    },
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (claimed official source; domain not on the known list)"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: First official confirmation from the two AI labs behind the cryptography warning that has driven this week's crypto sell-off; both primary statements and independent outlets checked."
+  ],
+  "market_significance": "The AI-cryptography fear has been the main driver of bitcoin's roughly 25% weekly drop; the labs now confirm the findings exist but call them no immediate public threat.",
+  "trigger": "The Block latest news; CoinDesk markets",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-05T19:10-05:00",
+    "headline": "Binance and River move cold-wallet bitcoin to fresh addresses as a post-quantum precaution",
+    "summary": "Binance said it will move cold-wallet assets in batches to new addresses whose public keys have never appeared on-chain, says users need not act, and committed at least $10 million to a post-quantum support program. River is moving about 32,231 BTC from its public cold-storage address to a new custody system, per its CEO.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   }
+  ],
+  "posts": [
+   "6b14a938917a597feb7093fb,6b14a9391c202fc1dc392c0f,6b14a939917a597feb70944c"
+  ],
+  "needs_followup": false
  }
 ]

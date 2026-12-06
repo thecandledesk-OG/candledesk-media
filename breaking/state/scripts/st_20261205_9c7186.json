@@ -1,0 +1,86 @@
+{
+ "story_id": "st_20261205_9c7186",
+ "date_label": "DEC 5",
+ "headline": "OpenAI and Anthropic: AI found weaknesses in some encryption, no immediate threat",
+ "sources": [
+  {
+   "name": "OpenAI and Anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+   "name": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+  },
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "OpenAI and Anthropic confirmed their AI models found weaknesses in some of the encryption that protects the internet. Here's what changed.",
+   "chunks": [
+    "AI found *weak spots*",
+    "In some encryption",
+    "Here's what changed"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "In a joint statement Saturday, the labs said the flaws are in the underlying math and always existed, and are not an immediate threat to the public.",
+   "chunks": [
+    "Joint statement Saturday",
+    "Flaws always existed",
+    "*No immediate threat*"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "OpenAI \u00b7 Anthropic \u00b7 The Block"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. These fears helped drive bitcoin down about twenty-five percent this week. Saturday, it bounced from near forty-one thousand to about forty-four thousand dollars.",
+   "chunks": [
+    "Down *25% this week*",
+    "Bounced off 41K",
+    "Near 44K now"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. The labs did not say which systems are affected, or whether bitcoin is. Both are moving to post-quantum encryption by mid twenty twenty-seven.",
+   "chunks": [
+    "*Systems not named*",
+    "Bitcoin not mentioned",
+    "Upgrades by mid-2027"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch big custodians like Binance and River moving coins to fresh addresses, and the Fed decision on December ninth.",
+   "chunks": [
+    "*Custodians moving coins*",
+    "Binance and River",
+    "Fed decision Dec 9"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
