@@ -97026,7 +97026,9 @@
    "https://usnewsamerica.com/bitcoin-falls-13-8-to-41399-on-saturday-as-liquidations-and-etf-outflows-mount/",
    "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
    "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
-   "https://cryptoticker.io/en/crypto-crash-crypto-news-liquidations-bitcoin-low-january-2024/"
+   "https://cryptoticker.io/en/crypto-crash-crypto-news-liquidations-bitcoin-low-january-2024/",
+   "https://ph.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-2737236",
+   "https://cryptonews.net/news/bitcoin/33854120/"
   ],
   "source_names": [
    "Analytics Insight",
@@ -97050,7 +97052,9 @@
    "US News America (Reuters data)",
    "Crypto Briefing",
    "Bitcoin.com News",
-   "CryptoTicker"
+   "CryptoTicker",
+   "Investing.com",
+   "Coinpedia via Cryptonews.net"
   ],
   "sources": [
    {
@@ -97207,6 +97211,20 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-2737236",
+    "name": "Investing.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/bitcoin/33854120/",
+    "name": "Coinpedia via Cryptonews.net",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97298,6 +97316,20 @@
    {
     "url": "https://cryptoticker.io/en/crypto-crash-crypto-news-liquidations-bitcoin-low-january-2024/",
     "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-2737236",
+    "name": "Investing.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/bitcoin/33854120/",
+    "name": "Coinpedia via Cryptonews.net",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -97401,6 +97433,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-2737236",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Coinpedia via Cryptonews.net",
+     "url": "https://cryptonews.net/news/bitcoin/33854120/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -97494,6 +97540,15 @@
     "headline": "Bitcoin hovers near $43,000-$44,000 after an intraday low near $40,800 as liquidations top $4 billion",
     "summary": "Bitcoin.com reports an intraday low of $40,782 on Bitstamp Saturday morning and about $4.34 billion in 24h liquidations; The Block's afternoon figures imply BTC near $43,800. Continuation of the sell-off already drafted as a breaking Short.",
     "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-05T22:09-05:00",
+    "headline": "Bitcoin dips below $42,000, its lowest since January 2024, before steadying near $43,500",
+    "summary": "Bitcoin fell below $42,000 on Saturday, its lowest level since January 2024, and traded about 5.5% lower near $43,500 by 5:40 PM ET. Ether fell about 5% to around $1,337 while XRP and Solana were roughly flat to slightly higher. CoinGlass data showed about $3.6-3.9 billion in liquidations over 24 hours.",
+    "new_development": true,
     "level": "NORMAL",
     "sources_added": 2,
     "verification": "VERIFIED"
@@ -98135,10 +98190,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
+   "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+   "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
   ],
   "source_names": [
-   "CoinDesk"
+   "CoinDesk",
+   "The Block"
   ],
   "sources": [
    {
@@ -98146,6 +98203,13 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -98156,15 +98220,22 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -98172,6 +98243,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -98183,7 +98261,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-05T22:09-05:00",
+    "headline": "$414 million of the earliest mined bitcoin has moved for the first time this week",
+    "summary": "9,450 BTC from 189 untouched 50 BTC block rewards mined in 2009-2010 moved between Wednesday night and Saturday afternoon, mostly to new addresses. Arkham says most likely belong to one entity, not Satoshi; analysts suggest a custody upgrade, and no coins have gone to exchanges.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
