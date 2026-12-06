@@ -99670,5 +99670,289 @@
    "6b14aa168f3fff7d72a1f947,6b14aa191c202fc1dc399947,6b14aa24917a597feb70e8d6"
   ],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261206_3f3edf",
+  "headline": "Ethereum Foundation says BN254 cryptography is now insecure and urges Tornado Cash users to withdraw",
+  "summary": "In a Dec. 6 blog post, Ethereum Foundation researchers Justin Drake and Antonio Sanso said the BN254 elliptic curve used to verify zero-knowledge proofs should be treated as insecure even against classical, non-quantum attackers. They urged Tornado Cash users to calmly withdraw over the coming weeks; Tornado Cash's ETH pools held about 306,000 ETH (about $444 million) and cannot switch cryptography. Railgun and Privacy Pools also use BN254. The EF says Ethereum's base layer and ordinary wallets are not affected, and no exploit has been reported.",
+  "detected_at": "2026-12-06T13:24-05:00",
+  "active_since": "2026-12-06T13:24-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.85,
+  "assets": [
+   "ETH",
+   "TORN",
+   "RAIL"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-06T10:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+   "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+   "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+   "https://x.com/ethereumfndn/status/2129579712187949567"
+  ],
+  "source_names": [
+   "The Block",
+   "Decrypt",
+   "Ethereum Foundation blog",
+   "Ethereum Foundation on X"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+    "name": "Ethereum Foundation blog",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://x.com/ethereumfndn/status/2129579712187949567",
+    "name": "Ethereum Foundation on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+    "name": "Ethereum Foundation blog",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://x.com/ethereumfndn/status/2129579712187949567",
+    "name": "Ethereum Foundation on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Ethereum Foundation blog",
+     "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "Ethereum Foundation on X",
+     "url": "https://x.com/ethereumfndn/status/2129579712187949567",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Official Ethereum Foundation security warning that a widely used proof curve is broken against today's computers, with hundreds of millions in Tornado Cash exposed; no exploit or loss yet, Ethereum L1 unaffected."
+  ],
+  "market_significance": "First official word that AI-era cryptography findings hit live Ethereum apps today, not in a quantum future; affects privacy apps, some rollups and bridges.",
+  "trigger": "Ethereum Foundation blog post and X post on Sunday Dec. 6",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false,
+  "post_youtube": "6b15a9930b3f568c37cc2603",
+  "post_tiktok": "6b15a99353f3e69d92dce89c",
+  "post_instagram": "6b15a994584d9bf481e90634"
+ },
+ {
+  "id": "st_20261206_42c8f2",
+  "headline": "Bitcoin's volatility index BVIV hits a record 146%, above its FTX-collapse peak",
+  "summary": "Volmex's bitcoin implied volatility index hit a record 146.56% on Saturday evening, past the 112% high from the November 2022 FTX collapse, as bitcoin fell to about $41,000. It has since eased to about 95% with bitcoin back near $45,000 to $46,000.",
+  "detected_at": "2026-12-06T13:24-05:00",
+  "active_since": "2026-12-06T13:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-05T18:56-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Market data follow-up to this week's crash; no new price threshold crossed."
+  ],
+  "market_significance": "Shows how extreme fear got this week.",
+  "trigger": "CoinDesk markets report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261206_a97c63",
+  "headline": "a16z-backed Espresso says it can shield bitcoin from quantum attacks today",
+  "summary": "Decrypt reports that the a16z-backed Espresso project says it has a way to protect bitcoin from quantum attacks that runs on a laptop today.",
+  "detected_at": "2026-12-06T13:24-05:00",
+  "active_since": "2026-12-06T13:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks"
+  ],
+  "source_names": [
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Project claim, not an adopted protocol change."
+  ],
+  "market_significance": "Part of the week's quantum-security theme.",
+  "trigger": "Decrypt article",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]

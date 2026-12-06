@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261206_3f3edf",
+ "date_label": "DEC 6",
+ "headline": "Ethereum Foundation: BN254 is insecure, Tornado Cash users told to withdraw",
+ "sources": [
+  {
+   "name": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
+  },
+  {
+   "name": "Decrypt",
+   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "The Ethereum Foundation just told Tornado Cash users to withdraw their funds, saying the math protecting them is no longer safe. Here's what changed.",
+   "chunks": [
+    "Ethereum Foundation",
+    "Tornado Cash users",
+    "*Withdraw your funds*"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "In a Sunday blog post, foundation researchers said a curve called B N two fifty-four is now insecure, even against today's computers, not just future quantum ones.",
+   "chunks": [
+    "Curve called BN254",
+    "*Treat as insecure*",
+    "Even today's computers"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "The Block · Decrypt"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. The foundation says Ethereum itself and ordinary wallets are not affected, and no exploit has been reported.",
+   "chunks": [
+    "*Ethereum itself fine*",
+    "Wallets not affected",
+    "No exploit reported"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. Tornado Cash holds about four hundred forty million dollars and can't change its code. Railgun and Privacy Pools use the same curve.",
+   "chunks": [
+    "Tornado holds *$440M*",
+    "Code can't change",
+    "Railgun also exposed"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch Tornado Cash withdrawals, a Railgun security vote within seven days, and fake recovery sites.",
+   "chunks": [
+    "Tornado withdrawals",
+    "*Railgun vote*",
+    "*Beware fake sites*"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
