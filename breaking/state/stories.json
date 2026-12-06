@@ -91578,13 +91578,15 @@
    "https://swisswhaleintelligence.com/daily/2026-12-01/",
    "https://www.kucoin.com/news/flash/bitcoin-hits-two-year-low-amid-crypto-liquidations-exceeding-1-76-billion",
    "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/",
-   "https://crypto.news/bitcoin-etf-outflows-december-4-2026/"
+   "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
+   "https://crypto.news/why-is-bitcoin-price-down-today-5/"
   ],
   "source_names": [
    "crypto.news",
    "Swiss Whale Intelligence",
    "KuCoin",
    "Trending Topics",
+   "crypto.news",
    "crypto.news"
   ],
   "sources": [
@@ -91622,6 +91624,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://crypto.news/why-is-bitcoin-price-down-today-5/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -91655,6 +91664,13 @@
    },
    {
     "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/why-is-bitcoin-price-down-today-5/",
     "name": "crypto.news",
     "kind": "secondary",
     "checked": true,
@@ -91703,6 +91719,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-is-bitcoin-price-down-today-5/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -91737,6 +91760,15 @@
     "at": "2026-12-05T10:08-05:00",
     "headline": "Bitcoin ETFs lose $1.8 billion this week",
     "summary": "Psst... big wallets are moving. Bitcoin ETFs lost one point eight billion dollars this week.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-06T10:07-05:00",
+    "headline": "Spot bitcoin ETFs lose $1.25 billion in outflows over Dec. 3-4",
+    "summary": "Psst... Bitcoin ETFs lost one point two five billion dollars in just two days.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -94676,12 +94708,14 @@
   "source_urls": [
    "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
    "https://www.kucoin.com/news/flash/early-miner-transfers-3-700-btc-worth-195m-dormant-since-2009",
-   "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+   "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+   "https://cryptobriefing.com/arkham-50-btc-transfer-early-miner-not-satoshi/"
   ],
   "source_names": [
    "The Block",
    "KuCoin",
-   "The Block"
+   "The Block",
+   "Crypto Briefing"
   ],
   "sources": [
    {
@@ -94701,6 +94735,13 @@
    {
     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/arkham-50-btc-transfer-early-miner-not-satoshi/",
+    "name": "Crypto Briefing",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -94724,6 +94765,13 @@
    {
     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/arkham-50-btc-transfer-early-miner-not-satoshi/",
+    "name": "Crypto Briefing",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -94757,6 +94805,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/arkham-50-btc-transfer-early-miner-not-satoshi/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -94782,6 +94837,15 @@
     "at": "2026-12-05T16:09-05:00",
     "headline": "9,450 of the earliest mined bitcoin, worth about $414 million, have now moved for the first time",
     "summary": "The Block counts 189 untouched 2009-2010 mining rewards (9,450 BTC) moved to new addresses between Wednesday night and 12:42 p.m. ET Saturday. Arkham says most are likely one entity, not Satoshi; none have gone to exchange wallets yet.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-06T10:07-05:00",
+    "headline": "3,400 dormant 2009-10 bitcoin move after 16 years; Arkham says it is not Satoshi",
+    "summary": "Wallets asleep for sixteen years just moved thirty-four hundred Bitcoin. Arkham says it's not Satoshi.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -95486,10 +95550,10 @@
   "headline": "StarkWare pitches a quantum-resistant vault to replace Ethereum as Starknet's settlement layer",
   "summary": "StarkWare proposed a quantum-resistant vault that would replace Ethereum as Starknet's settlement layer.",
   "detected_at": "2026-12-03T13:15-05:00",
-  "active_since": "2026-12-03T13:15-05:00",
-  "classification": "NORMAL",
+  "active_since": "2026-12-06T10:14-05:00",
+  "classification": "BREAKING",
   "proposed_level": "NORMAL",
-  "confidence": 0.5,
+  "confidence": 0.6,
   "assets": [
    "STRK",
    "ETH"
@@ -95500,10 +95564,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655"
+   "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+   "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -95512,14 +95578,21 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
    {
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-    "name": "The Block",
+    "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+    "name": "crypto.news",
     "kind": "secondary",
-    "checked": false,
+    "checked": true,
     "confirms": true
    }
   ],
@@ -95532,21 +95605,24 @@
    "reason": "only 0 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-     "category": "secondary",
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+     "category": "other",
      "counts": false,
-     "note": "credible news organization; not opened, so it doesn't count"
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
   "classification_reason": [
-   "AI proposed NORMAL: Proposal only."
+   "AI proposed NORMAL: Proposal only.",
+   "AI proposed NORMAL: Small-cap token move tied to an announcement; not a major asset.",
+   "price rule: DEFAULT moved 63.8% in 24h (thresholds 12%/20%) -> BREAKING",
+   "final level BREAKING (changed from AI's NORMAL)"
   ],
   "market_significance": "Post-quantum response",
   "trigger": "proposal",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "BLOCKED_UNVERIFIED",
   "related_story_ids": [],
   "updates": [
    {
@@ -95556,6 +95632,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-06T10:14-05:00",
+    "headline": "Starknet's STRK jumps about 64% after StarkWare plans a quantum-resistant base layer for Q1 2027",
+    "summary": "STRK rose about 64% in a day to roughly $0.065 after StarkWare said it plans to launch a quantum-resistant base-layer chain in Q1 2027 with STRK as its first supported asset.",
+    "new_development": true,
+    "level": "BREAKING",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -97093,7 +97178,12 @@
    "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
    "https://cryptoticker.io/en/crypto-crash-crypto-news-liquidations-bitcoin-low-january-2024/",
    "https://ph.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-2737236",
-   "https://cryptonews.net/news/bitcoin/33854120/"
+   "https://cryptonews.net/news/bitcoin/33854120/",
+   "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/",
+   "https://api.alternative.me/fng/?limit=3",
+   "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+   "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
+   "https://metamask.com/price/bitcoin"
   ],
   "source_names": [
    "Analytics Insight",
@@ -97119,7 +97209,12 @@
    "Bitcoin.com News",
    "CryptoTicker",
    "Investing.com",
-   "Coinpedia via Cryptonews.net"
+   "Coinpedia via Cryptonews.net",
+   "FinanceFeeds",
+   "Alternative.me",
+   "crypto.news",
+   "Bitcoin.com News",
+   "MetaMask price page"
   ],
   "sources": [
    {
@@ -97290,6 +97385,41 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/",
+    "name": "FinanceFeeds",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://api.alternative.me/fng/?limit=3",
+    "name": "Alternative.me",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://metamask.com/price/bitcoin",
+    "name": "MetaMask price page",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97395,6 +97525,41 @@
    {
     "url": "https://cryptonews.net/news/bitcoin/33854120/",
     "name": "Coinpedia via Cryptonews.net",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/",
+    "name": "FinanceFeeds",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://api.alternative.me/fng/?limit=3",
+    "name": "Alternative.me",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://metamask.com/price/bitcoin",
+    "name": "MetaMask price page",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -97512,6 +97677,41 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Alternative.me",
+     "url": "https://api.alternative.me/fng/?limit=3",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "MetaMask price page",
+     "url": "https://metamask.com/price/bitcoin",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -97616,6 +97816,42 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-06T10:07-05:00",
+    "headline": "Bitcoin falls nearly 27% in one week to about $44,000 as Fear & Greed hits 8",
+    "summary": "Here's what moved the chain today. Bitcoin fell nearly twenty-seven percent in one week.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-06T10:07-05:00",
+    "headline": "NSA says AI cryptography findings pose no immediate quantum threat to bitcoin",
+    "summary": "Green candles only! The NSA says no immediate threat, and no quantum attack has happened.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-06T10:07-05:00",
+    "headline": "Fed hike odds above 90% for Dec. 9 after November jobs loss",
+    "summary": "Check the yields first. Traders see over ninety percent odds of a Fed hike Wednesday.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-06T10:14-05:00",
+    "headline": "Bitcoin rebounds above $46,000, up about 8 to 12% in 24 hours from Saturday's low near $40,800",
+    "summary": "After a weekly drop of roughly 26% on quantum and AI cryptography fears, bitcoin bounced Sunday to about $46,000-$46,700, roughly 14.7% above Saturday's low near $40,800. Ether, XRP and solana rose about 7-15% in 24 hours. 24h figures vary by snapshot (+8% to +12% for BTC).",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 3,
     "verification": "VERIFIED"
    }
   ],
