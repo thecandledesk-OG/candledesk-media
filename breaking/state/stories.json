@@ -95017,11 +95017,13 @@
   "emergency": false,
   "source_urls": [
    "https://cryptonews.net/news/market/33844979/",
-   "https://cryptobriefing.com/iran-central-bank-suspends-crypto-exchange-withdrawals/"
+   "https://cryptobriefing.com/iran-central-bank-suspends-crypto-exchange-withdrawals/",
+   "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
   ],
   "source_names": [
    "Cryptonews.net (via Crypto Briefing)",
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -95036,6 +95038,13 @@
     "name": "Crypto Briefing",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -95053,15 +95062,22 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "Cryptonews.net (via Crypto Briefing)",
@@ -95076,6 +95092,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -95095,6 +95118,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-06T07:09-05:00",
+    "headline": "Iran's central bank limits bank withdrawals at eight crypto exchanges as the rial weakens",
+    "summary": "Iran's central bank ordered three-day limits on online bank withdrawals at eight crypto exchanges from Saturday, Dec. 6, until noon Tuesday, Dec. 8, citing regulatory violations, as the dollar traded above 3 million rials.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -96774,11 +96806,13 @@
   "emergency": false,
   "source_urls": [
    "https://news.bitcoin.com/crypto-news/ripple-xrp-quantum-safe-2027-garlinghouse-xrp-price/",
-   "https://x.com/bgarlinghouse/status/2128639787938492692"
+   "https://x.com/bgarlinghouse/status/2128639787938492692",
+   "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
   ],
   "source_names": [
    "Bitcoin.com News",
-   "Brad Garlinghouse on X"
+   "Brad Garlinghouse on X",
+   "Decrypt"
   ],
   "sources": [
    {
@@ -96792,6 +96826,13 @@
     "url": "https://x.com/bgarlinghouse/status/2128639787938492692",
     "name": "Brad Garlinghouse on X",
     "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "name": "Decrypt",
+    "kind": "secondary",
     "checked": false,
     "confirms": true
    }
@@ -96808,6 +96849,13 @@
     "url": "https://x.com/bgarlinghouse/status/2128639787938492692",
     "name": "Brad Garlinghouse on X",
     "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "name": "Decrypt",
+    "kind": "secondary",
     "checked": false,
     "confirms": true
    }
@@ -96833,6 +96881,13 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -96844,7 +96899,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-06T07:09-05:00",
+    "headline": "Ripple CEO says 2028 is no longer soon enough for a quantum-safe XRP Ledger",
+    "summary": "Decrypt reports Ripple's CEO said a 2028 target for quantum-safe XRP is no longer soon enough, following Ripple's move to pull the XRP Ledger's post-quantum target forward to 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -98270,6 +98335,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-06T07:09-05:00",
+    "headline": "$414 million of the earliest bitcoin ever mined moved for the first time this week",
+    "summary": "The Block reports about $414 million in bitcoin from the earliest mined blocks moved for the first time this week, a larger total than the $183 million reported Thursday.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
    }
   ],
   "posts": [],
@@ -99176,14 +99250,16 @@
    "https://openai.com/index/joint-statement-recent-advances-cryptography/",
    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
    "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-   "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+   "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+   "https://coinmarketcap.com/"
   ],
   "source_names": [
    "Anthropic",
    "OpenAI",
    "The Block",
    "CoinDesk",
-   "Engadget"
+   "Engadget",
+   "CoinMarketCap"
   ],
   "sources": [
    {
@@ -99217,6 +99293,13 @@
    {
     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
     "name": "Engadget",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/",
+    "name": "CoinMarketCap",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -99254,6 +99337,13 @@
    {
     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
     "name": "Engadget",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/",
+    "name": "CoinMarketCap",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -99301,6 +99391,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -99320,6 +99417,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-06T07:09-05:00",
+    "headline": "Bitcoin steadies near $45,000 after a weekly drop of about 25%, solana leads a small bounce",
+    "summary": "Bitcoin trades near $45,000, up about 2% in 24 hours, after hitting a low near $41,400 on Friday; it is still down roughly a quarter on the week. Ether is near $1,410 (+1%), XRP near $0.75 (+0.8%), SOL near $60 (+6.5%). Total market cap about $1.66 trillion, up about 1.7%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
