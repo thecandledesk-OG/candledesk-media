@@ -97304,7 +97304,8 @@
    "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
    "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html",
-   "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
+   "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+   "https://crypto.news/why-is-bitcoin-price-up-today-derivatives-unwind"
   ],
   "source_names": [
    "Analytics Insight",
@@ -97342,7 +97343,8 @@
    "CoinDesk",
    "The Block",
    "Investing.com via Yahoo Finance",
-   "CoinDesk live news"
+   "CoinDesk live news",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -97598,6 +97600,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://crypto.news/why-is-bitcoin-price-up-today-derivatives-unwind",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97788,6 +97797,13 @@
    {
     "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
     "name": "CoinDesk live news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/why-is-bitcoin-price-up-today-derivatives-unwind",
+    "name": "crypto.news",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -97989,6 +98005,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-is-bitcoin-price-up-today-derivatives-unwind",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -98162,6 +98185,24 @@
     "at": "2026-12-07T07:10-05:00",
     "headline": "UK regulators set a mid-2028 target for tokenized securities rules as a digital gilt nears",
     "summary": "UK regulators set a mid-2028 target for tokenized securities rules.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-07T10:12-05:00",
+    "headline": "Bitcoin bounces over 8% to near $47,655 after AI encryption scare",
+    "summary": "Here's what moved the chain today. Bitcoin bounced over eight percent, near forty-eight thousand.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-07T10:18-05:00",
+    "headline": "Spot bitcoin ETFs shed $1.8 billion last week, their second-largest weekly outflow on record",
+    "summary": "U.S. spot bitcoin ETFs lost about $1.8 billion in net outflows last week, led by BlackRock's IBIT at $1.54 billion; spot ether ETFs saw a 10th straight week of outflows at $364.6 million.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
@@ -100675,9 +100716,19 @@
   "market_significance": "Shows whether old coins waking up amid quantum fears are being sold or just moved to safer addresses.",
   "trigger": "Crypto Briefing report on Kairos Research data",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-07T10:12-05:00",
+    "headline": "Kairos Research: 43,079 dormant bitcoin moved since Dec. 3, under 10% to exchanges",
+    "summary": "Psst... forty-three thousand dormant bitcoin moved since Thursday. Under ten percent hit exchanges.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -100980,6 +101031,235 @@
   ],
   "market_significance": "Price context for the daily show.",
   "trigger": "FXStreet headline, cryptoticker prices",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-07T10:12-05:00",
+    "headline": "Bitcoin up about 18% from Saturday's $40,810 low in relief rally",
+    "summary": "Green candles only! Bitcoin ripped eighteen percent off Saturday's low. Relief rally is on!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-07T10:12-05:00",
+    "headline": "Futures price about 95% odds of a Fed hike on Dec. 9",
+    "summary": "Check the yields first. Futures see ninety-five percent odds the Fed hikes Wednesday.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_724aa4",
+  "headline": "Robert Kiyosaki says he is 100% out of crypto",
+  "summary": "Rich Dad Poor Dad author Robert Kiyosaki says he's one hundred percent out of crypto.",
+  "detected_at": "2026-12-07T10:12-05:00",
+  "active_since": "2026-12-07T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://criptonizando.com/en/briefs/robert-kiyosaki-says-he-has-sold-all-of-his-cryptocurrencies/"
+  ],
+  "source_names": [
+   "Criptonizando"
+  ],
+  "sources": [
+   {
+    "url": "https://criptonizando.com/en/briefs/robert-kiyosaki-says-he-has-sold-all-of-his-cryptocurrencies/",
+    "name": "Criptonizando",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://criptonizando.com/en/briefs/robert-kiyosaki-says-he-has-sold-all-of-his-cryptocurrencies/",
+    "name": "Criptonizando",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Criptonizando",
+     "url": "https://criptonizando.com/en/briefs/robert-kiyosaki-says-he-has-sold-all-of-his-cryptocurrencies/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_5e4cb7",
+  "headline": "Strategy buys another 500 BTC for about $24.1 million, bringing holdings to 853,000 BTC",
+  "summary": "Strategy disclosed in a Monday SEC filing that it bought 500 bitcoin between Nov. 30 and Dec. 6 at an average of about $48,270, despite roughly $24 billion in unrealized losses.",
+  "detected_at": "2026-12-07T10:18-05:00",
+  "active_since": "2026-12-07T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.9,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-07T08:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine weekly treasury purchase, small size"
+  ],
+  "market_significance": "Largest corporate holder keeps buying during the drawdown",
+  "trigger": "SEC 8-K filing",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_de8419",
+  "headline": "Tom Lee's Bitmine adds 8,623 ETH, lifting holdings to about 6.1 million ETH",
+  "summary": "Bitmine says it bought 8,623 ETH last week, bringing holdings to 6,101,827 ETH (about 4.99% of supply); Tom Lee called the AI and quantum sell-off a 'fire, ready, aim' reaction.",
+  "detected_at": "2026-12-07T10:18-05:00",
+  "active_since": "2026-12-07T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-07T09:55-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine weekly treasury update"
+  ],
+  "market_significance": "Largest ETH treasury keeps adding during the slump",
+  "trigger": "Bitmine weekly update",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
