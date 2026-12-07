@@ -99370,10 +99370,14 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
+   "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+   "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+   "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026077537/asst-20261207.htm"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "The Block",
+   "SEC 8-K"
   ],
   "sources": [
    {
@@ -99381,6 +99385,20 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026077537/asst-20261207.htm",
+    "name": "SEC 8-K",
+    "kind": "primary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -99390,6 +99408,20 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026077537/asst-20261207.htm",
+    "name": "SEC 8-K",
+    "kind": "primary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -99407,6 +99439,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "SEC 8-K",
+     "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026077537/asst-20261207.htm",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
     }
    ]
   },
@@ -99418,7 +99464,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-07T13:14-05:00",
+    "headline": "Strive buys 758 BTC for about $34.6 million, passing Twenty One and Metaplanet as the No. 2 public bitcoin holder",
+    "summary": "Strive bought 758 BTC between Nov. 28 and Dec. 6 at about $45,650 each, lifting holdings to 44,210 BTC, per an SEC 8-K, making it the second-largest public corporate holder behind Strategy.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -101260,6 +101316,345 @@
   ],
   "market_significance": "Largest ETH treasury keeps adding during the slump",
   "trigger": "Bitmine weekly update",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_f40838",
+  "headline": "BlackRock, Fidelity and Coinbase-backed Bitcoin Security Consortium pledges to fund and test post-quantum signature proposals",
+  "summary": "The Bitcoin Security Consortium, whose nine members include BlackRock, Fidelity Digital Assets, Coinbase, Strategy, ARK, Anchorage, Block, Blockstream and Galaxy, said Monday it will help fund, review and test the post-quantum signature proposals Bitcoin Core developers aim to draft by end of January 2027, and prepare its own systems for any change that reaches consensus. The statement was posted on X; Fortune said members had not individually confirmed it. No new dollar figure was given (the group pledged $15 million over three years in July).",
+  "detected_at": "2026-12-07T13:14-05:00",
+  "active_since": "2026-12-07T13:14-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.75,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-07T10:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://x.com/BTCconsortium/status/2129956288943505855",
+   "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+   "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
+   "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+   "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/",
+   "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"
+  ],
+  "source_names": [
+   "Bitcoin Security Consortium (X)",
+   "The Block",
+   "Bitcoin Magazine",
+   "Decrypt",
+   "Fortune",
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://x.com/BTCconsortium/status/2129956288943505855",
+    "name": "Bitcoin Security Consortium (X)",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/",
+    "name": "Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://x.com/BTCconsortium/status/2129956288943505855",
+    "name": "Bitcoin Security Consortium (X)",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/",
+    "name": "Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 4,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "4 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "Bitcoin Security Consortium (X)",
+     "url": "https://x.com/BTCconsortium/status/2129956288943505855",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Largest institutional bitcoin holders publicly back the developer-led post-quantum push amid the quantum sell-off."
+  ],
+  "market_significance": "Institutional support for a protocol security upgrade during the market's biggest fear driver this month.",
+  "trigger": "Consortium statement on X, reported by The Block, Bitcoin Magazine, Decrypt and Fortune",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-07T13:14-05:00",
+    "headline": "Bitcoin edges up about 3% to near $47,700 after a weekend low near $41,000",
+    "summary": "Bitcoin rose about 3% Monday to roughly $47,700 after falling to about $40,900 on Saturday, its worst week since mid-2022. Ether near $1,460, XRP near $0.79, Solana near $60 and slightly lower.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   }
+  ],
+  "posts": [
+   "6b16f8d9fe1b18a6f1a694ec",
+   "6b16f8daef482d194dc623ef",
+   "6b16f8dbef482d194dc62820"
+  ],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_47f207",
+  "headline": "DTCC and Broadridge plan onchain proxy voting for tokenized stocks in 2027",
+  "summary": "DTCC and Broadridge will bring onchain proxy voting to equities tokenized through DTCC's Tokenization Service, targeting the first half of 2027 pending regulatory review.",
+  "detected_at": "2026-12-07T13:14-05:00",
+  "active_since": "2026-12-07T13:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-07T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Tokenization infrastructure update, not market-moving."
+  ],
+  "market_significance": "TradFi tokenization progress.",
+  "trigger": "PR Newswire release",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_136a26",
+  "headline": "Elon Musk says bitcoin has 'plenty of time' to address cryptographic threats as Tesla ends SpaceX merger talks",
+  "summary": "Elon Musk said bitcoin has plenty of time to handle potential cryptographic vulnerabilities and that AI poses no immediate risk to bank accounts or crypto.",
+  "detected_at": "2026-12-07T13:14-05:00",
+  "active_since": "2026-12-07T13:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Commentary."
+  ],
+  "market_significance": "Sentiment.",
+  "trigger": "Musk remarks",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],

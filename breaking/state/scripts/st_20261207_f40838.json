@@ -1,0 +1,31 @@
+{
+ "story_id": "st_20261207_f40838",
+ "date_label": "DEC 7",
+ "headline": "BlackRock, Fidelity and Coinbase back Bitcoin's quantum upgrade push",
+ "sources": [
+  {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113"},
+  {"name": "Fortune", "url": "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/"}
+ ],
+ "scenes": [
+  {"beat": "hook", "who": "ledger",
+   "vo": "Some of Bitcoin's biggest institutional names just said they'll help fund and test its quantum safety upgrade. Here's what changed.",
+   "chunks": ["Bitcoin's biggest names", "*Backing the upgrade*", "Quantum safety"]},
+  {"beat": "what_happened", "who": "ledger",
+   "vo": "The Bitcoin Security Consortium, nine members including BlackRock, Fidelity, Coinbase and Strategy, said Monday it will help fund, review and test new quantum resistant signature proposals.",
+   "chunks": ["*Nine big members*", "BlackRock · Fidelity", "Fund, review, test"],
+   "stat": {"label": "Sources", "text": "The Block · Fortune"}},
+  {"beat": "why_it_matters", "who": "bruno",
+   "vo": "Here's why traders are watching it. Quantum fears drove last week's sell off, and the largest holders are now publicly backing a fix. Bitcoin rose about three percent today.",
+   "chunks": ["Quantum fears", "*Big holders back fix*", "Bitcoin up *about 3%*"]},
+  {"beat": "why_it_matters", "who": "ursa",
+   "vo": "The catch. The statement was posted on X, Fortune says members haven't confirmed it individually, and no new dollar amount was given.",
+   "chunks": ["Posted on X", "*Not yet confirmed*", "No new dollar figure"]},
+  {"beat": "watch_next", "who": "moby",
+   "vo": "Here's what happens next. Developers aim to publish draft proposals by the end of January. Any change still needs wide agreement from Bitcoin users before it goes live.",
+   "chunks": ["*Drafts by January*", "Users must agree", "Not live yet"]},
+  {"beat": "cta", "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"}
+ ]
+}
