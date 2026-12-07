@@ -96974,12 +96974,14 @@
   "source_urls": [
    "https://news.bitcoin.com/crypto-news/ripple-xrp-quantum-safe-2027-garlinghouse-xrp-price/",
    "https://x.com/bgarlinghouse/status/2128639787938492692",
-   "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+   "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
   ],
   "source_names": [
    "Bitcoin.com News",
    "Brad Garlinghouse on X",
-   "Decrypt"
+   "Decrypt",
+   "CoinDesk live news"
   ],
   "sources": [
    {
@@ -97001,6 +97003,13 @@
     "name": "Decrypt",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+    "name": "CoinDesk live news",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -97025,15 +97034,22 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+    "name": "CoinDesk live news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "Bitcoin.com News",
@@ -97055,6 +97071,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "CoinDesk live news",
+     "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -97071,6 +97094,15 @@
     "at": "2026-12-06T07:09-05:00",
     "headline": "Ripple CEO says 2028 is no longer soon enough for a quantum-safe XRP Ledger",
     "summary": "Decrypt reports Ripple's CEO said a 2028 target for quantum-safe XRP is no longer soon enough, following Ripple's move to pull the XRP Ledger's post-quantum target forward to 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-07T07:10-05:00",
+    "headline": "XRP Ledger tests quantum-safe security without restarting its network",
+    "summary": "The XRP Ledger is testing quantum-safe security that would not require a network restart.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -97268,7 +97300,11 @@
    "https://metamask.com/price/bitcoin",
    "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/",
    "https://www.coindesk.com/price/ethereum",
-   "https://cryptoticker.io/en/ethereum-price-rebounds-1440-outperforms-bitcoin/"
+   "https://cryptoticker.io/en/ethereum-price-rebounds-1440-outperforms-bitcoin/",
+   "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+   "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html",
+   "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
   ],
   "source_names": [
    "Analytics Insight",
@@ -97302,7 +97338,11 @@
    "MetaMask price page",
    "Bitcoin.com News",
    "CoinDesk",
-   "CryptoTicker"
+   "CryptoTicker",
+   "CoinDesk",
+   "The Block",
+   "Investing.com via Yahoo Finance",
+   "CoinDesk live news"
   ],
   "sources": [
    {
@@ -97529,6 +97569,35 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html",
+    "name": "Investing.com via Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Investing.com"
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+    "name": "CoinDesk live news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -97693,15 +97762,44 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html",
+    "name": "Investing.com via Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Investing.com"
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+    "name": "CoinDesk live news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 3,
+   "independent_sources": 4,
    "has_primary": false,
    "score": 0.8,
-   "reason": "3 independent credible sources confirm it (no primary source yet)",
+   "reason": "4 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -97863,6 +97961,34 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Investing.com via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk live news",
+     "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -98012,6 +98138,33 @@
     "new_development": false,
     "level": "IMPORTANT",
     "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-07T07:10-05:00",
+    "headline": "Bitcoin rebounds about 17% from a weekend low near $40,800 to around $48,000 as AI encryption fears ease",
+    "summary": "Bitcoin fell to about $40,800 on Saturday, its lowest since January 2024, after a week in which it lost about 23%. It has since climbed back to around $48,000, up roughly 8 to 10% in 24 hours, after OpenAI and Anthropic said the cryptography weaknesses their models found are not an immediate threat. Ether is near $1,470 and XRP led majors. Traders now face a Fed decision Wednesday, where a quarter-point hike is priced in, and November CPI on Thursday.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 4,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-07T07:10-05:00",
+    "headline": "Spot bitcoin ETFs shed $1.8 billion in their second-largest weekly outflow on record",
+    "summary": "U.S. spot bitcoin ETFs lost about $1.8 billion last week, led by a record $1.54 billion weekly outflow from BlackRock's IBIT. Ether ETFs posted a tenth straight week of outflows.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-07T07:10-05:00",
+    "headline": "UK regulators set a mid-2028 target for tokenized securities rules as a digital gilt nears",
+    "summary": "UK regulators set a mid-2028 target for tokenized securities rules.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "VERIFIED"
    }
   ],
@@ -100521,6 +100674,312 @@
   ],
   "market_significance": "Shows whether old coins waking up amid quantum fears are being sold or just moved to safer addresses.",
   "trigger": "Crypto Briefing report on Kairos Research data",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_f972d9",
+  "headline": "Smarter Web sells 805 BTC, cutting its bitcoin treasury by 28% to repay a Coinbase loan",
+  "summary": "UK-listed Smarter Web Company sold 805 bitcoin for about 27.5 million pounds, well below its cost, to repay its Coinbase facility. It now holds 2,100 BTC.",
+  "detected_at": "2026-12-07T07:10-05:00",
+  "active_since": "2026-12-07T07:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+   "https://www.smarterwebcompany.co.uk/smarterweb-co-uk/_img/pdf/news/2026-12-07-Repayment-of-Coinbase-Facility-and-Bitcoin-Sale.pdf"
+  ],
+  "source_names": [
+   "The Block",
+   "Smarter Web Company statement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.smarterwebcompany.co.uk/smarterweb-co-uk/_img/pdf/news/2026-12-07-Repayment-of-Coinbase-Facility-and-Bitcoin-Sale.pdf",
+    "name": "Smarter Web Company statement",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.smarterwebcompany.co.uk/smarterweb-co-uk/_img/pdf/news/2026-12-07-Repayment-of-Coinbase-Facility-and-Bitcoin-Sale.pdf",
+    "name": "Smarter Web Company statement",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Smarter Web Company statement",
+     "url": "https://www.smarterwebcompany.co.uk/smarterweb-co-uk/_img/pdf/news/2026-12-07-Repayment-of-Coinbase-Facility-and-Bitcoin-Sale.pdf",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small treasury company sale."
+  ],
+  "market_significance": "Another treasury firm selling into the drawdown.",
+  "trigger": "The Block, Dec 7 6:03 AM",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_2d851a",
+  "headline": "Lloyds launches a blockchain wallet for tokenized deposits and money market funds",
+  "summary": "Lloyds Bank launched a blockchain wallet for tokenized deposits and money market funds and joined the FCA's crypto asset register.",
+  "detected_at": "2026-12-07T07:10-05:00",
+  "active_since": "2026-12-07T07:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Bank tokenization product, not market-moving."
+  ],
+  "market_significance": "Big UK bank adopting tokenization.",
+  "trigger": "The Block, Dec 7 5:21 AM",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_2aa131",
+  "headline": "Japan's SBI joins Nasdaq Ventures-led round for tokenized settlement platform Seturion",
+  "summary": "SBI joined a Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion.",
+  "detected_at": "2026-12-07T07:10-05:00",
+  "active_since": "2026-12-07T07:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "partnership",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Funding round."
+  ],
+  "market_significance": "Minor.",
+  "trigger": "The Block, Dec 7 5:32 AM",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261207_f4fff1",
+  "headline": "Solana falls to a three-year low near $60 as quantum fears weigh on crypto",
+  "summary": "SOL traded near $60 to $61, a three-year low, up about 3.5% on the day.",
+  "detected_at": "2026-12-07T07:10-05:00",
+  "active_since": "2026-12-07T07:10-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 3.5
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://cryptoticker.io/en/crypto-market-december-7-2026/"
+  ],
+  "source_names": [
+   "CryptoTicker"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small daily move.",
+   "price rule: DEFAULT moved 3.5% in 24h (thresholds 12%/20%) -> NORMAL"
+  ],
+  "market_significance": "Price context for the daily show.",
+  "trigger": "FXStreet headline, cryptoticker prices",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
