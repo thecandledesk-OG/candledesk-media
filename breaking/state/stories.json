@@ -100457,5 +100457,75 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261206_78d6f5",
+  "headline": "Kairos Research: about 43,000 long-dormant bitcoin have moved since Dec. 3, but under 10% reached exchanges",
+  "summary": "Kairos Research data show about 43,079 BTC from wallets dormant for more than seven years moved on-chain since Dec. 3, worth roughly $2 billion. About 4,181 BTC (9.7%) reached exchanges, mainly Coinbase and Kraken; about 88% sits in unlabeled wallets. One 2009 miner moved 14,450 BTC. The report reads the moves mainly as custody upgrades away from old P2PK outputs amid quantum worries, not selling.",
+  "detected_at": "2026-12-06T22:14-05:00",
+  "active_since": "2026-12-06T22:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-06T19:48-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptobriefing.com/dormant-bitcoin-reactivated-kairos-research/"
+  ],
+  "source_names": [
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptobriefing.com/dormant-bitcoin-reactivated-kairos-research/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptobriefing.com/dormant-bitcoin-reactivated-kairos-research/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/dormant-bitcoin-reactivated-kairos-research/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: On-chain data report; single secondary source so far."
+  ],
+  "market_significance": "Shows whether old coins waking up amid quantum fears are being sold or just moved to safer addresses.",
+  "trigger": "Crypto Briefing report on Kairos Research data",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
