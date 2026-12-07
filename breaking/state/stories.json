@@ -95565,10 +95565,16 @@
   "emergency": false,
   "source_urls": [
    "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-   "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/"
+   "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+   "https://www.bankless.com/read/news/starknet-unveils-post-quantum-l1-plan-taps-nikita-bier-as-advisor",
+   "https://finance.yahoo.com/markets/crypto/articles/starknet-unveils-post-quantum-l1-181505147.html",
+   "https://crypto.news/starkware-starknet-l1-launch-ethereum-settlement/"
   ],
   "source_names": [
    "The Block",
+   "crypto.news",
+   "Bankless",
+   "Yahoo Finance (Bankless)",
    "crypto.news"
   ],
   "sources": [
@@ -95585,6 +95591,29 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.bankless.com/read/news/starknet-unveils-post-quantum-l1-plan-taps-nikita-bier-as-advisor",
+    "name": "Bankless",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bankless"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/starknet-unveils-post-quantum-l1-181505147.html",
+    "name": "Yahoo Finance (Bankless)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bankless"
+   },
+   {
+    "url": "https://crypto.news/starkware-starknet-l1-launch-ethereum-settlement/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -95594,19 +95623,63 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.bankless.com/read/news/starknet-unveils-post-quantum-l1-plan-taps-nikita-bier-as-advisor",
+    "name": "Bankless",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bankless"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/starknet-unveils-post-quantum-l1-181505147.html",
+    "name": "Yahoo Finance (Bankless)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bankless"
+   },
+   {
+    "url": "https://crypto.news/starkware-starknet-l1-launch-ethereum-settlement/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "crypto.news",
      "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bankless",
+     "url": "https://www.bankless.com/read/news/starknet-unveils-post-quantum-l1-plan-taps-nikita-bier-as-advisor",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance (Bankless)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/starknet-unveils-post-quantum-l1-181505147.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/starkware-starknet-l1-launch-ethereum-settlement/",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -95622,7 +95695,7 @@
   "market_significance": "Post-quantum response",
   "trigger": "proposal",
   "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "publication_status": "HUMAN_REVIEW",
   "related_story_ids": [],
   "updates": [
    {
@@ -95641,6 +95714,15 @@
     "new_development": true,
     "level": "BREAKING",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-06T19:10-05:00",
+    "headline": "StarkWare outlines Starknet L1, a quantum-resistant base chain for asset settlement, pending a governance vote",
+    "summary": "On Dec. 3 StarkWare co-founder Eli Ben-Sasson outlined Starknet L1, a stripped-down chain with hash-based signatures for holding and moving assets, targeting a testnet in about 45 days and mainnet in Q1 2027. It is a proposal that still needs a binding governance vote; Ethereum remains a dependency for the existing rollup.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
     "verification": "UNVERIFIED"
    }
   ],
@@ -100152,6 +100234,223 @@
   ],
   "market_significance": "Part of the quantum debate around BIP-361.",
   "trigger": "Bitcoin.com News",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261206_0be1e8",
+  "headline": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work, Reuters reports",
+  "summary": "Reuters, citing two people familiar with the matter, reports the NSA is weighing security clearances for AI staff on sensitive cryptography work, limits on commercial AI finding cipher weaknesses, and a first look at major findings. Google, OpenAI and Anthropic have reportedly paused such work. No official comment; not yet a formal rule.",
+  "detected_at": "2026-12-06T19:09-05:00",
+  "active_since": "2026-12-06T19:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC",
+   "ETH",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-06T16:09-05:00",
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "https://www.investing.com/news/economy-news/us-nsa-weighs-sweeping-restrictions-on-aipowered-cryptography-research--reuters-5069744",
+   "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+  ],
+  "source_names": [
+   "The Block",
+   "Investing.com (Reuters)",
+   "CNBC"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.investing.com/news/economy-news/us-nsa-weighs-sweeping-restrictions-on-aipowered-cryptography-research--reuters-5069744",
+    "name": "Investing.com (Reuters)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false,
+    "origin": "Reuters"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.investing.com/news/economy-news/us-nsa-weighs-sweeping-restrictions-on-aipowered-cryptography-research--reuters-5069744",
+    "name": "Investing.com (Reuters)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false,
+    "origin": "Reuters"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Investing.com (Reuters)",
+     "url": "https://www.investing.com/news/economy-news/us-nsa-weighs-sweeping-restrictions-on-aipowered-cryptography-research--reuters-5069744",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Anonymous-source report of proposals under consideration, not a decision; context for the ongoing AI/cryptography story already covered."
+  ],
+  "market_significance": "Shapes how fast AI-found cryptographic weaknesses become public, relevant to the quantum/AI crypto-security narrative.",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261206_652852",
+  "headline": "Vitalik Buterin says the BLS12-381 cryptography behind Ethereum validators is 'no longer comfortably safe'",
+  "summary": "In posts on X, Buterin said BLS12-381, used for validator signatures, may be within reach of nation-state attackers, citing unverified 'whisper networks'. He said Ethereum's roadmap was reworked to move to post-quantum, hash-based consensus as soon as practical, with no date. Ledger's CTO questioned the evidence.",
+  "detected_at": "2026-12-06T19:09-05:00",
+  "active_since": "2026-12-06T19:09-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-06T15:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+   "https://x.com/VitalikButerin/status/2129619575419617493"
+  ],
+  "source_names": [
+   "The Block",
+   "Vitalik Buterin on X"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/VitalikButerin/status/2129619575419617493",
+    "name": "Vitalik Buterin on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/VitalikButerin/status/2129619575419617493",
+    "name": "Vitalik Buterin on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Vitalik Buterin on X",
+     "url": "https://x.com/VitalikButerin/status/2129619575419617493",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Opinion based on rumors he says he cannot confirm; roadmap shift has no date or concrete upgrade yet."
+  ],
+  "market_significance": "Adds to the AI/quantum cryptography concerns weighing on ETH this week.",
+  "trigger": "The Block latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
