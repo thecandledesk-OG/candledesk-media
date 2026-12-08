@@ -99364,9 +99364,11 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+   "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+   "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566"
   ],
   "source_names": [
+   "The Block",
    "The Block"
   ],
   "sources": [
@@ -99375,6 +99377,13 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -99385,15 +99394,22 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "The Block",
@@ -99401,6 +99417,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -99412,7 +99435,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-08T16:19-05:00",
+    "headline": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after the inauguration, POGO report finds",
+    "summary": "A FOIA document obtained by POGO shows the SEC enforcement division closed a 'matter under inquiry' into World Liberty Financial on Feb. 18, 2025. WLF said it was unaware of any case; the White House denied conflicts.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -103296,6 +103329,560 @@
   ],
   "market_significance": "Tokenization trend among big banks.",
   "trigger": "The Block archive listing, Dec. 8 3:14 AM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_3ca72c",
+  "headline": "SEC proposes rules letting broker-dealers custody bitcoin and other non-security crypto, with a 2% capital haircut for GENIUS Act stablecoins",
+  "summary": "The SEC proposed amendments to broker-dealer financial responsibility rules plus a new customer protection rule (15c3-6) for non-security crypto assets. It sets criteria for which tokens get the 20% net capital haircut, a 2% haircut for GENIUS Act-compliant payment stablecoins and 100% for non-compliant ones. Customers' non-security crypto would not be covered by SIPC. 60-day comment period after Federal Register publication.",
+  "detected_at": "2026-12-08T16:19-05:00",
+  "active_since": "2026-12-08T16:19-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.9,
+  "assets": [
+   "BTC",
+   "ETH",
+   "USDC",
+   "USDT",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-08T10:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+   "https://unchainedcrypto.com/sec-plan-would-let-brokers-hold-non-security-crypto-outside-sipcs-protection/"
+  ],
+  "source_names": [
+   "SEC",
+   "The Block",
+   "Unchained"
+  ],
+  "sources": [
+   {
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+    "name": "SEC",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/sec-plan-would-let-brokers-hold-non-security-crypto-outside-sipcs-protection/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+    "name": "SEC",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/sec-plan-would-let-brokers-hold-non-security-crypto-outside-sipcs-protection/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 3,
+   "has_primary": true,
+   "score": 1.0,
+   "reason": "3 independent credible sources confirm it (incl. a primary source)",
+   "sources_checked": [
+    {
+     "name": "SEC",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/sec-plan-would-let-brokers-hold-non-security-crypto-outside-sipcs-protection/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Formal SEC rule proposal creating a path for broker-dealers to hold crypto for customers; confirmed by the SEC press release and two credible outlets."
+  ],
+  "market_significance": "Could let mainstream brokerages hold bitcoin and ether next to stocks; sets capital treatment for stablecoins. It is a proposal, not a final rule.",
+  "trigger": "SEC press release 2026-126",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b18759f410c97b4fb313857",
+   "6b1875a7ce7108b78555d608",
+   "6b1875a70ab8b19f26136b5e"
+  ],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_6e451b",
+  "headline": "Latitude.sh security incident hits Solana validator hosts; operators report about $1 million in hot-wallet losses",
+  "summary": "Solana validator host Latitude.sh took its API and dashboard offline on Dec 7 and told customers to reset root passwords and review SSH keys. Operators reported hot-wallet thefts approaching $1 million. Estimates of Latitude's share of Solana stake range from about 5% to 15%. Parent Megaport fell 14% and requested an ASX trading halt. The Solana network itself kept running.",
+  "detected_at": "2026-12-08T16:19-05:00",
+  "active_since": "2026-12-08T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-07T10:16-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 1000000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://protos.com/latitude-server-outage-hits-solana-validators-users-report-stolen-funds/",
+   "https://cryptobriefing.com/latitude-sh-security-incident-solana-validators/"
+  ],
+  "source_names": [
+   "Protos",
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://protos.com/latitude-server-outage-hits-solana-validators-users-report-stolen-funds/",
+    "name": "Protos",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/latitude-sh-security-incident-solana-validators/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://protos.com/latitude-server-outage-hits-solana-validators-users-report-stolen-funds/",
+    "name": "Protos",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/latitude-sh-security-incident-solana-validators/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Protos",
+     "url": "https://protos.com/latitude-server-outage-hits-solana-validators-users-report-stolen-funds/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/latitude-sh-security-incident-solana-validators/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Hosting-provider incident, reported losses about $1M (below hack threshold), network not halted; started Dec 7.",
+   "hack rule: about $1M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Validator infrastructure concentration risk on Solana.",
+  "trigger": "Protos and Crypto Briefing reports",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_b4a317",
+  "headline": "Anthropic bars using Claude to develop new ways to break widely used cryptography",
+  "summary": "Anthropic updated its usage policy and cyber safeguards to bar using Claude to develop new or improved methods for breaking widely used cryptography, days after its joint statement with OpenAI on cryptography weaknesses. Bitcoin recovered to about $47,600 after falling to about $41,000 on Saturday.",
+  "detected_at": "2026-12-08T16:19-05:00",
+  "active_since": "2026-12-08T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-08T14:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Policy update by an AI company; follow-on to the cryptography story, not market-moving on its own."
+  ],
+  "market_significance": "Part of the ongoing AI-cryptography story weighing on crypto.",
+  "trigger": "The Block report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_7ac006",
+  "headline": "UBS taps Galaxy to help U.S. wealth clients move crypto into spot ETPs",
+  "summary": "UBS will refer eligible U.S. wealth clients to a Galaxy affiliate that converts their crypto holdings into spot ETP shares through in-kind creations, and separately hired Galaxy to advise on its digital asset strategy.",
+  "detected_at": "2026-12-08T16:19-05:00",
+  "active_since": "2026-12-08T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-08T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Referral arrangement similar to Galaxy's existing Morgan Stanley deal; incremental."
+  ],
+  "market_significance": "Another big wealth manager building crypto rails.",
+  "trigger": "Galaxy announcement via The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_6c652a",
+  "headline": "Ethena jumps about 24% as Tether plans an investment and Ethena moves to lend USDT against bitcoin, ether and gold",
+  "summary": "ENA rose roughly 24% in 24 hours after Tether announced a strategic investment in Ethena Labs, with an option to acquire up to 3% of ENA supply, and Ethena said it will lend USDT against bitcoin, ether and gold.",
+  "detected_at": "2026-12-08T16:19-05:00",
+  "active_since": "2026-12-08T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "ENA",
+   "USDT"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-08T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 23.8
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+   "https://news.bit2me.com/resumen-mercado-2026-12-08/"
+  ],
+  "source_names": [
+   "The Block",
+   "Bit2Me News"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bit2me.com/resumen-mercado-2026-12-08/",
+    "name": "Bit2Me News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bit2me.com/resumen-mercado-2026-12-08/",
+    "name": "Bit2Me News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Bit2Me News",
+     "url": "https://news.bit2me.com/resumen-mercado-2026-12-08/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Mid-cap token move and partnership; below default IMPORTANT threshold for a non-major asset? 24% is above 20% default but ENA is not a major asset."
+  ],
+  "market_significance": "Tether deepening ties with a major synthetic-dollar issuer.",
+  "trigger": "The Block and Bit2Me market report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_8cbc52",
+  "headline": "Coinbase, Stripe and others join Tempo's new post-quantum security group; Zcash holders back post-quantum upgrades; Anza says Solana is ahead of its post-quantum deadlines",
+  "summary": "More crypto projects moved on post-quantum security Tuesday: Tempo launched a post-quantum security group with Coinbase and Stripe, Zcash holders approved post-quantum upgrades in a near-unanimous vote, and Anza's CEO said Solana is on track to beat its post-quantum security deadlines.",
+  "detected_at": "2026-12-08T16:19-05:00",
+  "active_since": "2026-12-08T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET",
+   "ZEC",
+   "SOL"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-08T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+   "https://theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502"
+  ],
+  "source_names": [
+   "The Block",
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Block",
+     "url": "https://theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Roundup of incremental post-quantum announcements."
+  ],
+  "market_significance": "Industry response to the AI-cryptography scare.",
+  "trigger": "The Block headlines",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],

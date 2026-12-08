@@ -1,0 +1,86 @@
+{
+ "story_id": "st_20261208_3ca72c",
+ "date_label": "DEC 8",
+ "headline": "SEC proposes rules for brokers to hold customers' crypto",
+ "sources": [
+  {
+   "name": "SEC",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+  },
+  {
+   "name": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551"
+  },
+  {
+   "name": "Unchained",
+   "url": "https://unchainedcrypto.com/sec-plan-would-let-brokers-hold-non-security-crypto-outside-sipcs-protection/"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "The SEC just proposed rules that would let your stock broker hold bitcoin and ether for you, right next to your stocks.",
+   "chunks": [
+    "SEC proposal",
+    "*Brokers hold crypto*",
+    "Next to your stocks"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "On Tuesday the SEC proposed new custody and capital rules for broker dealers, including a dedicated customer protection rule for crypto like bitcoin and ether.",
+   "chunks": [
+    "*New custody rules*",
+    "Crypto protection rule",
+    "Capital charges set"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "SEC · The Block"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. Compliant stablecoins would carry just a two percent capital charge, and SEC Chair Paul Atkins calls it a clear pathway for brokers to custody crypto.",
+   "chunks": [
+    "*2% haircut*",
+    "For stablecoins",
+    "A clear pathway"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. Crypto held this way would not be covered by SIPC if a broker fails, and this is only a proposal, not a final rule.",
+   "chunks": [
+    "*No SIPC cover*",
+    "If a broker fails",
+    "Only a proposal"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. A sixty day comment period opens once the proposal hits the Federal Register. Then the SEC decides whether to finalize it.",
+   "chunks": [
+    "*60-day comments*",
+    "Federal Register next",
+    "Then a final vote"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
