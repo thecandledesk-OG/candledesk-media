@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261208_f83ba9",
+ "date_label": "DEC 8",
+ "headline": "U.S. finalizes 401(k) rule that opens a path for crypto funds",
+ "sources": [
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides"
+  },
+  {
+   "name": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "The U.S. just finalized a rule that makes it easier for retirement plans to offer crypto funds.",
+   "chunks": [
+    "Retirement plans",
+    "*Crypto funds allowed*",
+    "Rule is final"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "On Tuesday the Labor Department finalized its four oh one k rule. Employers who weigh six factors, like fees and liquidity, get a legal safe harbor when adding crypto funds and other alternatives.",
+   "chunks": [
+    "*Rule finalized*",
+    "Six factors to weigh",
+    "Legal safe harbor"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "CoinDesk · Cointelegraph"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. U.S. four oh one k plans hold about ten point eight trillion dollars, and lawsuit fears have kept most employers away from crypto.",
+   "chunks": [
+    "About *$10.8 trillion*",
+    "In 401(k) plans",
+    "Less lawsuit risk"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. Nobody is required to offer crypto, existing plans don't have to change, and critics like Senator Elizabeth Warren say it mainly helps private equity.",
+   "chunks": [
+    "*Not required*",
+    "No forced changes",
+    "Critics push back"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. The rule takes effect sixty five days after Federal Register publication. Then watch whether big plan providers add crypto options.",
+   "chunks": [
+    "Effective in *65 days*",
+    "After publication",
+    "Watch plan providers"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}

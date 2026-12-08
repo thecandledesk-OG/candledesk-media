@@ -98878,10 +98878,12 @@
   "emergency": false,
   "source_urls": [
    "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-   "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+   "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+   "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216"
   ],
   "source_names": [
    "CoinDesk",
+   "The Block",
    "The Block"
   ],
   "sources": [
@@ -98898,6 +98900,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -98914,6 +98923,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -98937,6 +98953,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -98965,6 +98988,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-08T13:24-05:00",
+    "headline": "Early bitcoin miner moves about $879 million in BTC, then pauses, on-chain analysts say",
+    "summary": "The Block reports an early-era bitcoin miner moved roughly $879 million in BTC to new addresses before pausing, per on-chain analysts, amid ongoing quantum-security worries.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -103003,6 +103035,267 @@
   ],
   "market_significance": "Calm before the FOMC decision.",
   "trigger": "price check",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_f83ba9",
+  "headline": "U.S. Labor Department finalizes 401(k) rule giving employers a safe harbor to offer crypto and other alternative assets",
+  "summary": "The Department of Labor finalized its 'Fiduciary Duties in Selecting Designated Investment Alternatives' rule on Dec. 8. It gives 401(k) fiduciaries a legal safe harbor if they weigh six factors (performance, fees, liquidity, valuation, benchmark, complexity) when adding alternatives such as crypto funds, private equity and private credit. It does not require plans to offer crypto and takes effect 65 days after Federal Register publication. U.S. 401(k) plans hold about $10.8 trillion.",
+  "detected_at": "2026-12-08T13:24-05:00",
+  "active_since": "2026-12-08T13:24-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-08T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+   "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
+   "https://www.investmentnews.com/retirement-planning/dol-finalizes-401k-rule-easing-path-to-private-market-investments/269363",
+   "https://www.wealthmanagement.com/regulation-compliance/dol-finalizes-rule-easing-alts-access-in-401k-plans",
+   "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+   "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "Cointelegraph",
+   "InvestmentNews",
+   "WealthManagement",
+   "U.S. Department of Labor",
+   "CNBC"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.investmentnews.com/retirement-planning/dol-finalizes-401k-rule-easing-path-to-private-market-investments/269363",
+    "name": "InvestmentNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.wealthmanagement.com/regulation-compliance/dol-finalizes-rule-easing-alts-access-in-401k-plans",
+    "name": "WealthManagement",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+    "name": "U.S. Department of Labor",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.investmentnews.com/retirement-planning/dol-finalizes-401k-rule-easing-path-to-private-market-investments/269363",
+    "name": "InvestmentNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.wealthmanagement.com/regulation-compliance/dol-finalizes-rule-easing-alts-access-in-401k-plans",
+    "name": "WealthManagement",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+    "name": "U.S. Department of Labor",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/retirement-planning/dol-finalizes-401k-rule-easing-path-to-private-market-investments/269363",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "WealthManagement",
+     "url": "https://www.wealthmanagement.com/regulation-compliance/dol-finalizes-rule-easing-alts-access-in-401k-plans",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "U.S. Department of Labor",
+     "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Final federal rule (not a proposal) that opens a clearer legal path for crypto funds in the $10.8 trillion U.S. 401(k) market."
+  ],
+  "market_significance": "Institutional/retirement access to crypto; first proposed in March, sent to White House in November, now final.",
+  "trigger": "CoinDesk policy story and Cointelegraph report on Dec. 8, 2026",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b184ca1fb415e836f2edd48",
+   "6b184ca9b79bec2d72872270",
+   "6b184caae95ced1bc10d534d"
+  ],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_95a520",
+  "headline": "DBS launches tokenized physical gold from as little as 1 gram",
+  "summary": "Singapore's DBS launched tokenized physical gold that customers can buy in amounts as small as one gram, The Block reports.",
+  "detected_at": "2026-12-08T13:24-05:00",
+  "active_since": "2026-12-08T13:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Bank tokenization product; routine RWA news."
+  ],
+  "market_significance": "Tokenization trend among big banks.",
+  "trigger": "The Block archive listing, Dec. 8 3:14 AM ET",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
