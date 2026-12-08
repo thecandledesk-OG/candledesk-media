@@ -100972,6 +100972,15 @@
     "level": "NORMAL",
     "sources_added": 2,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-08T10:19-05:00",
+    "headline": "Bitcoin OG who called Craig Wright a fraud moves $714 million in long-dormant BTC",
+    "summary": "Decrypt reports an early bitcoin holder moved about $714 million in dormant BTC, part of a wider wave of old coins waking up amid quantum-security fears.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
    }
   ],
   "posts": [],
@@ -102325,10 +102334,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"
+   "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+   "https://en.coin-turk.com/senate-advances-sec-and-cftc-nominees-final-confirmation-vote-set-for-monday/"
   ],
   "source_names": [
-   "CoinDesk"
+   "CoinDesk",
+   "CoinTurk"
   ],
   "sources": [
    {
@@ -102337,6 +102348,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://en.coin-turk.com/senate-advances-sec-and-cftc-nominees-final-confirmation-vote-set-for-monday/",
+    "name": "CoinTurk",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -102346,6 +102364,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://en.coin-turk.com/senate-advances-sec-and-cftc-nominees-final-confirmation-vote-set-for-monday/",
+    "name": "CoinTurk",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -102362,6 +102387,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinTurk",
+     "url": "https://en.coin-turk.com/senate-advances-sec-and-cftc-nominees-final-confirmation-vote-set-for-monday/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -102373,7 +102405,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-08T10:19-05:00",
+    "headline": "Senate confirms new SEC and CFTC commissioners, including one Democrat at each agency",
+    "summary": "After last week's procedural vote, the Senate held its final confirmation vote Monday evening on SEC nominees Steven Levine and Kristin Johnson and CFTC nominees Nathan Anonick and Matthew Rowland; CoinDesk reports they were confirmed.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -102517,6 +102559,450 @@
   ],
   "market_significance": "Prediction-market regulation.",
   "trigger": "The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_661019",
+  "headline": "Fed rate hike odds hit 95% ahead of Wednesday's decision",
+  "summary": "Here's what moved the chain today. Fed hike odds just hit ninety-five percent.",
+  "detected_at": "2026-12-08T10:12-05:00",
+  "active_since": "2026-12-08T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "macro",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+   "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "RTTNews"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx",
+    "name": "RTTNews",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx",
+    "name": "RTTNews",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "RTTNews",
+     "url": "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-08T10:12-05:00",
+    "headline": "Bitcoin bounces off its lows back near $48,000",
+    "summary": "Green candles only! Bitcoin bounced off its lows, back near forty-eight thousand dollars.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-08T10:12-05:00",
+    "headline": "Spot bitcoin ETFs take in $214 million, first inflow since Wednesday",
+    "summary": "Psst... ETFs pulled in two hundred fourteen million dollars, their first inflow since Wednesday.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-08T10:12-05:00",
+    "headline": "Privacy coin Monero jumps nearly 10% while most coins slip",
+    "summary": "Wildcard: privacy coin Monero jumped nearly ten percent while most coins slipped.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_104b5e",
+  "headline": "Crypto Fear and Greed index stuck at 7 as rate hike looms",
+  "summary": "Check the yields first. A rate hike means tighter money, and fear sits at seven.",
+  "detected_at": "2026-12-08T10:12-05:00",
+  "active_since": "2026-12-08T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://kucoin.com/news/articles/crypto-daily-market-report-december-8-2026"
+  ],
+  "source_names": [
+   "KuCoin"
+  ],
+  "sources": [
+   {
+    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-8-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-8-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "KuCoin",
+     "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-8-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_2d4173",
+  "headline": "Binance moves $15 billion in bitcoin to new wallets amid AI and quantum security fears",
+  "summary": "Decrypt reports Binance shifted about $15 billion of bitcoin to new wallets as AI and quantum security concerns weigh on crypto.",
+  "detected_at": "2026-12-08T10:19-05:00",
+  "active_since": "2026-12-08T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC",
+   "BNB"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+  ],
+  "source_names": [
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Internal wallet rotation by an exchange; no outage or loss."
+  ],
+  "market_significance": "Shows exchanges reacting to the cryptography scare.",
+  "trigger": "Decrypt homepage",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_73e119",
+  "headline": "ICE Futures U.S. asks the CFTC to allow USDC as margin for crypto futures",
+  "summary": "ICE Futures U.S. has asked the CFTC for permission to accept Circle's USDC stablecoin as margin for crypto futures, per KuCoin's daily market report.",
+  "detected_at": "2026-12-08T10:19-05:00",
+  "active_since": "2026-12-08T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.55,
+  "assets": [
+   "USDC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026"
+  ],
+  "source_names": [
+   "KuCoin"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: A request, not an approval."
+  ],
+  "market_significance": "Stablecoins moving into traditional derivatives plumbing.",
+  "trigger": "KuCoin daily report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-08T10:19-05:00",
+    "headline": "Strategy raises about $320 million in stock but uses most of it to buy back STRC preferred shares, not bitcoin",
+    "summary": "Strategy raised about $319.7 million through common stock sales but spent about $292.7 million repurchasing STRC preferred shares rather than buying BTC, per KuCoin's daily report.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_d26a56",
+  "headline": "Bitcoin steadies near $47,500 as XRP gains and solana slips ahead of the Fed",
+  "summary": "BTC about +2% and XRP about +2.6% over 24 hours while ETH is roughly flat and SOL is down about 1.6%, as traders price a roughly 95% chance of a Fed hike Wednesday.",
+  "detected_at": "2026-12-08T10:19-05:00",
+  "active_since": "2026-12-08T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 2.6
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026",
+   "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245"
+  ],
+  "source_names": [
+   "The Company Chronicle",
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: All majors well under move thresholds.",
+   "price rule: BTC moved 2.6% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Calm before the FOMC decision.",
+  "trigger": "price check",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
