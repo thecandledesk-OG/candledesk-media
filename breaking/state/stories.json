@@ -99514,6 +99514,15 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-08T07:19-05:00",
+    "headline": "Strive buys another 758 BTC for $35 million, becoming the largest public bitcoin holder after Strategy",
+    "summary": "Strive added 758 BTC for about $35 million, per The Block.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
    }
   ],
   "posts": [],
@@ -99938,7 +99947,10 @@
    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
    "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
    "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
-   "https://coinmarketcap.com/"
+   "https://coinmarketcap.com/",
+   "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "https://unchainedcrypto.com/anthropic-and-openais-encryption-finding-involves-elliptic-curves-new-york-times-reports/",
+   "https://www.yahoo.com/news/science/articles/anthropic-openai-encryption-finding-involves-113049428.html"
   ],
   "source_names": [
    "Anthropic",
@@ -99946,7 +99958,10 @@
    "The Block",
    "CoinDesk",
    "Engadget",
-   "CoinMarketCap"
+   "CoinMarketCap",
+   "Decrypt",
+   "Unchained",
+   "Yahoo (Unchained syndication)"
   ],
   "sources": [
    {
@@ -99990,6 +100005,30 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "New York Times"
+   },
+   {
+    "url": "https://unchainedcrypto.com/anthropic-and-openais-encryption-finding-involves-elliptic-curves-new-york-times-reports/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "New York Times"
+   },
+   {
+    "url": "https://www.yahoo.com/news/science/articles/anthropic-openai-encryption-finding-involves-113049428.html",
+    "name": "Yahoo (Unchained syndication)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "New York Times"
    }
   ],
   "gate_sources": [
@@ -100034,15 +100073,39 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "New York Times"
+   },
+   {
+    "url": "https://unchainedcrypto.com/anthropic-and-openais-encryption-finding-involves-elliptic-curves-new-york-times-reports/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "New York Times"
+   },
+   {
+    "url": "https://www.yahoo.com/news/science/articles/anthropic-openai-encryption-finding-involves-113049428.html",
+    "name": "Yahoo (Unchained syndication)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "New York Times"
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 4,
+   "independent_sources": 5,
    "has_primary": true,
    "score": 1.0,
-   "reason": "4 independent credible sources confirm it (incl. a primary source)",
+   "reason": "5 independent credible sources confirm it (incl. a primary source)",
    "sources_checked": [
     {
      "name": "Anthropic",
@@ -100085,6 +100148,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/anthropic-and-openais-encryption-finding-involves-elliptic-curves-new-york-times-reports/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo (Unchained syndication)",
+     "url": "https://www.yahoo.com/news/science/articles/anthropic-openai-encryption-finding-involves-113049428.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -100113,6 +100197,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-08T07:19-05:00",
+    "headline": "New York Times reports the AI-found cryptography weakness involves elliptic curves; labs and officials have not named an affected curve",
+    "summary": "Citing unnamed sources, the NYT reported Dec. 7 that the weakness Anthropic found in October (and OpenAI largely replicated in November) lies in elliptic curve cryptography, the family behind Bitcoin and Ethereum signatures. One source said only a weaker version of ECC appears exposed. Neither lab confirmed ECC; whether secp256k1 is affected is not established. NSA reportedly asked the labs to limit further work.",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 3,
     "verification": "VERIFIED"
    }
   ],
@@ -100767,10 +100860,14 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://cryptobriefing.com/dormant-bitcoin-reactivated-kairos-research/"
+   "https://cryptobriefing.com/dormant-bitcoin-reactivated-kairos-research/",
+   "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+   "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc"
   ],
   "source_names": [
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "The Block",
+   "Decrypt"
   ],
   "sources": [
    {
@@ -100778,6 +100875,20 @@
     "name": "Crypto Briefing",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -100788,15 +100899,29 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "Crypto Briefing",
@@ -100804,6 +100929,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -100823,6 +100962,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-08T07:19-05:00",
+    "headline": "Bitcoin 'OG' miner moves about $879 million in BTC from 2009-2010 wallets to new addresses, then pauses",
+    "summary": "Onchain analysts say 18,450 BTC moved Dec. 3-7 from legacy P2PK outputs to 369 new P2WSH addresses, likely to cut quantum exposure; transfers paused Dec. 7. Separately Decrypt reports Binance moved about $15 billion in BTC to new cold wallets under its announced migration.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -101387,7 +101535,9 @@
    "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
    "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
    "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/",
-   "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"
+   "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+   "https://crypto.news/binance-post-quantum-plan/",
+   "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
   ],
   "source_names": [
    "Bitcoin Security Consortium (X)",
@@ -101395,7 +101545,9 @@
    "Bitcoin Magazine",
    "Decrypt",
    "Fortune",
-   "CoinDesk"
+   "CoinDesk",
+   "crypto.news",
+   "The Block"
   ],
   "sources": [
    {
@@ -101438,6 +101590,20 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/binance-post-quantum-plan/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -101482,6 +101648,20 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/binance-post-quantum-plan/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -101534,6 +101714,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/binance-post-quantum-plan/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -101553,6 +101747,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-08T07:19-05:00",
+    "headline": "Nine Bitcoin Core contributors pledge post-quantum signature proposals by end of January 2027",
+    "summary": "Bitcoin developers detailed the post-quantum upgrade work they plan to draft by the end of January, with backing pledged by industry firms.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -101721,9 +101924,11 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"
+   "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
+   "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236"
   ],
   "source_names": [
+   "The Block",
    "The Block"
   ],
   "sources": [
@@ -101733,6 +101938,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -101741,6 +101953,13 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -101758,6 +101977,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -101769,7 +101995,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-08T07:19-05:00",
+    "headline": "Ionic Digital sells its entire bitcoin treasury for $175 million to fund AI expansion",
+    "summary": "Miner Ionic Digital sold all its BTC for about $175 million to fund AI and data center growth, the latest treasury holder to sell after the crash.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -102134,6 +102370,153 @@
   ],
   "market_significance": "Would fill seats at both U.S. crypto regulators",
   "trigger": "Senate floor vote Dec 7",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_f94337",
+  "headline": "Spot bitcoin ETFs take in $214 million, their first net inflow since last Wednesday, as bitcoin steadies near $47,600 before the Fed",
+  "summary": "U.S. spot bitcoin ETFs had $214 million of net inflows Monday, led by Fidelity's FBTC; BlackRock's IBIT saw outflows. BTC is up about 1 to 2 percent in 24 hours near $47,600; ETH near $1,450, XRP near $0.80, SOL near $60. A Fed rate hike is about 95 percent priced for Wednesday; CPI due Thursday. Monero rose about 10 percent on a post-quantum roadmap.",
+  "detected_at": "2026-12-08T07:19-05:00",
+  "active_since": "2026-12-08T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 2.15
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine flows and small price moves.",
+   "price rule: BTC moved 2.1% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Market backdrop ahead of the Fed.",
+  "trigger": "CoinDesk",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_d6af7c",
+  "headline": "Kalshi asks the Supreme Court to hold off on New Jersey's prediction-market challenge, citing CFTC rulemaking",
+  "summary": "Kalshi filed a brief Dec. 7 urging the Supreme Court to deny New Jersey's petition on sports prediction markets until the CFTC's rulemaking plays out.",
+  "detected_at": "2026-12-08T07:19-05:00",
+  "active_since": "2026-12-08T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "legal",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Court filing, no decision."
+  ],
+  "market_significance": "Prediction-market regulation.",
+  "trigger": "The Block",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
