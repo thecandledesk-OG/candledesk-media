@@ -104210,5 +104210,127 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261208_7a8a13",
+  "headline": "CFTC chair Selig says the agency will propose shielding software developers from broker registration",
+  "summary": "Speaking at the Blockchain Association summit on Tuesday night, CFTC Chair Michael Selig said the agency plans to propose a rule codifying relief for developers who only provide software, building on no-action relief granted to a self-custodial wallet. It is a planned proposal, not a final rule.",
+  "detected_at": "2026-12-08T22:13-05:00",
+  "active_since": "2026-12-08T22:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-08T20:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+   "https://cryptonews.net/news/legal/33872330/",
+   "https://wisevoter.com/world/us/2026/12/09/cftc-software-developer-relief-framework"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "Crypto News (CoinDesk republish)",
+   "Wisevoter"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true,
+    "origin": "CoinDesk"
+   },
+   {
+    "url": "https://cryptonews.net/news/legal/33872330/",
+    "name": "Crypto News (CoinDesk republish)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CoinDesk"
+   },
+   {
+    "url": "https://wisevoter.com/world/us/2026/12/09/cftc-software-developer-relief-framework",
+    "name": "Wisevoter",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CoinDesk"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true,
+    "origin": "CoinDesk"
+   },
+   {
+    "url": "https://cryptonews.net/news/legal/33872330/",
+    "name": "Crypto News (CoinDesk republish)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CoinDesk"
+   },
+   {
+    "url": "https://wisevoter.com/world/us/2026/12/09/cftc-software-developer-relief-framework",
+    "name": "Wisevoter",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CoinDesk"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Crypto News (CoinDesk republish)",
+     "url": "https://cryptonews.net/news/legal/33872330/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/09/cftc-software-developer-relief-framework",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Speech announcing a future proposal; no rule text yet."
+  ],
+  "market_significance": "Could ease U.S. registration risk for DeFi and wallet developers once proposed.",
+  "trigger": "CoinDesk report of Selig remarks, Dec 8 evening",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
