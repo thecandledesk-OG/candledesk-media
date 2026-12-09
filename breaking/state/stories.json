@@ -101999,11 +101999,13 @@
   "emergency": false,
   "source_urls": [
    "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
-   "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236"
+   "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+   "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
   ],
   "source_names": [
    "The Block",
-   "The Block"
+   "The Block",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -102018,6 +102020,13 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -102035,15 +102044,22 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
@@ -102058,6 +102074,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -102078,6 +102101,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-08T19:13-05:00",
+    "headline": "Ionic Digital sells its entire bitcoin treasury for $175 million to fund AI expansion",
+    "summary": "Miner Ionic Digital sold its remaining 2,991 bitcoin for about $175 million net, averaging about $58,446 each, to fund an AI expansion.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -103000,11 +103032,13 @@
   "emergency": false,
   "source_urls": [
    "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026",
-   "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245"
+   "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+   "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
   ],
   "source_names": [
    "The Company Chronicle",
-   "The Block"
+   "The Block",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -103017,6 +103051,13 @@
    {
     "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -103036,15 +103077,22 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Company Chronicle",
@@ -103056,6 +103104,13 @@
     {
      "name": "The Block",
      "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
@@ -103071,7 +103126,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-08T19:13-05:00",
+    "headline": "Bitcoin holds near $47,500 as stocks snap a three-day losing streak before the Fed",
+    "summary": "Bitcoin was about flat over 24 hours near $47,500 as the Nasdaq rose 0.85% ahead of an expected Fed rate hike. Ether was near $1,433, XRP near 79 cents, and solana near $60, up about 1.6%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -103883,6 +103948,262 @@
   ],
   "market_significance": "Industry response to the AI-cryptography scare.",
   "trigger": "The Block headlines",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_4d3abe",
+  "headline": "GameStop sells all 3,858 of its bitcoin for about $328.7 million, exiting its bitcoin treasury below cost",
+  "summary": "GameStop's latest quarterly filing shows it sold 3,858 bitcoin for about $328.7 million, near $85,200 each, and delivered roughly 852 more to settle covered calls, leaving it with no bitcoin. It bought 4,710 coins in May 2025 at about $107,900.",
+  "detected_at": "2026-12-08T19:13-05:00",
+  "active_since": "2026-12-08T19:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-08T17:22-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+   "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+   "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "CoinDesk",
+   "Bitcoin Magazine"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
+    "name": "Bitcoin Magazine",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
+    "name": "Bitcoin Magazine",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Corporate treasury exit disclosed in a 10-Q; sale happened in a past quarter, no market move"
+  ],
+  "market_significance": "Another public company leaving a bitcoin treasury strategy",
+  "trigger": "CoinDesk live blog 5:22 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_df9aad",
+  "headline": "Strategy says a bitcoin quantum upgrade could take until mid-2027 as dormant coins pose a challenge, Mizuho says",
+  "summary": "Mizuho says Strategy expects a bitcoin post-quantum migration could run to mid-2027, with long-dormant coins the hardest part.",
+  "detected_at": "2026-12-08T19:13-05:00",
+  "active_since": "2026-12-08T19:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-08T17:16-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Analyst note on timelines; not a confirmed upgrade"
+  ],
+  "market_significance": "Adds a timeline to the bitcoin quantum debate",
+  "trigger": "The Block 5:16 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261208_3c298b",
+  "headline": "Circle defeats a medtech company's bid to recover $1 million in USDC lost to a typo",
+  "summary": "A court sided with Circle against a medtech company seeking to recover about $1 million in USDC sent to a wrong address because of a typo.",
+  "detected_at": "2026-12-08T19:13-05:00",
+  "active_since": "2026-12-08T19:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "USDC"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-08T17:04-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small legal ruling"
+  ],
+  "market_significance": "Shows stablecoin issuers are not obliged to reverse user mistakes",
+  "trigger": "The Block 5:04 PM ET",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
