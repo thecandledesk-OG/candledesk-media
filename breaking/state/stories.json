@@ -102597,12 +102597,14 @@
   "source_urls": [
    "https://coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
    "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-   "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
+   "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+   "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
   ],
   "source_names": [
    "CoinDesk",
    "The Block",
-   "CoinDesk"
+   "CoinDesk",
+   "The Block"
   ],
   "sources": [
    {
@@ -102625,6 +102627,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -102648,6 +102657,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
@@ -102678,6 +102694,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; opened but does not confirm the claim"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -102716,6 +102739,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-09T16:23-05:00",
+    "headline": "Fed raises rates a quarter point to 4%-4.25%; bitcoin and ether give back some of the day's gains",
+    "summary": "The Federal Reserve raised its benchmark rate by 25 basis points to 4%-4.25% in a 12-0 vote, as widely expected. Bitcoin and ether fell about 3% in the hour after the decision, to roughly $49,400 and $1,470, but remain up on the day.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -104986,12 +105018,14 @@
   "source_urls": [
    "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
    "https://cryptobriefing.com/solana-post-quantum-asset-security-2027",
-   "https://solana.com/news/announcing-solanas-post-quantum-working-group"
+   "https://solana.com/news/announcing-solanas-post-quantum-working-group",
+   "https://finance.yahoo.com/markets/crypto/articles/solana-recruits-coinbase-mastercard-stripe-194603818.html"
   ],
   "source_names": [
    "CoinDesk",
    "Crypto Briefing",
-   "Solana Foundation"
+   "Solana Foundation",
+   "Decrypt (via Yahoo Finance)"
   ],
   "sources": [
    {
@@ -105014,6 +105048,13 @@
     "kind": "primary",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/solana-recruits-coinbase-mastercard-stripe-194603818.html",
+    "name": "Decrypt (via Yahoo Finance)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -105037,15 +105078,22 @@
     "kind": "primary",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/solana-recruits-coinbase-mastercard-stripe-194603818.html",
+    "name": "Decrypt (via Yahoo Finance)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -105067,6 +105115,13 @@
      "category": "primary",
      "counts": false,
      "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "Decrypt (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/solana-recruits-coinbase-mastercard-stripe-194603818.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -105075,11 +105130,25 @@
   ],
   "market_significance": "Signals major institutions are committing resources to Solana's quantum upgrade path.",
   "trigger": "CoinDesk report and Solana Foundation announcement, Dec 9",
-  "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "content_created": true,
+  "publication_status": "DRAFTED",
   "related_story_ids": [],
-  "updates": [],
-  "posts": [],
+  "updates": [
+   {
+    "at": "2026-12-09T16:23-05:00",
+    "headline": "Solana Foundation forms a post-quantum working group with Mastercard, Stripe, Coinbase, Circle and Tether",
+    "summary": "The Solana Foundation announced a roughly 60-member Post-Quantum Working Group including Mastercard, Stripe, Coinbase, Kraken, Circle, Tether, Paxos, Ledger and Anchorage. It targets quantum-resistant asset protection on mainnet by March 31, 2027 and consensus upgrades by end of 2027.",
+    "new_development": false,
+    "level": "IMPORTANT",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   }
+  ],
+  "posts": [
+   "6b19c7c27643e7e67e367471",
+   "6b19c7c9a9b56834a1d743d0",
+   "6b19c7caa9b56834a1d743df"
+  ],
   "needs_followup": false
  },
  {

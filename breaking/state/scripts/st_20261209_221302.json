@@ -1,0 +1,31 @@
+{
+ "story_id": "st_20261209_221302",
+ "date_label": "DEC 9",
+ "headline": "Solana forms a post-quantum group with Mastercard, Stripe and Coinbase",
+ "sources": [
+  {"name": "CoinDesk", "url": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board"},
+  {"name": "Decrypt", "url": "https://finance.yahoo.com/markets/crypto/articles/solana-recruits-coinbase-mastercard-stripe-194603818.html"}
+ ],
+ "scenes": [
+  {"beat": "hook", "who": "ledger",
+   "vo": "Mastercard, Stripe and Coinbase just joined Solana's new group to prepare it for quantum computers.",
+   "chunks": ["Solana's new group", "*Mastercard and Stripe*", "Quantum defense"]},
+  {"beat": "what_happened", "who": "ledger",
+   "vo": "On Wednesday the Solana Foundation launched a post quantum working group of about sixty firms, including Coinbase, Kraken, Circle, Tether, Ledger and Anchorage Digital.",
+   "chunks": ["*About 60 firms*", "Exchanges and wallets", "Circle and Tether too"],
+   "stat": {"label": "Sources", "text": "CoinDesk · Decrypt"}},
+  {"beat": "why_it_matters", "who": "bruno",
+   "vo": "Here's why traders are watching it. The group will help test new security systems and coordinate upgrades across wallets, apps and infrastructure, so the switch happens together.",
+   "chunks": ["*Coordinated upgrade*", "Wallets and apps", "Moving together"]},
+  {"beat": "why_it_matters", "who": "ursa",
+   "vo": "The catch. A working group is a plan, not a finished fix. The new protection is not live yet, and big upgrades can slip.",
+   "chunks": ["*Not live yet*", "Just a plan", "Deadlines can slip"]},
+  {"beat": "watch_next", "who": "moby",
+   "vo": "Here's what happens next. Solana is aiming for quantum resistant asset protection on mainnet by March thirty first, twenty twenty seven, and a consensus upgrade by the end of that year.",
+   "chunks": ["*March 31, 2027*", "Asset protection", "Consensus by year end"]},
+  {"beat": "cta", "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"}
+ ]
+}
