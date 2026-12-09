@@ -100015,7 +100015,9 @@
    "https://coinmarketcap.com/",
    "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
    "https://unchainedcrypto.com/anthropic-and-openais-encryption-finding-involves-elliptic-curves-new-york-times-reports/",
-   "https://www.yahoo.com/news/science/articles/anthropic-openai-encryption-finding-involves-113049428.html"
+   "https://www.yahoo.com/news/science/articles/anthropic-openai-encryption-finding-involves-113049428.html",
+   "https://arxiv.org/html/2612.13694v1",
+   "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/"
   ],
   "source_names": [
    "Anthropic",
@@ -100026,7 +100028,9 @@
    "CoinMarketCap",
    "Decrypt",
    "Unchained",
-   "Yahoo (Unchained syndication)"
+   "Yahoo (Unchained syndication)",
+   "arXiv (Google Quantum AI / KTH paper)",
+   "Unchained"
   ],
   "sources": [
    {
@@ -100094,6 +100098,20 @@
     "checked": true,
     "confirms": true,
     "origin": "New York Times"
+   },
+   {
+    "url": "https://arxiv.org/html/2612.13694v1",
+    "name": "arXiv (Google Quantum AI / KTH paper)",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -100162,15 +100180,29 @@
     "checked": true,
     "confirms": true,
     "origin": "New York Times"
+   },
+   {
+    "url": "https://arxiv.org/html/2612.13694v1",
+    "name": "arXiv (Google Quantum AI / KTH paper)",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 5,
+   "independent_sources": 7,
    "has_primary": true,
    "score": 1.0,
-   "reason": "5 independent credible sources confirm it (incl. a primary source)",
+   "reason": "7 independent credible sources confirm it (incl. a primary source)",
    "sources_checked": [
     {
      "name": "Anthropic",
@@ -100234,6 +100266,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "arXiv (Google Quantum AI / KTH paper)",
+     "url": "https://arxiv.org/html/2612.13694v1",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (claimed official source; domain not on the known list)"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -100271,6 +100317,15 @@
     "new_development": true,
     "level": "IMPORTANT",
     "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-09T10:15-05:00",
+    "headline": "Google Quantum AI paper estimates networked future quantum computers could recover bitcoin keys in about 21 seconds",
+    "summary": "A Dec. 8 arXiv paper by Google Quantum AI and KTH researchers estimates that at most 13 quantum-networked (or 37 classically linked) future superconducting machines could cut secp256k1 private-key recovery to about 21 seconds. It is a theoretical resource estimate; no such machine exists, and the Bitcoin Security Consortium says nothing changes for bitcoin today.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -102748,11 +102803,15 @@
   "emergency": false,
   "source_urls": [
    "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
-   "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx"
+   "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx",
+   "https://www.thecoinrepublic.com/2026/12/09/bitcoin-price-rebounds-to-475k-ahead-of-fed-rate-decision/",
+   "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
   ],
   "source_names": [
    "CoinDesk",
-   "RTTNews"
+   "RTTNews",
+   "The Coin Republic",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -102765,6 +102824,20 @@
    {
     "url": "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx",
     "name": "RTTNews",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.thecoinrepublic.com/2026/12/09/bitcoin-price-rebounds-to-475k-ahead-of-fed-rate-decision/",
+    "name": "The Coin Republic",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -102781,6 +102854,20 @@
    {
     "url": "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx",
     "name": "RTTNews",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.thecoinrepublic.com/2026/12/09/bitcoin-price-rebounds-to-475k-ahead-of-fed-rate-decision/",
+    "name": "The Coin Republic",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -102807,6 +102894,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Coin Republic",
+     "url": "https://www.thecoinrepublic.com/2026/12/09/bitcoin-price-rebounds-to-475k-ahead-of-fed-rate-decision/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -102844,6 +102945,51 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-09T10:07-05:00",
+    "headline": "Fed hike odds hit 95% ahead of today's decision",
+    "summary": "Here's what moved the chain today. Fed hike odds: ninety-five percent.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-09T10:07-05:00",
+    "headline": "Spot bitcoin ETFs take in $632 million over Monday and Tuesday",
+    "summary": "Spot bitcoin ETFs grabbed six hundred thirty-two million dollars in two days! Green candles only!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-09T10:07-05:00",
+    "headline": "A Fed hike would lift rates to 4.00%-4.25%",
+    "summary": "A hike means rates up to four and a quarter percent. Check the yields first.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-09T10:07-05:00",
+    "headline": "Binance took in 115,353 BTC in deposits from Dec 1 to Dec 7",
+    "summary": "Psst... Binance took in a hundred fifteen thousand bitcoin in one week.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-09T10:15-05:00",
+    "headline": "Fed rate decision due at 2 PM ET today, with a 25 basis point hike expected",
+    "summary": "The Federal Reserve announces its rate decision at 2 PM ET Wednesday, followed by Chair Kevin Warsh's press conference. Markets expect a quarter-point hike to 4.00%-4.25% and are watching for signals on further hikes in early 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -104130,9 +104276,19 @@
   "market_significance": "Another public company leaving a bitcoin treasury strategy",
   "trigger": "CoinDesk live blog 5:22 PM ET",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-09T10:07-05:00",
+    "headline": "GameStop sells all 3,858 of its bitcoin about 20% below cost",
+    "summary": "GameStop sold three thousand eight hundred fifty-eight bitcoin, nearly twenty percent below cost.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -104600,6 +104756,199 @@
    "AI proposed NORMAL: Research proposal, nothing deployed."
   ],
   "market_significance": "Bitcoin programmability research.",
+  "trigger": "The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261209_99c855",
+  "headline": "Bitcoin climbs back above $50,000 ahead of the Fed decision as K33 says the cycle low is likely in",
+  "summary": "Bitcoin rose back above $50,000 as U.S. stocks opened Wednesday, about 25% above last Friday's lows. The Block put the 24-hour gain at about 4-5% around 8:45 AM ET; ether, XRP and solana were also higher. K33 Research said last week's selloff showed signs of a selling climax and that bitcoin has likely set its cycle low.",
+  "detected_at": "2026-12-09T10:15-05:00",
+  "active_since": "2026-12-09T10:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-09T09:44-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 4.9
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+   "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "The Block",
+   "The Company Chronicle"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Verified 24h move about +4.2% to +4.9% (The Block article and ticker, CoinDesk 8 AM +3.9%), below the 7% BTC threshold. A CoinDesk page ticker later showed +9.1% with no stated basis; not used. The Block's XRP ticker showed +22% but conflicts with CoinDesk (+5%) and Coinbase data (+1.2%), treated as a data error.",
+   "price rule: BTC moved 4.9% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Recovery move into the Fed decision after last week's crash.",
+  "trigger": "CoinDesk live blog 9:44 AM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261209_950b76",
+  "headline": "Ethereum Foundation and Bitmine fund a D.C. policy group as the foundation enters 'war mode' on quantum and AI threats",
+  "summary": "The Decentralization Research Center, a Washington nonprofit, secured 2027 funding commitments from the Ethereum Foundation and Bitmine, with more than 20 Ethereum groups backing it. Terms were not disclosed. The Ethereum Foundation says it is in 'war mode', prioritizing the Hegota upgrade targeted for the first quarter of 2027 to add post-quantum security.",
+  "detected_at": "2026-12-09T10:15-05:00",
+  "active_since": "2026-12-09T10:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-09T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Undisclosed funding for a policy group; upgrade is a plan, not live."
+  ],
+  "market_significance": "Shows Ethereum reprioritizing around post-quantum security.",
   "trigger": "The Block",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
