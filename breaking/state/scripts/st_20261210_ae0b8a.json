@@ -1,0 +1,31 @@
+{
+ "story_id": "st_20261210_ae0b8a",
+ "date_label": "DEC 10",
+ "headline": "Nasdaq plans a tokenized stock market for 2027",
+ "sources": [
+  {"name": "Nasdaq", "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities"},
+  {"name": "CoinDesk", "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board"}
+ ],
+ "scenes": [
+  {"beat": "hook", "who": "ledger",
+   "vo": "Nasdaq just set a date to trade stocks as tokens, with BNY and the company behind Kraken lined up to settle the trades.",
+   "chunks": ["Nasdaq goes onchain", "*Stocks as tokens*", "BNY and Kraken's parent"]},
+  {"beat": "what_happened", "who": "ledger",
+   "vo": "On Thursday Nasdaq said it plans to launch Latitude, a venue for tokenized shares backed by the companies themselves, in the second quarter of twenty twenty seven.",
+   "chunks": ["*Latitude*", "Company-backed tokens", "Second quarter 2027"],
+   "stat": {"label": "Sources", "text": "Nasdaq · CoinDesk"}},
+  {"beat": "why_it_matters", "who": "bruno",
+   "vo": "Here's why traders are watching it. Trades are built to settle the same day, and the New York Stock Exchange is building its own tokenized venue too.",
+   "chunks": ["*Same-day settlement*", "NYSE building too", "Wall Street race"]},
+  {"beat": "why_it_matters", "who": "ursa",
+   "vo": "The catch. This is a plan, not a live market. It still needs regulatory approval, and the dates can slip.",
+   "chunks": ["*Not live yet*", "Needs approval", "Dates can slip"]},
+  {"beat": "watch_next", "who": "moby",
+   "vo": "Here's what happens next. Watch for the regulatory sign off, and for which companies agree to have their shares tokenized.",
+   "chunks": ["*Regulatory sign-off*", "Which companies join", "Launch timing"]},
+  {"beat": "cta", "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"}
+ ]
+}

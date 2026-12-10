@@ -102636,7 +102636,8 @@
    "https://fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost",
    "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
    "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-   "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+   "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+   "https://www.cryptotimes.io/2026/12/10/us-cpi-falls-0-1-bitcoin-below-50k-ethereum-hits-1-47k/"
   ],
   "source_names": [
    "CoinDesk",
@@ -102647,7 +102648,8 @@
    "The Motley Fool",
    "CoinDesk",
    "Decrypt",
-   "CoinDesk (CPI)"
+   "CoinDesk (CPI)",
+   "The Crypto Times"
   ],
   "sources": [
    {
@@ -102712,6 +102714,13 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/10/us-cpi-falls-0-1-bitcoin-below-50k-ethereum-hits-1-47k/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -102777,6 +102786,13 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/10/us-cpi-falls-0-1-bitcoin-below-50k-ethereum-hits-1-47k/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
@@ -102849,6 +102865,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/10/us-cpi-falls-0-1-bitcoin-below-50k-ethereum-hits-1-47k/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -102965,6 +102988,15 @@
     "at": "2026-12-10T10:19-05:00",
     "headline": "Bitcoin slips below $48,000 after an in-line November CPI report and the Fed's hike",
     "summary": "Headline CPI fell 0.1% in November (3.7% a year), core rose 0.2% (2.9% a year), both in line. Bitcoin was down about 3% over 24 hours near $48,000; the dollar index hit its highest since March 2025. Spot bitcoin ETFs logged a third straight day of inflows, about $803 million in total, SoSoValue data show. A wallet dormant for 15.5 years moved 568 BTC.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-10T13:20-05:00",
+    "headline": "Bitcoin slips back under $48,000 after in-line CPI as the dollar hits its highest since March 2025",
+    "summary": "Bitcoin fell to about $47,600 after November CPI came in line (headline down 0.1% on the month, 3.7% a year) a day after the Fed's 25 basis point hike. Ether near $1,470, XRP near $0.80, solana near $59.40. Spot bitcoin ETFs logged three straight days of inflows, about $803 million.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -105729,11 +105761,13 @@
   "emergency": false,
   "source_urls": [
    "https://coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
-   "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+   "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+   "https://www.theblock.co/"
   ],
   "source_names": [
    "CoinDesk",
-   "CoinDesk"
+   "CoinDesk",
+   "The Block"
   ],
   "sources": [
    {
@@ -105746,6 +105780,13 @@
    {
     "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
     "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/",
+    "name": "The Block",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -105765,15 +105806,22 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -105785,6 +105833,13 @@
     {
      "name": "CoinDesk",
      "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
@@ -105808,6 +105863,24 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-10T13:20-05:00",
+    "headline": "Dormant bitcoin whale moves $28 million in BTC for the first time in over 15 years",
+    "summary": "A long-dormant bitcoin address moved about $28 million in BTC for the first time in more than 15 years, The Block reported.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-10T13:20-05:00",
+    "headline": "BitGo launches an AI-assisted security service for businesses in and beyond crypto",
+    "summary": "Custodian BitGo launched an AI-assisted security service aimed at businesses inside and outside crypto, The Block reported.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -106911,6 +106984,267 @@
   "related_story_ids": [],
   "updates": [],
   "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261210_51e84a",
+  "headline": "FDIC approves its final GENIUS Act stablecoin rule; reserves won't pass deposit insurance through to stablecoin holders",
+  "summary": "The FDIC board approved a final rule letting FDIC-supervised banks issue payment stablecoins through subsidiaries. It sets reserve, redemption (two business days), capital and custody standards, says deposits backing stablecoin reserves are insured only as the issuer's corporate deposits and not passed through to holders, and takes effect January 18, 2027 with the GENIUS Act. The OCC finalized its rule earlier; the Fed's final rule is still pending.",
+  "detected_at": "2026-12-10T13:20-05:00",
+  "active_since": "2026-12-10T13:20-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.85,
+  "assets": [
+   "USDC",
+   "USDT",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-10T11:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+   "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+   "https://www.tipranks.com/news/the-fly/fdic-board-approves-final-rule-implementing-genius-act-thefly-news",
+   "https://www.disruptionbanking.com/2026/12/10/fdic-finalizes-genius-act-stablecoin-rule-for-bank-subsidiaries/"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "FDIC press release",
+   "TipRanks / The Fly",
+   "Disruption Banking"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+    "name": "FDIC press release",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.tipranks.com/news/the-fly/fdic-board-approves-final-rule-implementing-genius-act-thefly-news",
+    "name": "TipRanks / The Fly",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.disruptionbanking.com/2026/12/10/fdic-finalizes-genius-act-stablecoin-rule-for-bank-subsidiaries/",
+    "name": "Disruption Banking",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+    "name": "FDIC press release",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.tipranks.com/news/the-fly/fdic-board-approves-final-rule-implementing-genius-act-thefly-news",
+    "name": "TipRanks / The Fly",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.disruptionbanking.com/2026/12/10/fdic-finalizes-genius-act-stablecoin-rule-for-bank-subsidiaries/",
+    "name": "Disruption Banking",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "FDIC press release",
+     "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "TipRanks / The Fly",
+     "url": "https://www.tipranks.com/news/the-fly/fdic-board-approves-final-rule-implementing-genius-act-thefly-news",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Disruption Banking",
+     "url": "https://www.disruptionbanking.com/2026/12/10/fdic-finalizes-genius-act-stablecoin-rule-for-bank-subsidiaries/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Final federal rule (not a proposal) from a major bank regulator, weeks before the GENIUS Act takes effect"
+  ],
+  "market_significance": "Second of the main bank regulators to finalize stablecoin rules; settles that stablecoin holders get no FDIC pass-through coverage",
+  "trigger": "CoinDesk policy report and FDIC press release, Dec 10",
+  "content_created": false,
+  "publication_status": "BLOCKED_UNVERIFIED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261210_ae0b8a",
+  "headline": "Nasdaq plans Latitude, a tokenized stock venue for Q2 2027, with BNY and Kraken parent Payward as settlement partners",
+  "summary": "Nasdaq said it will launch Latitude ATS, a venue for issuer-sponsored tokenized shares called Nasdaq Equity Tokens, in the second quarter of 2027, subject to regulatory approval. BNY and Payward, Kraken's parent, are expected to be the first settlement counterparties, with same-day settlement tested on the Canton Network. The same day, NYSE picked Clear Street to clear trades on its planned tokenized stock venue.",
+  "detected_at": "2026-12-10T13:20-05:00",
+  "active_since": "2026-12-10T13:20-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.8,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-10T08:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities",
+   "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+   "https://finance.yahoo.com/markets/crypto/articles/nyse-moves-closer-tokenized-stock-153000390.html"
+  ],
+  "source_names": [
+   "Nasdaq press release",
+   "CoinDesk",
+   "Yahoo Finance (CryptoProwl)"
+  ],
+  "sources": [
+   {
+    "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities",
+    "name": "Nasdaq press release",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-moves-closer-tokenized-stock-153000390.html",
+    "name": "Yahoo Finance (CryptoProwl)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities",
+    "name": "Nasdaq press release",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-moves-closer-tokenized-stock-153000390.html",
+    "name": "Yahoo Finance (CryptoProwl)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 3,
+   "has_primary": true,
+   "score": 1.0,
+   "reason": "3 independent credible sources confirm it (incl. a primary source)",
+   "sources_checked": [
+    {
+     "name": "Nasdaq press release",
+     "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance (CryptoProwl)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-moves-closer-tokenized-stock-153000390.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Largest U.S. exchange operators both advancing tokenized stock venues with named bank and crypto partners"
+  ],
+  "market_significance": "Major institutional adoption of onchain settlement for U.S. equities; launch still needs regulatory approval",
+  "trigger": "Nasdaq press release and CoinDesk report, Dec 10",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b1aee80ab704ba41572faef",
+   "6b1aee877e13a012529df719",
+   "6b1aee883fbcff3fb6ce9611"
+  ],
   "needs_followup": false
  }
 ]
