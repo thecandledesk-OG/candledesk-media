@@ -100358,13 +100358,15 @@
    "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
    "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
    "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
-   "https://x.com/ethereumfndn/status/2129579712187949567"
+   "https://x.com/ethereumfndn/status/2129579712187949567",
+   "https://panews.io/articles/01a25dad-cafc-774e-93fb-01c023dd0f5e"
   ],
   "source_names": [
    "The Block",
    "Decrypt",
    "Ethereum Foundation blog",
-   "Ethereum Foundation on X"
+   "Ethereum Foundation on X",
+   "PANews"
   ],
   "sources": [
    {
@@ -100394,6 +100396,13 @@
     "kind": "social",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://panews.io/articles/01a25dad-cafc-774e-93fb-01c023dd0f5e",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -100424,6 +100433,13 @@
     "kind": "social",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://panews.io/articles/01a25dad-cafc-774e-93fb-01c023dd0f5e",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
@@ -100461,6 +100477,13 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "PANews",
+     "url": "https://panews.io/articles/01a25dad-cafc-774e-93fb-01c023dd0f5e",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -100472,7 +100495,17 @@
   "content_created": true,
   "publication_status": "DRAFTED",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-10T10:19-05:00",
+    "headline": "Optimism developer OP Labs reportedly cuts about half its staff and delays its ZK proof system",
+    "summary": "An engineer said OP Labs laid off roughly half its workforce; its ZK proof launch is delayed over the BN254 curve issue.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false,
   "post_youtube": "6b15a9930b3f568c37cc2603",
@@ -102602,7 +102635,8 @@
    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-below-50-000-222700605.html",
    "https://fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost",
    "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-   "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price"
+   "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+   "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
   ],
   "source_names": [
    "CoinDesk",
@@ -102612,7 +102646,8 @@
    "Yahoo Finance (CryptoProwl)",
    "The Motley Fool",
    "CoinDesk",
-   "Decrypt"
+   "Decrypt",
+   "CoinDesk (CPI)"
   ],
   "sources": [
    {
@@ -102667,6 +102702,13 @@
    {
     "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
     "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+    "name": "CoinDesk (CPI)",
     "kind": "secondary",
     "checked": false,
     "confirms": true
@@ -102725,6 +102767,13 @@
    {
     "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
     "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+    "name": "CoinDesk (CPI)",
     "kind": "secondary",
     "checked": false,
     "confirms": true
@@ -102790,6 +102839,13 @@
     {
      "name": "Decrypt",
      "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "CoinDesk (CPI)",
+     "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
@@ -102904,6 +102960,15 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-10T10:19-05:00",
+    "headline": "Bitcoin slips below $48,000 after an in-line November CPI report and the Fed's hike",
+    "summary": "Headline CPI fell 0.1% in November (3.7% a year), core rose 0.2% (2.9% a year), both in line. Bitcoin was down about 3% over 24 hours near $48,000; the dollar index hit its highest since March 2025. Spot bitcoin ETFs logged a third straight day of inflows, about $803 million in total, SoSoValue data show. A wallet dormant for 15.5 years moved 568 BTC.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -103001,13 +103066,19 @@
    "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
    "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx",
    "https://www.thecoinrepublic.com/2026/12/09/bitcoin-price-rebounds-to-475k-ahead-of-fed-rate-decision/",
-   "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+   "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-10-2026",
+   "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-pullback-as-hawkish-fed-weighs-202612101028",
+   "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html"
   ],
   "source_names": [
    "CoinDesk",
    "RTTNews",
    "The Coin Republic",
-   "CoinDesk"
+   "CoinDesk",
+   "KuCoin",
+   "FXStreet",
+   "Koin Bulteni"
   ],
   "sources": [
    {
@@ -103034,6 +103105,27 @@
    {
     "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
     "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-10-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-pullback-as-hawkish-fed-weighs-202612101028",
+    "name": "FXStreet",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html",
+    "name": "Koin Bulteni",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -103064,6 +103156,27 @@
    {
     "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
     "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-10-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-pullback-as-hawkish-fed-weighs-202612101028",
+    "name": "FXStreet",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html",
+    "name": "Koin Bulteni",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -103104,6 +103217,27 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-10-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "FXStreet",
+     "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-pullback-as-hawkish-fed-weighs-202612101028",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Koin Bulteni",
+     "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -103183,6 +103317,33 @@
     "at": "2026-12-09T10:15-05:00",
     "headline": "Fed rate decision due at 2 PM ET today, with a 25 basis point hike expected",
     "summary": "The Federal Reserve announces its rate decision at 2 PM ET Wednesday, followed by Chair Kevin Warsh's press conference. Markets expect a quarter-point hike to 4.00%-4.25% and are watching for signals on further hikes in early 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-10T10:19-05:00",
+    "headline": "Bitcoin climbs back above $50,000 on Fed day",
+    "summary": "Green candles only! Bitcoin ripped back above fifty thousand dollars on Fed day!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-10T10:19-05:00",
+    "headline": "Fed hikes rates to 4.00%-4.25%; odds of a January hike at 76%",
+    "summary": "Check the yields first. The Fed hiked, and January hike odds are seventy-six percent.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-10T10:19-05:00",
+    "headline": "IoTeX jumps about 140% after an Upbit listing",
+    "summary": "IoTeX more than doubled after an Upbit listing, up one hundred forty percent in a day.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -106607,6 +106768,146 @@
   "trigger": "Announcement",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261210_923274",
+  "headline": "Crypto liquidations hit about $638 million in 24 hours",
+  "summary": "Here's what moved the chain today: six hundred thirty-eight million dollars liquidated in a day.",
+  "detected_at": "2026-12-10T10:19-05:00",
+  "active_since": "2026-12-10T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html"
+  ],
+  "source_names": [
+   "Koin Bulteni"
+  ],
+  "sources": [
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html",
+    "name": "Koin Bulteni",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html",
+    "name": "Koin Bulteni",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Koin Bulteni",
+     "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261210_a3cbdc",
+  "headline": "Three whales withdraw 3,250 BTC from FalconX and Galaxy Digital",
+  "summary": "Psst... three whales just pulled three thousand two hundred fifty bitcoin off FalconX and Galaxy.",
+  "detected_at": "2026-12-10T10:19-05:00",
+  "active_since": "2026-12-10T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133"
+  ],
+  "source_names": [
+   "Gate"
+  ],
+  "sources": [
+   {
+    "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133",
+    "name": "Gate",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133",
+    "name": "Gate",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Gate",
+     "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [],
   "posts": [],
