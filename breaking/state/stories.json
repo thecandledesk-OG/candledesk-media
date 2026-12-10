@@ -102749,6 +102749,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-09T19:18-05:00",
+    "headline": "Spot bitcoin ETFs take in $418 million, their biggest daily inflow since Oct. 21",
+    "summary": "U.S. spot bitcoin ETFs drew $418.13 million on Tuesday, led by Fidelity's FBTC at $298 million, a two-day streak of $632 million. Spot ether ETFs saw $10.4 million in outflows.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -104831,12 +104840,14 @@
   "source_urls": [
    "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
-   "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026"
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026",
+   "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
   ],
   "source_names": [
    "CoinDesk",
    "The Block",
-   "The Company Chronicle"
+   "The Company Chronicle",
+   "The Block"
   ],
   "sources": [
    {
@@ -104857,6 +104868,13 @@
     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026",
     "name": "The Company Chronicle",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+    "name": "The Block",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -104880,6 +104898,13 @@
     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026",
     "name": "The Company Chronicle",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+    "name": "The Block",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -104912,6 +104937,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -104924,7 +104956,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-09T19:18-05:00",
+    "headline": "Bitcoin ends Fed day near $50,000, up about 6% in 24 hours, after the 25-basis-point hike",
+    "summary": "Bitcoin dipped about 3% to near $49,400 after the Fed raised rates to 4%-4.25% and signaled more hikes in 2027, then recovered to about $50,200, up about 6% on the day. Ether near $1,506 (+5.5%), XRP $0.81 (+3%), SOL $62 (+4%). CPI on Thursday is the next test.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -105424,6 +105466,335 @@
   ],
   "market_significance": "Dormant coin movement amid quantum fears",
   "trigger": "CoinDesk Crypto Daily",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261209_b8bdc5",
+  "headline": "Google Quantum AI paper estimates 13 networked future quantum computers could recover a bitcoin private key in about 21 seconds",
+  "summary": "Google Quantum AI and KTH researchers posted a theoretical resource estimate (arXiv, Dec 8) that a fleet of up to 13 quantum-networked machines, or 37 classically linked, could derive a secp256k1 key in about 21 seconds, versus 292 seconds for one machine. No such machine exists; the Bitcoin Security Consortium says nothing changes for bitcoin today.",
+  "detected_at": "2026-12-09T19:18-05:00",
+  "active_since": "2026-12-09T19:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-08T19:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://arxiv.org/html/2612.13694v1",
+   "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+   "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/"
+  ],
+  "source_names": [
+   "arXiv (Google Quantum AI / KTH paper)",
+   "Decrypt",
+   "Unchained"
+  ],
+  "sources": [
+   {
+    "url": "https://arxiv.org/html/2612.13694v1",
+    "name": "arXiv (Google Quantum AI / KTH paper)",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://arxiv.org/html/2612.13694v1",
+    "name": "arXiv (Google Quantum AI / KTH paper)",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "arXiv (Google Quantum AI / KTH paper)",
+     "url": "https://arxiv.org/html/2612.13694v1",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Theoretical research paper, no new machine or experiment; adds to the week's quantum narrative but changes nothing on-chain today."
+  ],
+  "market_significance": "Raises the modeled odds of an on-spend attack, feeding the quantum-security debate.",
+  "trigger": "Decrypt and Unchained reports",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261209_a0be3e",
+  "headline": "Coinbase, Ripple and more than 80 crypto firms commit to post-quantum security in a Blockchain Association joint letter",
+  "summary": "The Blockchain Association released a joint letter signed by over 80 firms including Coinbase, Ripple, PayPal, OKX, Aave Labs and Chainalysis, pledging to support research, build on NIST post-quantum standards and develop post-quantum roadmaps.",
+  "detected_at": "2026-12-09T19:18-05:00",
+  "active_since": "2026-12-09T19:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "TOTAL_MARKET",
+   "XRP"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-09T14:27-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Industry pledge without concrete technical changes; similar to earlier post-quantum groups this week."
+  ],
+  "market_significance": "Broad industry coordination on the quantum threat.",
+  "trigger": "The Block report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261209_7892fa",
+  "headline": "XRP Ledger developers find a lending flaw that could have charged borrowers late interest twice, before the protocol goes live",
+  "summary": "A proposed fix, needing a new amendment (fixLendingProtocolV1_2) with over 80% validator support for two weeks, would count each overdue period once. The lending launch, which had targeted Dec 9 for vaults, remains paused.",
+  "detected_at": "2026-12-09T19:18-05:00",
+  "active_since": "2026-12-09T19:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "XRP"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-09T03:07-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Bug caught and being fixed before launch; no funds affected."
+  ],
+  "market_significance": "Pushes back XRPL native lending.",
+  "trigger": "CoinDesk report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261209_143d42",
+  "headline": "Parody of Cloudflare CEO's bitcoin posts spirals into fake breach rumors and a 6% dip in Cloudflare shares",
+  "summary": "A crypto parody of Matthew Prince's posts about bitcoin security fueled false outage and breach rumors on social media; CoinDesk reports Cloudflare shares dipped about 6%.",
+  "detected_at": "2026-12-09T19:18-05:00",
+  "active_since": "2026-12-09T19:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Social-media drama, no confirmed breach."
+  ],
+  "market_significance": "Shows how jumpy markets are on security rumors.",
+  "trigger": "CoinDesk report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
