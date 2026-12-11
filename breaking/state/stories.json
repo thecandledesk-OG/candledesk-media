@@ -105183,7 +105183,10 @@
    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
    "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/",
    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-below-48k-us-193800863.html",
-   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
+   "https://www.cryptotimes.io/2026/12/11/bitcoin-price-today-fed-rate-hike-november-cpi-put-btc-in-46k-range/",
+   "https://bitcoinworld.co.in/crypto-sectors-decline-bitcoin-47k",
+   "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
   ],
   "source_names": [
    "CoinDesk",
@@ -105192,7 +105195,10 @@
    "The Block",
    "The Motley Fool",
    "Yahoo Finance (CryptoProwl)",
-   "KuCoin"
+   "KuCoin",
+   "The Crypto Times",
+   "BitcoinWorld",
+   "Decrypt"
   ],
   "sources": [
    {
@@ -105243,6 +105249,27 @@
     "name": "KuCoin",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/11/bitcoin-price-today-fed-rate-hike-november-cpi-put-btc-in-46k-range/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinworld.co.in/crypto-sectors-decline-bitcoin-47k",
+    "name": "BitcoinWorld",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -105295,6 +105322,27 @@
     "name": "KuCoin",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/11/bitcoin-price-today-fed-rate-hike-november-cpi-put-btc-in-46k-range/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinworld.co.in/crypto-sectors-decline-bitcoin-47k",
+    "name": "BitcoinWorld",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -105354,6 +105402,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/11/bitcoin-price-today-fed-rate-hike-november-cpi-put-btc-in-46k-range/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "BitcoinWorld",
+     "url": "https://bitcoinworld.co.in/crypto-sectors-decline-bitcoin-47k",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -105419,6 +105488,24 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-11T07:15-05:00",
+    "headline": "Bitcoin slips below $47,000 after hot core inflation and a 3% stock sell-off; ether, XRP and solana also lower",
+    "summary": "Bitcoin fell about 3 to 3.5% in 24 hours to roughly $46,500-$47,000 after November core CPI hit its highest since May and U.S. stocks dropped about 3%, following Wednesday's Fed hike. Ether down about 1-4% near $1,450, XRP about -2.6% near $0.78, solana about -4.5% near $57. Spot bitcoin ETFs saw about $180M of net outflows in a day.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-11T07:15-05:00",
+    "headline": "Coinbase aims to make all its stored bitcoin quantum-resistant by January",
+    "summary": "Coinbase plans to finish migrating its BTC wallets to addresses without exposed public keys around January 19, 2027, as Galaxy Research says more than 600,000 BTC have moved to such addresses since the NSA's Dec 2 advisory.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -108231,6 +108318,411 @@
    "AI proposed NORMAL: Product launch"
   ],
   "market_significance": "Minor",
+  "trigger": "The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_8ce652",
+  "headline": "Researcher warns older Ledger firmware may leak bitcoin Taproot private keys; Ledger has not confirmed",
+  "summary": "Satflow co-founder Robert Clarke posted an 'urgent security warning' late Dec 10 saying Ledger devices on OS versions before 2.6.0 can potentially compromise Taproot (bc1p) private keys under certain conditions, and that he has helped users whose Taproot addresses were emptied. Seed phrases appear unaffected. No total loss is known. As of Dec 11 Ledger had not publicly acknowledged the issue or issued a bulletin. Advice: update firmware and move Taproot funds to a fresh address.",
+  "detected_at": "2026-12-11T07:15-05:00",
+  "active_since": "2026-12-11T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.45,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-10T17:32-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+   "https://cryptonews.com/news/ledger-taproot-private-key-flaw/",
+   "https://cryptobriefing.com/ledger-taproot-addresses-older-firmware-warning/",
+   "https://x.com/robertjfclarke/status/2131155113192329631"
+  ],
+  "source_names": [
+   "The Block",
+   "Cryptonews",
+   "Crypto Briefing",
+   "Robert Clarke on X"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Robert Clarke X post"
+   },
+   {
+    "url": "https://cryptonews.com/news/ledger-taproot-private-key-flaw/",
+    "name": "Cryptonews",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Robert Clarke X post"
+   },
+   {
+    "url": "https://cryptobriefing.com/ledger-taproot-addresses-older-firmware-warning/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Robert Clarke X post"
+   },
+   {
+    "url": "https://x.com/robertjfclarke/status/2131155113192329631",
+    "name": "Robert Clarke on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Robert Clarke X post"
+   },
+   {
+    "url": "https://cryptonews.com/news/ledger-taproot-private-key-flaw/",
+    "name": "Cryptonews",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Robert Clarke X post"
+   },
+   {
+    "url": "https://cryptobriefing.com/ledger-taproot-addresses-older-firmware-warning/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Robert Clarke X post"
+   },
+   {
+    "url": "https://x.com/robertjfclarke/status/2131155113192329631",
+    "name": "Robert Clarke on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cryptonews",
+     "url": "https://cryptonews.com/news/ledger-taproot-private-key-flaw/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/ledger-taproot-addresses-older-firmware-warning/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Robert Clarke on X",
+     "url": "https://x.com/robertjfclarke/status/2131155113192329631",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Possible wallet flaw affecting hardware-wallet users; only a single researcher's claim so far, echoed by outlets, no confirmation from Ledger and no loss total.",
+   "first reported 2026-12-10T17:32-05:00, older than 12h -> NORMAL (daily show)",
+   "final level NORMAL (changed from AI's IMPORTANT)"
+  ],
+  "market_significance": "User-safety issue for Ledger Taproot holders; unconfirmed",
+  "trigger": "Robert Clarke X post 22:32 UTC Dec 10, reported by The Block and others",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_b5b94b",
+  "headline": "Washington judge rules Coinbase staking is not a security and sets aside a $4 million fine; order can still be reviewed",
+  "summary": "Administrative Law Judge Terry Schuh granted Coinbase summary judgment in the Washington DFI case, holding its protocol staking service is not a security under state law and setting aside the 2023 charges and a sought $4 million fine. It is an initial order mailed Dec 10; either side has 20 days to petition the DFI director for review.",
+  "detected_at": "2026-12-11T07:15-05:00",
+  "active_since": "2026-12-11T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.9,
+  "assets": [
+   "TOTAL_MARKET",
+   "ETH",
+   "SOL"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-10T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://assets.ctfassets.net/sygt3q11s4a9/7eNWoBTPrjuZDVHYrI7yIE/ff67992219f8d7b0a1fe87e50feee7ba/122023DFI00163.OGrantDenyM4SJ_CoinbaseGlobal_Coinbase_11.10.26__1_.pdf",
+   "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+   "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/"
+  ],
+  "source_names": [
+   "Washington OAH initial order (PDF)",
+   "The Block",
+   "Unchained"
+  ],
+  "sources": [
+   {
+    "url": "https://assets.ctfassets.net/sygt3q11s4a9/7eNWoBTPrjuZDVHYrI7yIE/ff67992219f8d7b0a1fe87e50feee7ba/122023DFI00163.OGrantDenyM4SJ_CoinbaseGlobal_Coinbase_11.10.26__1_.pdf",
+    "name": "Washington OAH initial order (PDF)",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://assets.ctfassets.net/sygt3q11s4a9/7eNWoBTPrjuZDVHYrI7yIE/ff67992219f8d7b0a1fe87e50feee7ba/122023DFI00163.OGrantDenyM4SJ_CoinbaseGlobal_Coinbase_11.10.26__1_.pdf",
+    "name": "Washington OAH initial order (PDF)",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 3,
+   "has_primary": true,
+   "score": 1.0,
+   "reason": "3 independent credible sources confirm it (incl. a primary source)",
+   "sources_checked": [
+    {
+     "name": "Washington OAH initial order (PDF)",
+     "url": "https://assets.ctfassets.net/sygt3q11s4a9/7eNWoBTPrjuZDVHYrI7yIE/ff67992219f8d7b0a1fe87e50feee7ba/122023DFI00163.OGrantDenyM4SJ_CoinbaseGlobal_Coinbase_11.10.26__1_.pdf",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (claimed official source; domain not on the known list)"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Verified state-level administrative ruling, not final, follows federal SEC staking position; limited market impact."
+  ],
+  "market_significance": "Removes one of the last state staking cases against Coinbase",
+  "trigger": "The Block report Dec 11 1 AM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_84c7b8",
+  "headline": "Three Ethereum addresses dormant for over 10 years move about 90,000 ETH worth $133 million",
+  "summary": "Arkham data show two addresses funded from Poloniex in January 2016 and a 2015 pre-mine address moved about 90,293 ETH to new unlabeled addresses Dec 10-11. Owners and reasons are unknown; none went to exchanges per the report.",
+  "detected_at": "2026-12-11T07:15-05:00",
+  "active_since": "2026-12-11T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Whale movement, no market impact confirmed."
+  ],
+  "market_significance": "Adds to dormant-wallet activity amid quantum concerns",
+  "trigger": "The Block, Whale Alert",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_3b7f48",
+  "headline": "SBI's stake in XRP treasury firm Evernorth shows a paper loss of about 57%",
+  "summary": "SBI Holdings' $195 million investment in Nasdaq-listed Evernorth is worth about $84 million at Thursday's $7.14 close, a paper loss near $111 million.",
+  "detected_at": "2026-12-11T07:15-05:00",
+  "active_since": "2026-12-11T07:15-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "XRP"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Corporate paper loss, routine."
+  ],
+  "market_significance": "Shows pressure on crypto treasury firms",
   "trigger": "The Block",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
