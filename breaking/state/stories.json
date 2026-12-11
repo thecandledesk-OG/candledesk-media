@@ -105182,7 +105182,8 @@
    "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026",
    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
    "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/",
-   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-below-48k-us-193800863.html"
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-below-48k-us-193800863.html",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
   ],
   "source_names": [
    "CoinDesk",
@@ -105190,7 +105191,8 @@
    "The Company Chronicle",
    "The Block",
    "The Motley Fool",
-   "Yahoo Finance (CryptoProwl)"
+   "Yahoo Finance (CryptoProwl)",
+   "KuCoin"
   ],
   "sources": [
    {
@@ -105235,6 +105237,13 @@
     "checked": true,
     "confirms": true,
     "origin": "CryptoProwl"
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -105280,6 +105289,13 @@
     "checked": true,
     "confirms": true,
     "origin": "CryptoProwl"
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
@@ -105331,6 +105347,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -105360,6 +105383,42 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-10T22:19-05:00",
+    "headline": "Bitcoin falls back below $48,000 after hot core inflation, erasing its post-Fed gains",
+    "summary": "Bitcoin dropped about 6% in 24 hours to around $47,000 after November core CPI hit 2.9%, its highest since May, a day after the Fed hiked rates and signaled more tightening. Ether fell about 3 to 4%, solana about 6% and XRP about 3%; U.S. stocks fell about 3% and MSTR and Coinbase shares slid.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-10T22:19-05:00",
+    "headline": "Galaxy Research says at least 600,000 BTC have moved to addresses with unexposed public keys",
+    "summary": "Galaxy Research estimates at least 600,000 bitcoin moved to addresses that do not expose public keys, cutting the share of supply at at-risk addresses from about 36% to 33%. Coinbase aims to finish its wallet migration around January 19, 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-10T22:19-05:00",
+    "headline": "Chainlink launches prediction market infrastructure with a Polymarket integration",
+    "summary": "Chainlink launched prediction market infrastructure including an integration with Polymarket; LINK slipped about 2% intraday.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-10T22:19-05:00",
+    "headline": "Nigeria's SEC issues its first official licenses to crypto exchanges",
+    "summary": "Nigeria's Securities and Exchange Commission issued its first official licenses to crypto exchanges, per a KuCoin daily report.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "VERIFIED"
    }
   ],
@@ -105492,6 +105551,15 @@
     "at": "2026-12-10T19:29-05:00",
     "headline": "Ethereum developers shelve non-critical Hegota upgrades to speed up quantum-safe consensus, Buterin says",
     "summary": "After the latest All Core Developers call, Ethereum core developers agreed to drop non-critical items from the Hegota fork to prioritize a faster path to post-quantum-safe consensus, Vitalik Buterin said. A proposal called Orbit would have larger validators attest every block while smaller stakers are randomly selected. No firm dates; specs and devnets are underway.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-10T22:19-05:00",
+    "headline": "Ethereum developers drop non-critical features from the Hegota fork to speed up quantum-safe consensus, Buterin says",
+    "summary": "After the latest All Core Developers call, Vitalik Buterin said non-critical upgrades are being removed from Hegota to prioritize post-quantum-safe consensus via an approach called Orbit. Spec work and devnets are underway; no date was set.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
