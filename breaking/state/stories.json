@@ -102882,7 +102882,7 @@
   "market_significance": "Market backdrop ahead of the Fed.",
   "trigger": "CoinDesk",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -103000,6 +103000,24 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-11T10:12-05:00",
+    "headline": "Spot bitcoin ETFs pull in about $803 million over three days",
+    "summary": "Green candles only! Bitcoin ETFs pulled in eight hundred million dollars over three straight days!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-11T10:12-05:00",
+    "headline": "Fed hikes rates to 4%-4.25% and signals two more hikes; bitcoin slips under $48,000",
+    "summary": "Check the yields first. The Fed just hiked, and officials pencil in two more.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "VERIFIED"
    }
   ],
@@ -103633,12 +103651,14 @@
   "source_urls": [
    "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026",
    "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-   "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+   "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+   "https://coinmarketcap.com/"
   ],
   "source_names": [
    "The Company Chronicle",
    "The Block",
-   "CoinDesk"
+   "CoinDesk",
+   "CoinMarketCap"
   ],
   "sources": [
    {
@@ -103660,6 +103680,13 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/",
+    "name": "CoinMarketCap",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -103683,6 +103710,13 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/",
+    "name": "CoinMarketCap",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -103714,6 +103748,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -103731,6 +103772,15 @@
     "at": "2026-12-08T19:13-05:00",
     "headline": "Bitcoin holds near $47,500 as stocks snap a three-day losing streak before the Fed",
     "summary": "Bitcoin was about flat over 24 hours near $47,500 as the Nasdaq rose 0.85% ahead of an expected Fed rate hike. Ether was near $1,433, XRP near 79 cents, and solana near $60, up about 1.6%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-11T10:14-05:00",
+    "headline": "Bitcoin trades near $46,700, down about 4% in 24 hours, after the Fed hike; ETH, XRP and SOL also lower",
+    "summary": "Bitcoin about -4%, ether about -3%, XRP about -4%, solana about -5% over 24 hours, per today's market snapshot.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -105507,6 +105557,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-11T10:14-05:00",
+    "headline": "Coinbase aims to make all its stored bitcoin quantum-resistant by January",
+    "summary": "Decrypt reports Coinbase plans to move the bitcoin it stores into quantum-resistant setups by January.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -105647,6 +105706,15 @@
     "at": "2026-12-10T22:19-05:00",
     "headline": "Ethereum developers drop non-critical features from the Hegota fork to speed up quantum-safe consensus, Buterin says",
     "summary": "After the latest All Core Developers call, Vitalik Buterin said non-critical upgrades are being removed from Hegota to prioritize post-quantum-safe consensus via an approach called Orbit. Spec work and devnets are underway; no date was set.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-11T10:14-05:00",
+    "headline": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+    "summary": "The Block reports Vitalik Buterin says Ethereum will deprioritize non-critical upgrades to focus on quantum-safe consensus.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
@@ -106868,9 +106936,19 @@
   "market_significance": "Follows Binance's similar move.",
   "trigger": "Exchange notice",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-11T10:12-05:00",
+    "headline": "Upbit moves its bitcoin to new cold wallets as a preemptive defense against cryptographic threats",
+    "summary": "Psst... Upbit moved its bitcoin cold storage into thirteen fresh, quantum-safer wallets.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -107732,9 +107810,19 @@
   "market_significance": "Record-size crypto ransom demand",
   "trigger": "Nestle statement",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-11T10:12-05:00",
+    "headline": "Nestle confirms data breach as hackers demand $80 million in bitcoin or monero",
+    "summary": "Hackers hit Nestle and want eighty million dollars in bitcoin or Monero.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -108347,13 +108435,21 @@
    "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
    "https://cryptonews.com/news/ledger-taproot-private-key-flaw/",
    "https://cryptobriefing.com/ledger-taproot-addresses-older-firmware-warning/",
-   "https://x.com/robertjfclarke/status/2131155113192329631"
+   "https://x.com/robertjfclarke/status/2131155113192329631",
+   "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+   "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+   "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+   "https://x.com/Ledger/status/2131323321278943706"
   ],
   "source_names": [
    "The Block",
    "Cryptonews",
    "Crypto Briefing",
-   "Robert Clarke on X"
+   "Robert Clarke on X",
+   "The Block",
+   "Bitcoin Magazine",
+   "Decrypt",
+   "Ledger on X"
   ],
   "sources": [
    {
@@ -108386,6 +108482,37 @@
     "kind": "social",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T08:14-05:00"
+   },
+   {
+    "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T09:26-05:00"
+   },
+   {
+    "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false,
+    "published": "2026-12-11T05:01-05:00"
+   },
+   {
+    "url": "https://x.com/Ledger/status/2131323321278943706",
+    "name": "Ledger on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -108419,15 +108546,46 @@
     "kind": "social",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T08:14-05:00"
+   },
+   {
+    "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T09:26-05:00"
+   },
+   {
+    "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false,
+    "published": "2026-12-11T05:01-05:00"
+   },
+   {
+    "url": "https://x.com/Ledger/status/2131323321278943706",
+    "name": "Ledger on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
@@ -108456,6 +108614,34 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
+    },
+    {
+     "name": "Ledger on X",
+     "url": "https://x.com/Ledger/status/2131323321278943706",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
     }
    ]
   },
@@ -108469,7 +108655,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-11T10:14-05:00",
+    "headline": "Ledger confirms Taproot key flaw in Bitcoin app versions before 2.6.0 and tells affected users to move funds today",
+    "summary": "Ledger said users who sent bitcoin from Taproot (bc1p) addresses with Bitcoin app versions older than 2.6.0 should treat the whole account as at risk, update to 2.6.0 and move funds, ideally to a new seed. Native SegWit, nested SegWit, legacy and receive-only Taproot accounts are not at risk; recovery phrases are unaffected. Ledger says about 1 BTC has been identified in transactions consistent with potential exploitation; Galaxy found 22 Taproot addresses emptied Dec 1-10 totaling 1.1 BTC and puts maximum exposure near 1,211 BTC.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 4,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -108724,6 +108920,148 @@
   ],
   "market_significance": "Shows pressure on crypto treasury firms",
   "trigger": "The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_b7244e",
+  "headline": "Bitcoin nears a record 10th straight weekly loss as quantum and AI selloff weigh on crypto",
+  "summary": "Here's what moved the chain today. Bitcoin is one weekend from a record tenth losing week.",
+  "detected_at": "2026-12-11T10:12-05:00",
+  "active_since": "2026-12-11T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_70ab13",
+  "headline": "Another $24 million of an Irish drug dealer's 'lost' bitcoin moves to Coinbase",
+  "summary": "Decrypt reports a further $24 million of bitcoin linked to an Irish drug dealer's supposedly lost coins moved to Coinbase.",
+  "detected_at": "2026-12-11T10:14-05:00",
+  "active_since": "2026-12-11T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase"
+  ],
+  "source_names": [
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true,
+    "published": "2026-12-10T09:00-05:00"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true,
+    "published": "2026-12-10T09:00-05:00"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: On-chain curiosity"
+  ],
+  "market_significance": "Whale-watch item",
+  "trigger": "Decrypt latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
