@@ -109068,5 +109068,347 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261211_ef4b74",
+  "headline": "Goldman Sachs withdraws its planned Bitcoin Premium Income ETF before launch, after closing its NEOS acquisition",
+  "summary": "Goldman Sachs filed on Dec 10 to withdraw the registration for its Bitcoin Premium Income ETF, an options-income fund first filed in April, one day before it was set to take effect. The fund never launched. Goldman gave no reason beyond having no plans to proceed 'at this time'; the move comes eight days after it completed its up-to-$2.25 billion NEOS Investments deal, whose Bitcoin High Income ETF (BTCI) already holds about $847 million.",
+  "detected_at": "2026-12-11T13:23-05:00",
+  "active_since": "2026-12-11T13:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "etf",
+  "event_time": "2026-12-10T17:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+   "https://crypto.news/goldman-sachs-scraps-bitcoin-income-etf/",
+   "https://www.sec.gov/Archives/edgar/data/1479026/000119312526492748/d58512daw.htm"
+  ],
+  "source_names": [
+   "Cointelegraph",
+   "crypto.news",
+   "SEC EDGAR withdrawal filing"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T12:05-05:00"
+   },
+   {
+    "url": "https://crypto.news/goldman-sachs-scraps-bitcoin-income-etf/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T05:15-05:00"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526492748/d58512daw.htm",
+    "name": "SEC EDGAR withdrawal filing",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T12:05-05:00"
+   },
+   {
+    "url": "https://crypto.news/goldman-sachs-scraps-bitcoin-income-etf/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T05:15-05:00"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526492748/d58512daw.htm",
+    "name": "SEC EDGAR withdrawal filing",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/goldman-sachs-scraps-bitcoin-income-etf/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "SEC EDGAR withdrawal filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526492748/d58512daw.htm",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: A pre-launch withdrawal of a niche options-income product; no approval or rejection by the SEC and no effect on existing spot ETFs."
+  ],
+  "market_significance": "Shows Goldman consolidating its bitcoin ETF lineup around the acquired NEOS fund.",
+  "trigger": "CoinDesk live blog headline; Cointelegraph and crypto.news articles",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_82eab6",
+  "headline": "Bitcoin hashprice hits a record low near $21 per petahash, about 63% below 2022 bear-market lows",
+  "summary": "Glassnode data cited by The Block shows bitcoin hashprice at roughly $21 per petahash per second per day, a record low and about 63% under 2022's bottom. Miners earn 3.125 BTC per block after the halving, JPMorgan puts production cost near $86,000 against a price around $46,700, and CoinWarz projects a roughly 7% difficulty drop on Saturday.",
+  "detected_at": "2026-12-11T13:23-05:00",
+  "active_since": "2026-12-11T13:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -2.4
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T11:59-05:00"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-11T11:59-05:00"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Miner-economics data point; no single market-moving event.",
+   "price rule: BTC moved 2.4% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Pressure on miners can mean more miner selling or pivots to AI hosting.",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_581b3c",
+  "headline": "Cyber shuts down its Cyber L2 network, with block production ending January 11, 2027",
+  "summary": "The Cyber team says Cyber L2 will stop producing blocks on January 11, 2027, and a withdrawal process on BNB Chain has started. Reported by Bitcoin Sistemi's live feed; not yet checked against an official Cyber post.",
+  "detected_at": "2026-12-11T13:23-05:00",
+  "active_since": "2026-12-11T13:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "protocol_shutdown",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://en.bitcoinsistemi.com/live/live-december-11-2026-bitcoin-and-crypto-news-daily-highlights/"
+  ],
+  "source_names": [
+   "Bitcoin Sistemi"
+  ],
+  "sources": [
+   {
+    "url": "https://en.bitcoinsistemi.com/live/live-december-11-2026-bitcoin-and-crypto-news-daily-highlights/",
+    "name": "Bitcoin Sistemi",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://en.bitcoinsistemi.com/live/live-december-11-2026-bitcoin-and-crypto-news-daily-highlights/",
+    "name": "Bitcoin Sistemi",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bitcoin Sistemi",
+     "url": "https://en.bitcoinsistemi.com/live/live-december-11-2026-bitcoin-and-crypto-news-daily-highlights/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small layer-2 shutdown, single aggregator source so far."
+  ],
+  "market_significance": "Users of Cyber L2 need to withdraw before the cutoff.",
+  "trigger": "Bitcoin Sistemi live feed",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_bc8b90",
+  "headline": "Zcash turns on its NU8 upgrade on testnet, adding quantum-resistant payment features ahead of a possible mainnet rollout",
+  "summary": "Zcash activated its NU8 upgrade on the public testnet, bringing quantum-resistant payment infrastructure for testing; mainnet timing is not set. CoinDesk also lists a headline on a Zcash quantum-resistant testnet launch. Also reported by Bitcoin Sistemi's live feed (https://en.bitcoinsistemi.com/live/live-december-11-2026-bitcoin-and-crypto-news-daily-highlights/).",
+  "detected_at": "2026-12-11T13:24-05:00",
+  "active_since": "2026-12-11T13:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.55,
+  "assets": [
+   "ZEC"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Testnet only, not live on mainnet."
+  ],
+  "market_significance": "Part of the wider post-quantum push across crypto this month.",
+  "trigger": "Bitcoin Sistemi live feed; CoinDesk live blog headline",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
