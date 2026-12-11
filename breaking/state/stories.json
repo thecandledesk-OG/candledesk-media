@@ -103652,13 +103652,19 @@
    "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026",
    "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
    "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-   "https://coinmarketcap.com/"
+   "https://coinmarketcap.com/",
+   "https://www.tokenpost.com/news/investing/73460",
+   "https://fortune.com/article/price-of-bitcoin-12-11-2026/",
+   "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
   ],
   "source_names": [
    "The Company Chronicle",
    "The Block",
    "CoinDesk",
-   "CoinMarketCap"
+   "CoinMarketCap",
+   "TokenPost",
+   "Fortune",
+   "CoinStats"
   ],
   "sources": [
    {
@@ -103687,6 +103693,27 @@
     "name": "CoinMarketCap",
     "kind": "other",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/73460",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/",
+    "name": "Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/",
+    "name": "CoinStats",
+    "kind": "other",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -103718,15 +103745,36 @@
     "kind": "other",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/73460",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/",
+    "name": "Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/",
+    "name": "CoinStats",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Company Chronicle",
@@ -103752,6 +103800,27 @@
     {
      "name": "CoinMarketCap",
      "url": "https://coinmarketcap.com/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/73460",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinStats",
+     "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -103784,6 +103853,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-11T16:19-05:00",
+    "headline": "Bitcoin holds near $46,700 as total crypto market cap slips about 4% to $1.73 trillion",
+    "summary": "BTC trades around $46,700 on Dec 11 (down about 1.5% to 4% over 24h depending on snapshot), ETH near $1,443, XRP near $0.77, SOL near $56 (down about 4%). Total crypto market cap is down about 4.1% to $1.73 trillion. The Fear and Greed Index sits at extreme fear, two days after the Fed's quarter-point hike. The ether staking exit queue has grown to about 1.4 million ETH.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
     "verification": "VERIFIED"
    }
   ],
@@ -109408,6 +109486,156 @@
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_c18494",
+  "headline": "TD Cowen cuts its year-end 2027 bitcoin target to $104,000 and lowers crypto treasury stock targets after the quantum selloff",
+  "summary": "TD Cowen lowered its year-end 2027 bitcoin forecast to $104,000 and cut price targets on crypto treasury stocks, citing the quantum-driven selloff. Analyst forecast, not a market event.",
+  "detected_at": "2026-12-11T16:19-05:00",
+  "active_since": "2026-12-11T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-11T10:39-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Analyst note"
+  ],
+  "market_significance": "Sentiment from Wall Street",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261211_0602b4",
+  "headline": "Ethena picks MoonPay to power bank deposits and withdrawals in Ethena Pay",
+  "summary": "Ethena said MoonPay will handle bank deposits and withdrawals in Ethena Pay, converting transfers into USDe. Supported countries and fees were not listed.",
+  "detected_at": "2026-12-11T16:19-05:00",
+  "active_since": "2026-12-11T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ENA"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-11T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/"
+  ],
+  "source_names": [
+   "The Crypto Basic"
+  ],
+  "sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small partnership"
+  ],
+  "market_significance": "Stablecoin payments",
+  "trigger": "Daily roundup",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-11T16:19-05:00",
+    "headline": "Coinbase will delist Mog Coin, with trading ending January 11, 2027",
+    "summary": "Coinbase put MOG in limit-only mode and will end trading around 2 PM ET on January 11, 2027; withdrawals stay open. No reason given.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
