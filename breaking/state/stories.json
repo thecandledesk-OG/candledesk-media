@@ -105180,13 +105180,17 @@
    "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
    "https://thecompanychronicle.com/story/crypto-prices-today-december-9-2026",
-   "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+   "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-below-48k-us-193800863.html"
   ],
   "source_names": [
    "CoinDesk",
    "The Block",
    "The Company Chronicle",
-   "The Block"
+   "The Block",
+   "The Motley Fool",
+   "Yahoo Finance (CryptoProwl)"
   ],
   "sources": [
    {
@@ -105216,6 +105220,21 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-below-48k-us-193800863.html",
+    "name": "Yahoo Finance (CryptoProwl)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CryptoProwl"
    }
   ],
   "gate_sources": [
@@ -105246,15 +105265,30 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-below-48k-us-193800863.html",
+    "name": "Yahoo Finance (CryptoProwl)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CryptoProwl"
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -105283,6 +105317,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Yahoo Finance (CryptoProwl)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-below-48k-us-193800863.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -105303,6 +105351,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-10T19:29-05:00",
+    "headline": "Bitcoin falls back toward $47,000 after hot CPI and the Fed hike; solana drops near 6%",
+    "summary": "Bitcoin fell about 6% in 24 hours to roughly $47,300, giving back its rebound above $50,000, after November CPI showed 3.7% annual inflation and core at 2.9% a day after the Fed raised rates and signaled more hikes in 2027. Ether fell about 3% to $1,460, XRP about 3% to $0.79 and solana nearly 6% to about $58.80. Spot bitcoin ETFs IBIT and FBTC fell more than 5%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -105429,6 +105486,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-10T19:29-05:00",
+    "headline": "Ethereum developers shelve non-critical Hegota upgrades to speed up quantum-safe consensus, Buterin says",
+    "summary": "After the latest All Core Developers call, Ethereum core developers agreed to drop non-critical items from the Hegota fork to prioritize a faster path to post-quantum-safe consensus, Vitalik Buterin said. A proposal called Orbit would have larger validators attest every block while smaller stakers are randomly selected. No firm dates; specs and devnets are underway.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -105818,12 +105884,14 @@
   "source_urls": [
    "https://coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
    "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-   "https://www.theblock.co/"
+   "https://www.theblock.co/",
+   "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years"
   ],
   "source_names": [
    "CoinDesk",
    "CoinDesk",
-   "The Block"
+   "The Block",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -105846,6 +105914,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -105869,6 +105944,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
@@ -105899,6 +105981,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -105936,6 +106025,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-10T19:29-05:00",
+    "headline": "Dormant bitcoin address moves $28 million after 15 years",
+    "summary": "CoinDesk reports a 15-year-dormant bitcoin address moved about $28 million.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -107067,7 +107165,9 @@
    "https://www.tipranks.com/news/the-fly/fdic-board-approves-final-rule-implementing-genius-act-thefly-news",
    "https://www.disruptionbanking.com/2026/12/10/fdic-finalizes-genius-act-stablecoin-rule-for-bank-subsidiaries/",
    "https://www.fdic.gov/board/board-memo-genius-ppsi.pdf",
-   "https://cryptobriefing.com/fdic-stablecoin-regulation-rule-genius-act/"
+   "https://cryptobriefing.com/fdic-stablecoin-regulation-rule-genius-act/",
+   "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+   "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules"
   ],
   "source_names": [
    "CoinDesk",
@@ -107075,7 +107175,9 @@
    "TipRanks / The Fly",
    "Disruption Banking",
    "FDIC board memo",
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "Cointelegraph",
+   "American Banker"
   ],
   "sources": [
    {
@@ -107119,6 +107221,20 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules",
+    "name": "American Banker",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -107163,15 +107279,29 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules",
+    "name": "American Banker",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -107214,6 +107344,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "American Banker",
+     "url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -107223,7 +107367,7 @@
   "market_significance": "Second of the main bank regulators to finalize stablecoin rules; settles that stablecoin holders get no FDIC pass-through coverage",
   "trigger": "CoinDesk policy report and FDIC press release, Dec 10",
   "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "publication_status": "DEMOTED_TO_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -107234,6 +107378,15 @@
     "level": "IMPORTANT",
     "sources_added": 2,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-10T19:29-05:00",
+    "headline": "FDIC approves its final GENIUS Act stablecoin rule; reserves won't pass deposit insurance through to stablecoin holders",
+    "summary": "Re-check of the unverified FDIC story. The FDIC board approved a final rule at its Thursday Dec 10 meeting implementing the GENIUS Act for the stablecoin issuers it supervises. Deposits backing reserves are insured only as the issuer's corporate deposits and not passed through to holders; bank applications get a final answer within 120 days if substantially complete. The GENIUS Act takes effect Jan 18, 2027.",
+    "new_development": false,
+    "level": "IMPORTANT",
+    "sources_added": 2,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -107731,6 +107884,286 @@
   ],
   "market_significance": "Quantum-migration pressure",
   "trigger": "Developer statement",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261210_c67bb8",
+  "headline": "Strategy and Strive executives call bitcoin's quantum threat overblown at a StoneX seminar",
+  "summary": "Michael Saylor said bitcoin is secure today; Strategy CEO Phong Le said a quantum-resistant migration could finish by the end of Q2 2027.",
+  "detected_at": "2026-12-10T19:29-05:00",
+  "active_since": "2026-12-10T19:29-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-10T11:58-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Commentary"
+  ],
+  "market_significance": "Pushback on quantum fears",
+  "trigger": "The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261210_148842",
+  "headline": "Bybit sets a September 2027 deadline to upgrade its security against future quantum attacks",
+  "summary": "CoinDesk reports Bybit targets September 2027 for a quantum-resistant security upgrade.",
+  "detected_at": "2026-12-10T19:29-05:00",
+  "active_since": "2026-12-10T19:29-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-10T10:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Exchange plan"
+  ],
+  "market_significance": "Another exchange quantum plan",
+  "trigger": "CoinDesk latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261210_4b0ef5",
+  "headline": "Optimism developer OP Labs lays off roughly half its workforce, an engineer says",
+  "summary": "CoinDesk reports OP Labs cut about half its staff, per an engineer.",
+  "detected_at": "2026-12-10T19:29-05:00",
+  "active_since": "2026-12-10T19:29-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OP"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-10T07:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Company news"
+  ],
+  "market_significance": "Layer-2 cost cutting",
+  "trigger": "CoinDesk latest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261210_1ee682",
+  "headline": "BitGo launches an AI-assisted security service for businesses in and beyond crypto",
+  "summary": "The Block reports BitGo launched an AI-assisted security service.",
+  "detected_at": "2026-12-10T19:29-05:00",
+  "active_since": "2026-12-10T19:29-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-10T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Product launch"
+  ],
+  "market_significance": "Minor",
+  "trigger": "The Block",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
