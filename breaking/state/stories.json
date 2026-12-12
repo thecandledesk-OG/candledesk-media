@@ -108731,7 +108731,7 @@
   "market_significance": "User-safety issue for Ledger Taproot holders; unconfirmed",
   "trigger": "Robert Clarke X post 22:32 UTC Dec 10, reported by The Block and others",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -108741,6 +108741,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 4,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-12T10:12-05:00",
+    "headline": "Ledger confirms a flaw in older bitcoin app versions and urges affected Taproot users to move funds",
+    "summary": "Hardware wallet maker Ledger says some Taproot users on old Bitcoin apps should move funds today.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "VERIFIED"
    }
   ],
@@ -108859,9 +108868,19 @@
   "market_significance": "Removes one of the last state staking cases against Coinbase",
   "trigger": "The Block report Dec 11 1 AM ET",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-12T10:12-05:00",
+    "headline": "Washington judge rules Coinbase staking is not a security and dismisses a $4 million fine",
+    "summary": "Green candles only! A Washington judge ruled Coinbase staking is not a security!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -108929,9 +108948,19 @@
   "market_significance": "Adds to dormant-wallet activity amid quantum concerns",
   "trigger": "The Block, Whale Alert",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-12T10:12-05:00",
+    "headline": "Three Ethereum addresses dormant for over 10 years move about 90,293 ETH worth $133 million",
+    "summary": "Psst... three Ethereum wallets asleep for ten years just moved ninety thousand Ether.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -109811,13 +109840,15 @@
    "https://coingape.com/solana-defi-protocol-hylo-loses-9-86m-in-flash-loan-exploit",
    "https://www.tokenpost.com/news/technology/73610",
    "https://en.bloomingbit.io/feed/news/126454",
-   "https://x.com/hylo_so/status/2131576253475946896"
+   "https://x.com/hylo_so/status/2131576253475946896",
+   "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e"
   ],
   "source_names": [
    "CoinGape",
    "TokenPost",
    "Bloomingbit",
-   "Hylo on X"
+   "Hylo on X",
+   "KuCoin News"
   ],
   "sources": [
    {
@@ -109850,6 +109881,13 @@
     "kind": "social",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -109883,6 +109921,13 @@
     "kind": "social",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -109920,6 +109965,13 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -109932,7 +109984,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-12T10:18-05:00",
+    "headline": "Hylo pauses its protocol and offers a 10% white-hat bounty after the $9.86 million hyUSD exploit",
+    "summary": "Hylo paused the protocol, traced funds to an Ethereum wallet and offered a 10% bounty for the return of 90% within 48 hours.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -110006,6 +110068,413 @@
   ],
   "market_significance": "Routine price check for the daily show.",
   "trigger": "Price check",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261212_102f24",
+  "headline": "Bitcoin ETFs pull in $571 million of net inflows this week",
+  "summary": "Here's what moved the chain today. Bitcoin ETFs grabbed five hundred seventy-one million this week.",
+  "detected_at": "2026-12-12T10:12-05:00",
+  "active_since": "2026-12-12T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "etf",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026/",
+   "https://feargreedtracker.com/"
+  ],
+  "source_names": [
+   "crypto.news",
+   "Fear & Greed Tracker"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://feargreedtracker.com/",
+    "name": "Fear & Greed Tracker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://feargreedtracker.com/",
+    "name": "Fear & Greed Tracker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Fear & Greed Tracker",
+     "url": "https://feargreedtracker.com/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-12T10:12-05:00",
+    "headline": "Fed hikes to 4%-4.25% as the crypto Fear and Greed index reads 7",
+    "summary": "Check the yields first. The Fed just hiked, and the fear index reads seven.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261212_fc1f21",
+  "headline": "U.S. spot bitcoin ETFs see about $197 million of net outflows on Dec 11, led by Fidelity's FBTC",
+  "summary": "Spot bitcoin ETFs posted a $197.2M net outflow on Dec 11 (FBTC -$121.4M, IBIT -$75.8M) after a $571M inflow week; December month-to-date flows are negative.",
+  "detected_at": "2026-12-12T10:18-05:00",
+  "active_since": "2026-12-12T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "etf",
+  "event_time": "2026-12-11T20:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+   "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-holds-above-47500-into-the-weekend-as-bitcoin-etfs-post-a-second-straight-outflow-day-and-asias-equity-rout-ends-the-week-dec/"
+  ],
+  "source_names": [
+   "KuCoin News",
+   "The Library (headline only)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-holds-above-47500-into-the-weekend-as-bitcoin-etfs-post-a-second-straight-outflow-day-and-asias-equity-rout-ends-the-week-dec/",
+    "name": "The Library (headline only)",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-holds-above-47500-into-the-weekend-as-bitcoin-etfs-post-a-second-straight-outflow-day-and-asias-equity-rout-ends-the-week-dec/",
+    "name": "The Library (headline only)",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Library (headline only)",
+     "url": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-holds-above-47500-into-the-weekend-as-bitcoin-etfs-post-a-second-straight-outflow-day-and-asias-equity-rout-ends-the-week-dec/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine daily ETF flow data"
+  ],
+  "market_significance": "Second straight outflow day",
+  "trigger": "KuCoin daily briefing",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261212_c66236",
+  "headline": "Binance launches a post-quantum security hub",
+  "summary": "Binance launched a post-quantum security hub as exchanges prepare for future quantum threats.",
+  "detected_at": "2026-12-12T10:18-05:00",
+  "active_since": "2026-12-12T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BNB",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-11T09:50-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/binance-launches-post-quantum-security-hub-as-crypto-prepares-for-future-threats/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/binance-launches-post-quantum-security-hub-as-crypto-prepares-for-future-threats/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/binance-launches-post-quantum-security-hub-as-crypto-prepares-for-future-threats/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/binance-launches-post-quantum-security-hub-as-crypto-prepares-for-future-threats/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Minor exchange announcement in an ongoing quantum-security theme"
+  ],
+  "market_significance": "Adds to the exchange post-quantum moves",
+  "trigger": "crypto.news latest headlines",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261212_55d48f",
+  "headline": "Ethereum keeps its January 26 Glamsterdam upgrade target",
+  "summary": "Ethereum developers retain a January 26 target for the Glamsterdam upgrade while quantum security work moves into the next fork.",
+  "detected_at": "2026-12-12T10:18-05:00",
+  "active_since": "2026-12-12T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2027-01-26T00:00-05:00",
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/ethereum-glamsterdam-jan-26-hegota-quantum-security/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/ethereum-glamsterdam-jan-26-hegota-quantum-security/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/ethereum-glamsterdam-jan-26-hegota-quantum-security/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/ethereum-glamsterdam-jan-26-hegota-quantum-security/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Schedule reaffirmed, nothing live yet"
+  ],
+  "market_significance": "Next major Ethereum upgrade date",
+  "trigger": "crypto.news latest headlines",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261212_0a213a",
+  "headline": "London Clearing House completes three digital collateral pilots",
+  "summary": "LCH says it completed three pilots using digital collateral.",
+  "detected_at": "2026-12-12T10:18-05:00",
+  "active_since": "2026-12-12T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-11T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/london-clearing-house-completes-three-digital-collateral-pilots/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/london-clearing-house-completes-three-digital-collateral-pilots/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/london-clearing-house-completes-three-digital-collateral-pilots/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/london-clearing-house-completes-three-digital-collateral-pilots/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Pilot results, small institutional step"
+  ],
+  "market_significance": "Tokenized collateral in traditional clearing",
+  "trigger": "crypto.news latest headlines",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
