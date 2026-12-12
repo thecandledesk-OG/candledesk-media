@@ -109841,14 +109841,16 @@
    "https://www.tokenpost.com/news/technology/73610",
    "https://en.bloomingbit.io/feed/news/126454",
    "https://x.com/hylo_so/status/2131576253475946896",
-   "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e"
+   "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+   "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out"
   ],
   "source_names": [
    "CoinGape",
    "TokenPost",
    "Bloomingbit",
    "Hylo on X",
-   "KuCoin News"
+   "KuCoin News",
+   "Bloomberg"
   ],
   "sources": [
    {
@@ -109888,6 +109890,13 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -109928,6 +109937,13 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -109972,6 +109988,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -109989,6 +110012,15 @@
     "at": "2026-12-12T10:18-05:00",
     "headline": "Hylo pauses its protocol and offers a 10% white-hat bounty after the $9.86 million hyUSD exploit",
     "summary": "Hylo paused the protocol, traced funds to an Ethereum wallet and offered a 10% bounty for the return of 90% within 48 hours.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-12T13:18-05:00",
+    "headline": "Bloomberg: long-time bitcoin holders are cashing out as the selloff stretches toward a record 10th weekly loss",
+    "summary": "A Bloomberg feature published December 12 reports that some long-time bitcoin believers are selling, as bitcoin trades near $47,700 after weeks of declines and extreme-fear sentiment.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
