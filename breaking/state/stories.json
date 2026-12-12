@@ -110054,10 +110054,16 @@
   },
   "emergency": false,
   "source_urls": [
-   "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/"
+   "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/",
+   "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/",
+   "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/",
+   "https://altcoinbuzz.io/bitcoin-mining-difficulty-adjustment-december"
   ],
   "source_names": [
-   "UkrMedia"
+   "UkrMedia",
+   "CryptoTicker",
+   "CryptoTicker",
+   "Altcoin Buzz (preview)"
   ],
   "sources": [
    {
@@ -110066,6 +110072,27 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://altcoinbuzz.io/bitcoin-mining-difficulty-adjustment-december",
+    "name": "Altcoin Buzz (preview)",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -110075,6 +110102,27 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://altcoinbuzz.io/bitcoin-mining-difficulty-adjustment-december",
+    "name": "Altcoin Buzz (preview)",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -110091,6 +110139,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Altcoin Buzz (preview)",
+     "url": "https://altcoinbuzz.io/bitcoin-mining-difficulty-adjustment-december",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -110103,7 +110172,26 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-12T16:19-05:00",
+    "headline": "Bitcoin climbs back above $48,000 on Saturday afternoon as ether, XRP and solana add 2 to 3%",
+    "summary": "Bitcoin traded near $48,100 around 16:45 UTC Saturday, up about 3% in 24 hours (day high about $48,260). Ether about $1,468 (+2.0%), XRP about $0.786 (+2.7%), solana about $57.88 (+2.2%). BTC futures open interest rose about 7-8%; Fear and Greed Index at 7, extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-12T16:19-05:00",
+    "headline": "Bitcoin mining difficulty falls about 7.2% at Saturday's adjustment as miners stay under pressure",
+    "summary": "Bitcoin mining difficulty fell 7.18% at block 979,776 early Saturday, per CryptoTicker, after a 7.61% rise on Nov 27. Comes as hashprice sits at record lows.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
