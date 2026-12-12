@@ -109787,5 +109787,230 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261212_db475c",
+  "headline": "Solana DeFi protocol Hylo is exploited for about $9.86 million in hyUSD; attacker nets about $5.19 million",
+  "summary": "At 5:16 PM ET on Dec 11 an attacker used 11 flash-loan transactions over 12 seconds to exploit a roughly 13% gap between hyloSOL's live and stored exchange rate, burning about 9.86 million hyUSD from Hylo's Earn Pool. Hylo paused the protocol 13 minutes later, says the attacker netted about $5.19 million, bridged it to Ethereum, and has offered a 10% bounty for returning 90% within 48 hours. Collateral vaults were not affected.",
+  "detected_at": "2026-12-12T07:19-05:00",
+  "active_since": "2026-12-12T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-11T17:16-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 9860000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://coingape.com/solana-defi-protocol-hylo-loses-9-86m-in-flash-loan-exploit",
+   "https://www.tokenpost.com/news/technology/73610",
+   "https://en.bloomingbit.io/feed/news/126454",
+   "https://x.com/hylo_so/status/2131576253475946896"
+  ],
+  "source_names": [
+   "CoinGape",
+   "TokenPost",
+   "Bloomingbit",
+   "Hylo on X"
+  ],
+  "sources": [
+   {
+    "url": "https://coingape.com/solana-defi-protocol-hylo-loses-9-86m-in-flash-loan-exploit",
+    "name": "CoinGape",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Hylo incident report"
+   },
+   {
+    "url": "https://www.tokenpost.com/news/technology/73610",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Hylo incident report"
+   },
+   {
+    "url": "https://en.bloomingbit.io/feed/news/126454",
+    "name": "Bloomingbit",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Hylo incident report"
+   },
+   {
+    "url": "https://x.com/hylo_so/status/2131576253475946896",
+    "name": "Hylo on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coingape.com/solana-defi-protocol-hylo-loses-9-86m-in-flash-loan-exploit",
+    "name": "CoinGape",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Hylo incident report"
+   },
+   {
+    "url": "https://www.tokenpost.com/news/technology/73610",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Hylo incident report"
+   },
+   {
+    "url": "https://en.bloomingbit.io/feed/news/126454",
+    "name": "Bloomingbit",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Hylo incident report"
+   },
+   {
+    "url": "https://x.com/hylo_so/status/2131576253475946896",
+    "name": "Hylo on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinGape",
+     "url": "https://coingape.com/solana-defi-protocol-hylo-loses-9-86m-in-flash-loan-exploit",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/73610",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bloomingbit",
+     "url": "https://en.bloomingbit.io/feed/news/126454",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Hylo on X",
+     "url": "https://x.com/hylo_so/status/2131576253475946896",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Confirmed by the protocol's own incident report; loss below the $10M hack threshold and limited to one small protocol.",
+   "hack rule: about $10M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Small Solana DeFi exploit; no market-wide impact.",
+  "trigger": "Hylo preliminary incident report, carried by CoinGape and TokenPost",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261212_d629d0",
+  "headline": "Bitcoin edges up near $47,600 on a quiet Saturday as ether, XRP and solana gain about 1%",
+  "summary": "Saturday morning Dec 12: bitcoin about $47,590 (+1.4% in 24h), ether about $1,461 (+0.8%), XRP about $0.78 (+0.7%), solana about $57.96 (+1.2%). Routine move.",
+  "detected_at": "2026-12-12T07:19-05:00",
+  "active_since": "2026-12-12T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-12T06:30-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 1.36
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/"
+  ],
+  "source_names": [
+   "UkrMedia"
+  ],
+  "sources": [
+   {
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/",
+    "name": "UkrMedia",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/",
+    "name": "UkrMedia",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "UkrMedia",
+     "url": "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: All 24h moves well under thresholds.",
+   "price rule: BTC moved 1.4% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Routine price check for the daily show.",
+  "trigger": "Price check",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
