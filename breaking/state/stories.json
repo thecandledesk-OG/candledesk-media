@@ -108517,7 +108517,9 @@
    "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
    "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
    "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-   "https://x.com/Ledger/status/2131323321278943706"
+   "https://x.com/Ledger/status/2131323321278943706",
+   "https://thedefiant.io/news/security/ledger-patches-seven-more-apps-after-taproot-warning",
+   "https://crypto.news/ledger-security-flaw-seven-crypto-wallet-apps/"
   ],
   "source_names": [
    "The Block",
@@ -108527,7 +108529,9 @@
    "The Block",
    "Bitcoin Magazine",
    "Decrypt",
-   "Ledger on X"
+   "Ledger on X",
+   "The Defiant",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -108590,6 +108594,20 @@
     "name": "Ledger on X",
     "kind": "social",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://thedefiant.io/news/security/ledger-patches-seven-more-apps-after-taproot-warning",
+    "name": "The Defiant",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/ledger-security-flaw-seven-crypto-wallet-apps/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -108655,15 +108673,29 @@
     "kind": "social",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://thedefiant.io/news/security/ledger-patches-seven-more-apps-after-taproot-warning",
+    "name": "The Defiant",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/ledger-security-flaw-seven-crypto-wallet-apps/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
@@ -108720,6 +108752,20 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://thedefiant.io/news/security/ledger-patches-seven-more-apps-after-taproot-warning",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/ledger-security-flaw-seven-crypto-wallet-apps/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -108750,6 +108796,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-12T19:19-05:00",
+    "headline": "Ledger confirms the Taproot signing flaw and patches seven more device apps, including Kaspa and Babylon Vault",
+    "summary": "Ledger said its investigation is complete: a bias in its SDK's randomness API affected older Bitcoin app versions and seven more apps (Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, Solar). Fixes are out; users who sent from affected Taproot addresses should move funds. Recovery phrases are unaffected; Ledger flagged about 1 BTC of possible exploitation as preliminary.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -110595,6 +110650,76 @@
   ],
   "market_significance": "Tokenized collateral in traditional clearing",
   "trigger": "crypto.news latest headlines",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261212_9bc8ba",
+  "headline": "Upbit pauses Conflux (CFX) deposits and withdrawals after block production delays on Conflux eSpace",
+  "summary": "Upbit suspended CFX deposits and withdrawals at 5:06 p.m. ET on Saturday because of delayed block production on the Conflux eSpace network. CFX trading continues; transfers resume once the network is stable.",
+  "detected_at": "2026-12-12T19:19-05:00",
+  "active_since": "2026-12-12T19:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "CFX"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-12T17:06-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://tokenpost.com/news/technology/73971"
+  ],
+  "source_names": [
+   "TokenPost"
+  ],
+  "sources": [
+   {
+    "url": "https://tokenpost.com/news/technology/73971",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://tokenpost.com/news/technology/73971",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TokenPost",
+     "url": "https://tokenpost.com/news/technology/73971",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Single-exchange transfer pause on a small-cap network; no outage duration or market impact reported."
+  ],
+  "market_significance": "Minor; affects CFX holders on Upbit only.",
+  "trigger": "TokenPost report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
