@@ -7155,3 +7155,4 @@
 {"ts": "2026-12-13T10:19-05:00", "run": "run_20261213_1019", "story": "st_20261213_02f212", "step": "verification", "detail": "UNVERIFIED: only 0 independent credible source(s) confirm it; need 2"}
 {"ts": "2026-12-13T10:19-05:00", "run": "run_20261213_1019", "story": "st_20261213_02f212", "step": "classification", "detail": "NORMAL (confidence 0.60)", "data": {"reasons": ["AI proposed NORMAL: Curiosity story"]}}
 {"ts": "2026-12-13T10:19-05:00", "run": "run_20261213_1019", "story": "st_20261213_02f212", "step": "duplicate_check", "detail": "new event — no matching event in the last 96h"}
+{"ts": "2026-12-13T13:18-05:00", "run": "run_20261213_1318", "story": "st_20261213_2c9e07", "step": "duplicate_check", "detail": "merged into existing event — explicitly linked to st_20261213_2c9e07; 1 new source(s)", "data": {"headline": "Bitcoin slips back under $48,000 after touching about $48,750 on Sunday; ether up about 1%, XRP flat, solana slightly lower"}}

@@ -111263,16 +111263,25 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
+   "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html",
+   "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin"
   ],
   "source_names": [
-   "Koin Bülteni"
+   "Koin Bülteni",
+   "crypto.news"
   ],
   "sources": [
    {
     "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html",
     "name": "Koin Bülteni",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin",
+    "name": "crypto.news",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -111282,6 +111291,13 @@
     "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html",
     "name": "Koin Bülteni",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin",
+    "name": "crypto.news",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -111300,6 +111316,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -111311,7 +111334,17 @@
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-13T13:18-05:00",
+    "headline": "Bitcoin slips back under $48,000 after touching about $48,750 on Sunday; ether up about 1%, XRP flat, solana slightly lower",
+    "summary": "Bitcoin traded near $47,700, up about 0.1% in 24 hours, after an intraday high near $48,750. Ether rose about 0.8% to roughly $1,474, XRP was flat near $0.78 and solana dipped about 0.5% to near $58.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
