@@ -110192,13 +110192,17 @@
    "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/",
    "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/",
    "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/",
-   "https://altcoinbuzz.io/bitcoin-mining-difficulty-adjustment-december"
+   "https://altcoinbuzz.io/bitcoin-mining-difficulty-adjustment-december",
+   "https://www.coindesk.com/price",
+   "https://www.coindesk.com/price/ethereum"
   ],
   "source_names": [
    "UkrMedia",
    "CryptoTicker",
    "CryptoTicker",
-   "Altcoin Buzz (preview)"
+   "Altcoin Buzz (preview)",
+   "CoinDesk prices",
+   "CoinDesk ETH price"
   ],
   "sources": [
    {
@@ -110228,6 +110232,20 @@
     "kind": "other",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.coindesk.com/price",
+    "name": "CoinDesk prices",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/ethereum",
+    "name": "CoinDesk ETH price",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -110258,15 +110276,29 @@
     "kind": "other",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.coindesk.com/price",
+    "name": "CoinDesk prices",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/ethereum",
+    "name": "CoinDesk ETH price",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "UkrMedia",
@@ -110295,6 +110327,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk prices",
+     "url": "https://www.coindesk.com/price",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk ETH price",
+     "url": "https://www.coindesk.com/price/ethereum",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -110325,6 +110371,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-13T10:19-05:00",
+    "headline": "Bitcoin steadies near $48,000 on a quiet Sunday; ether, XRP and solana up under 1%",
+    "summary": "BTC about $48,000 (roughly flat to +0.2% in 24h), ETH about $1,483 (+0.7%), XRP about $0.785 (+0.3%), SOL about $57.65 (+0.6%). No top-50 coin moved more than 10%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
    }
   ],
   "posts": [],
@@ -110349,11 +110404,15 @@
   "emergency": false,
   "source_urls": [
    "https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026/",
-   "https://feargreedtracker.com/"
+   "https://feargreedtracker.com/",
+   "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling/",
+   "https://cryptobriefing.com/bitcoin-exchange-net-outflow-28000-btc"
   ],
   "source_names": [
    "crypto.news",
-   "Fear & Greed Tracker"
+   "Fear & Greed Tracker",
+   "crypto.news",
+   "Crypto Briefing"
   ],
   "sources": [
    {
@@ -110367,6 +110426,20 @@
     "url": "https://feargreedtracker.com/",
     "name": "Fear & Greed Tracker",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/bitcoin-exchange-net-outflow-28000-btc",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -110383,6 +110456,20 @@
     "url": "https://feargreedtracker.com/",
     "name": "Fear & Greed Tracker",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/bitcoin-exchange-net-outflow-28000-btc",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -110408,6 +110495,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/bitcoin-exchange-net-outflow-28000-btc",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -110424,6 +110525,33 @@
     "at": "2026-12-12T10:12-05:00",
     "headline": "Fed hikes to 4%-4.25% as the crypto Fear and Greed index reads 7",
     "summary": "Check the yields first. The Fed just hiked, and the fear index reads seven.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-13T10:12-05:00",
+    "headline": "Bitcoin ETFs pull in $571 million of net inflows last week",
+    "summary": "Green candles only! Bitcoin ETFs pulled in five hundred seventy-one million dollars last week.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-13T10:12-05:00",
+    "headline": "December bitcoin ETF flows still down about $804 million",
+    "summary": "Check the yields first. December ETF flows are still down about eight hundred million dollars.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-13T10:12-05:00",
+    "headline": "28,000 BTC net outflow from exchanges since December 5",
+    "summary": "Psst... big wallets are moving. Twenty-eight thousand bitcoin left exchanges since December fifth.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -111110,6 +111238,356 @@
   ],
   "market_significance": "low",
   "trigger": "Cointelegraph report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261213_2c9e07",
+  "headline": "Bitcoin climbs back above $48,000",
+  "summary": "Here's what moved the chain today. Bitcoin climbs back above forty-eight thousand dollars.",
+  "detected_at": "2026-12-13T10:12-05:00",
+  "active_since": "2026-12-13T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
+  ],
+  "source_names": [
+   "Koin Bülteni"
+  ],
+  "sources": [
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html",
+    "name": "Koin Bülteni",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html",
+    "name": "Koin Bülteni",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Koin Bülteni",
+     "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261213_e18c8c",
+  "headline": "Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+  "summary": "Wildcard: a hacker netted five point two million dollars from Solana's Hylo in twelve seconds.",
+  "detected_at": "2026-12-13T10:12-05:00",
+  "active_since": "2026-12-13T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261213_6e58c0",
+  "headline": "Australian crypto app Bamboo freezes withdrawals, leaving about $18.5 million of customer funds in limbo",
+  "summary": "Bamboo suspended trading and withdrawals on Dec 11 after a key service provider became insolvent; FTI Consulting was appointed voluntary administrator. About 10,579 customers are unsecured creditors; first creditors' meeting Dec 22.",
+  "detected_at": "2026-12-13T10:19-05:00",
+  "active_since": "2026-12-13T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-11T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small regional app; reported more than 12 hours ago"
+  ],
+  "market_significance": "low-medium",
+  "trigger": "CoinDesk latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261213_20721c",
+  "headline": "Babylon bitcoin staking deposits plunge more than 92% in 17 days as Kraken exits",
+  "summary": "Staked BTC on Babylon fell from about 41,600 to 5,400 after withdrawals opened Nov 25; Kraken withdrew an estimated 33,000 BTC and ended its bitcoin staking service. TVL hit a record low of about $194 million. A proposal to shut down staking by year-end awaits governance approval.",
+  "detected_at": "2026-12-13T10:19-05:00",
+  "active_since": "2026-12-13T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "protocol_shutdown",
+  "event_time": "2026-12-12T13:55-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Gradual trend; shutdown not yet approved; reported more than 12 hours ago"
+  ],
+  "market_significance": "low-medium",
+  "trigger": "CoinDesk latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261213_02f212",
+  "headline": "A bitcoin miner scoops up $1.1 million in misplaced BTC after an apparent transfer error",
+  "summary": "CoinDesk reports a miner collected about $1.1 million in bitcoin after an apparent transfer error.",
+  "detected_at": "2026-12-13T10:19-05:00",
+  "active_since": "2026-12-13T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Curiosity story"
+  ],
+  "market_significance": "low",
+  "trigger": "CoinDesk latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
