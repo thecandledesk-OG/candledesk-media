@@ -108519,7 +108519,10 @@
    "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
    "https://x.com/Ledger/status/2131323321278943706",
    "https://thedefiant.io/news/security/ledger-patches-seven-more-apps-after-taproot-warning",
-   "https://crypto.news/ledger-security-flaw-seven-crypto-wallet-apps/"
+   "https://crypto.news/ledger-security-flaw-seven-crypto-wallet-apps/",
+   "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+   "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "https://x.com/Ledger/status/2131432810787283039"
   ],
   "source_names": [
    "The Block",
@@ -108531,7 +108534,10 @@
    "Decrypt",
    "Ledger on X",
    "The Defiant",
-   "crypto.news"
+   "crypto.news",
+   "Cointelegraph",
+   "Cointelegraph daily",
+   "Ledger on X"
   ],
   "sources": [
    {
@@ -108608,6 +108614,28 @@
     "name": "crypto.news",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "name": "Cointelegraph daily",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Cointelegraph"
+   },
+   {
+    "url": "https://x.com/Ledger/status/2131432810787283039",
+    "name": "Ledger on X",
+    "kind": "social",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -108687,15 +108715,37 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "name": "Cointelegraph daily",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Cointelegraph"
+   },
+   {
+    "url": "https://x.com/Ledger/status/2131432810787283039",
+    "name": "Ledger on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 3,
+   "independent_sources": 5,
    "has_primary": false,
    "score": 0.8,
-   "reason": "3 independent credible sources confirm it (no primary source yet)",
+   "reason": "5 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
@@ -108766,6 +108816,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph daily",
+     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Ledger on X",
+     "url": "https://x.com/Ledger/status/2131432810787283039",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
     }
    ]
   },
@@ -108805,6 +108876,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-13T07:24-05:00",
+    "headline": "Ledger finds seven more apps affected by the private key flaw and releases fixes",
+    "summary": "A day after confirming the Taproot flaw in older versions of its Bitcoin app, Ledger said seven more on-device apps (Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar) had a related signing flaw. Fixes are out; recovery phrases are unaffected; users who signed repeatedly from one address are told to move funds.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 3,
     "verification": "VERIFIED"
    }
   ],
@@ -110720,6 +110800,316 @@
   ],
   "market_significance": "Minor; affects CFX holders on Upbit only.",
   "trigger": "TokenPost report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261213_3145f1",
+  "headline": "Bitcoin holds near $47,700 on a quiet Sunday; ether up about 1%, XRP flat, solana slightly lower",
+  "summary": "Bitcoin trades around $47,700, roughly flat over 24 hours, as the weekend stays calm ahead of a possible record 10th straight weekly loss. Ether is up about 0.8%, XRP about 0.1%, and solana is down about 0.5%.",
+  "detected_at": "2026-12-13T07:24-05:00",
+  "active_since": "2026-12-13T07:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-13T11:36:00Z",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 0.14
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin/",
+   "https://decrypt.co/"
+  ],
+  "source_names": [
+   "crypto.news",
+   "Decrypt price ticker"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/",
+    "name": "Decrypt price ticker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/",
+    "name": "Decrypt price ticker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Decrypt price ticker",
+     "url": "https://decrypt.co/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine weekend price action, all majors within 1%",
+   "price rule: BTC moved 0.1% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "low",
+  "trigger": "price check",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261213_5f3a2a",
+  "headline": "Coinbase CEO Brian Armstrong says crypto will become the preferred currency of AI",
+  "summary": "In a Saturday post on X, Armstrong argued crypto offers mathematical guarantees fiat lacks and said blockchains' cryptography will be upgraded. Opinion, not a product change.",
+  "detected_at": "2026-12-13T07:24-05:00",
+  "active_since": "2026-12-13T07:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-12T13:00:00Z",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai"
+  ],
+  "source_names": [
+   "Cointelegraph"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Executive opinion"
+  ],
+  "market_significance": "low",
+  "trigger": "Cointelegraph report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261213_9daf1e",
+  "headline": "Bitcoin cryptographer says moving to new signature cryptography has to be Bitcoin's top priority",
+  "summary": "The Block reports a Bitcoin cryptographer calling the move to new, quantum-resistant signatures the network's top priority, adding to the week's post-quantum debate.",
+  "detected_at": "2026-12-13T07:24-05:00",
+  "active_since": "2026-12-13T07:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-12T21:12:00Z",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Commentary in an ongoing debate"
+  ],
+  "market_significance": "low",
+  "trigger": "The Block headline",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261213_6b416d",
+  "headline": "ECB considering a digital euro built with 'cryptoagility' to adapt to future threats, report says",
+  "summary": "Cointelegraph, citing a report, says the ECB is weighing a digital euro design that can swap its cryptography as threats evolve, days after EU institutions agreed digital euro rules.",
+  "detected_at": "2026-12-13T07:24-05:00",
+  "active_since": "2026-12-13T07:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-12T07:00:00Z",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says"
+  ],
+  "source_names": [
+   "Cointelegraph"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Design consideration, single-report"
+  ],
+  "market_significance": "low",
+  "trigger": "Cointelegraph report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
