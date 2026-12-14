@@ -111069,6 +111069,42 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-14T07:24-05:00",
+    "headline": "Conflux ships emergency mainnet upgrade v3.2.0 after block production trouble; Kraken pauses CFX deposits and withdrawals",
+    "summary": "Conflux released mandatory upgrade v3.2.0 on Sunday after its mainnet had trouble producing blocks, warning the fix could change which recent transactions count as confirmed. Kraken suspended CFX deposits and withdrawals.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-14T07:24-05:00",
+    "headline": "Gate opens an investigation into Bitway's BTW token over price swings and concentrated ownership",
+    "summary": "Gate said it is investigating Bitway and its BTW token after user concerns about price swings and concentrated ownership, and added risk warnings to its markets. Bitquery reported two related wallets hold 8.5 billion of the 10 billion BTW tokens.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-14T07:24-05:00",
+    "headline": "South Korea lets custodian KDAC arrange OTC crypto trades between its custody clients",
+    "summary": "South Korea's Financial Intelligence Unit said Korea Digital Asset Custody can arrange over-the-counter crypto trades between existing custody clients, while barring KDAC from taking the other side.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-14T07:24-05:00",
+    "headline": "Vitalik Buterin says he is not selling his ETH despite AI-assisted attack worries",
+    "summary": "Ethereum co-founder Vitalik Buterin said on X he would keep his ETH, estimating his net worth would fall about 90% if an AI-assisted attack broke Ethereum's security. Separately, the ETH staking exit queue shrank to about 1.44 million ETH.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
    }
   ],
   "posts": [],
@@ -111459,11 +111495,15 @@
   "emergency": false,
   "source_urls": [
    "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html",
-   "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin"
+   "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin",
+   "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us48000-as-extreme-fear-weighs-on-sentiment",
+   "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover"
   ],
   "source_names": [
    "Koin Bülteni",
-   "crypto.news"
+   "crypto.news",
+   "Analytics Insight",
+   "Univest"
   ],
   "sources": [
    {
@@ -111476,6 +111516,20 @@
    {
     "url": "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin",
     "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us48000-as-extreme-fear-weighs-on-sentiment",
+    "name": "Analytics Insight",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
+    "name": "Univest",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -111492,6 +111546,20 @@
    {
     "url": "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin",
     "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us48000-as-extreme-fear-weighs-on-sentiment",
+    "name": "Analytics Insight",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
+    "name": "Univest",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -111518,6 +111586,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Analytics Insight",
+     "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us48000-as-extreme-fear-weighs-on-sentiment",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Univest",
+     "url": "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -111537,6 +111619,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-14T07:24-05:00",
+    "headline": "Bitcoin slips back below $48,000 on Monday as the Fear and Greed Index sits at extreme fear",
+    "summary": "Bitcoin traded around $47,200 to $47,600 early Monday, down roughly 1 to 1.5% in 24 hours. Ether was little changed near $1,470. Total crypto market cap was about $1.79 trillion, down about 1.8%. The Fear and Greed Index read 6, extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -111631,10 +111722,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo"
+   "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+   "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095"
   ],
   "source_names": [
-   "CoinDesk"
+   "CoinDesk",
+   "The Block"
   ],
   "sources": [
    {
@@ -111642,6 +111735,13 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -111651,6 +111751,13 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -111668,6 +111775,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -111679,7 +111793,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-14T07:24-05:00",
+    "headline": "Bamboo enters voluntary administration and halts withdrawals, with about $18.4 million of user funds affected",
+    "summary": "Australian crypto app Bamboo halted withdrawals after entering voluntary administration, with about $18.4 million in user funds affected, per The Block.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -111957,6 +112081,288 @@
    "AI proposed NORMAL: Routine Sunday hint; no purchase confirmed yet"
   ],
   "market_significance": "Largest corporate bitcoin holder's buying pace",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_62e3a0",
+  "headline": "Etherscan says attackers exploited two Microsoft server flaws on some of its servers; no crypto losses reported",
+  "summary": "Etherscan disclosed that attackers exploited the NemesIIS and IIS2Bleed flaws in Microsoft IIS and ASP.NET on some of its servers. It says it has patched the systems, rotated keys and credentials, and is still investigating scope and impact. It has not said whether user data was accessed. Etherscan does not hold user funds and no crypto losses or service interruptions are reported. Users are warned about phishing and impersonation.",
+  "detected_at": "2026-12-14T07:24-05:00",
+  "active_since": "2026-12-14T07:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-14T01:50-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 0
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/etherscan-confirms-server-breach-linked-to-microsoft-vulnerabilities",
+   "https://cryptobriefing.com/etherscan-security-incident-microsoft-iis-vulnerabilities/",
+   "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+   "https://x.com/etherscan/status/2132367269229711599"
+  ],
+  "source_names": [
+   "crypto.news",
+   "Crypto Briefing",
+   "The Block",
+   "Etherscan on X"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/etherscan-confirms-server-breach-linked-to-microsoft-vulnerabilities",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/etherscan-security-incident-microsoft-iis-vulnerabilities/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/etherscan/status/2132367269229711599",
+    "name": "Etherscan on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/etherscan-confirms-server-breach-linked-to-microsoft-vulnerabilities",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/etherscan-security-incident-microsoft-iis-vulnerabilities/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/etherscan/status/2132367269229711599",
+    "name": "Etherscan on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/etherscan-confirms-server-breach-linked-to-microsoft-vulnerabilities",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/etherscan-security-incident-microsoft-iis-vulnerabilities/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Etherscan on X",
+     "url": "https://x.com/etherscan/status/2132367269229711599",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Security incident at major Ethereum infrastructure, but no funds lost, no outage, scope still under investigation.",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Etherscan is the most-used Ethereum explorer; phishing risk for users.",
+  "trigger": "Etherscan status-page incident notice, reported by Crypto Briefing, crypto.news and The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_18ceb3",
+  "headline": "A Bitcoin OG wallet moves about $186 million in BTC after six years of dormancy",
+  "summary": "A bitcoin wallet dormant for about six years moved roughly $186 million in BTC late Sunday, according to onchain data reported by The Block.",
+  "detected_at": "2026-12-14T07:24-05:00",
+  "active_since": "2026-12-14T07:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-13T23:33-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Whale movement, no market impact confirmed."
+  ],
+  "market_significance": "Old-coin movements are watched amid quantum security worries.",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_2fef4e",
+  "headline": "South Korea's Kbank reportedly partners with SBI Holdings on a stablecoin remittance system",
+  "summary": "South Korean internet bank Kbank is reportedly working with Japan's SBI Holdings on a stablecoin-based cross-border remittance system, per The Block citing reports.",
+  "detected_at": "2026-12-14T07:24-05:00",
+  "active_since": "2026-12-14T07:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-14T02:25-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Reported partnership, not yet confirmed by the companies in sources opened."
+  ],
+  "market_significance": "Stablecoin payments push in Asia.",
   "trigger": "The Block latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
