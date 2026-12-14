@@ -107329,15 +107329,33 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html"
+   "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html",
+   "https://cryptoticker.io/en/losing-streak-ends-bitcoin-price-47200/",
+   "https://www.coinbase.com/explore"
   ],
   "source_names": [
-   "Koin Bulteni"
+   "Koin Bulteni",
+   "CryptoTicker",
+   "Coinbase"
   ],
   "sources": [
    {
     "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-10-2026-294598.html",
     "name": "Koin Bulteni",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/losing-streak-ends-bitcoin-price-47200/",
+    "name": "CryptoTicker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coinbase.com/explore",
+    "name": "Coinbase",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -107350,15 +107368,29 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/losing-streak-ends-bitcoin-price-47200/",
+    "name": "CryptoTicker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coinbase.com/explore",
+    "name": "Coinbase",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
-   "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "Koin Bulteni",
@@ -107366,6 +107398,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/losing-streak-ends-bitcoin-price-47200/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Coinbase",
+     "url": "https://www.coinbase.com/explore",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
     }
    ]
   },
@@ -107377,7 +107423,26 @@
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-14T10:12-05:00",
+    "headline": "Crypto Fear and Greed index hits 6, extreme fear",
+    "summary": "Here's what moved the chain today. Fear and Greed just hit six. Extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-14T10:12-05:00",
+    "headline": "Bitcoin snaps a nine-week losing streak with a weekly close near $47,568",
+    "summary": "Green candles only! Bitcoin's first green week in ten. Losing streak snapped!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -111629,6 +111694,15 @@
     "level": "NORMAL",
     "sources_added": 2,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-14T10:12-05:00",
+    "headline": "Fed hike to 4.00%-4.25% weighs as bitcoin slips back below $47,000",
+    "summary": "Check the yields first. The Fed just hiked, and Bitcoin's already back below forty-seven thousand.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
    }
   ],
   "posts": [],
@@ -112037,15 +112111,51 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+   "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+   "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+   "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
+   "https://coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "The Block",
+   "Decrypt",
+   "The Company Chronicle",
+   "CoinDesk"
   ],
   "sources": [
    {
     "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
     "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -112058,19 +112168,75 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
      "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
@@ -112085,7 +112251,26 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-14T10:19-05:00",
+    "headline": "Strategy buys 500 more bitcoin for about $23.8 million and raises its STRC buyback limit to $5 billion",
+    "summary": "Strategy bought 500 BTC from Dec 7 to 13 at about $47,590 each, per Monday's 8-K, bringing holdings to about 853,500 BTC. Most stock-sale proceeds went to STRC preferred buybacks.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-14T10:19-05:00",
+    "headline": "Bitcoin slips about 2% to near $46,800 after snapping its losing streak; ether down about 2%, XRP down 1%, solana flat",
+    "summary": "Coinbase prices at about 8 AM ET: BTC $46,758 (-2.3%), ETH $1,449 (-2.1%), XRP $0.774 (-1.3%), SOL $57.11 (-0.5%). Bond-market inversion worries weigh on risk assets.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -112249,10 +112434,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073"
+   "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+   "https://news.bitcoin.com/crypto-news/bitcoin-og-moves-3901-btc-185m-after-6-years-dormant/"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "Bitcoin.com News"
   ],
   "sources": [
    {
@@ -112260,6 +112447,13 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/crypto-news/bitcoin-og-moves-3901-btc-185m-after-6-years-dormant/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -112269,6 +112463,13 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/crypto-news/bitcoin-og-moves-3901-btc-185m-after-6-years-dormant/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -112286,6 +112487,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/crypto-news/bitcoin-og-moves-3901-btc-185m-after-6-years-dormant/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -112295,9 +112503,19 @@
   "market_significance": "Old-coin movements are watched amid quantum security worries.",
   "trigger": "The Block latest news",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-14T10:12-05:00",
+    "headline": "A Bitcoin OG wallet moves 3,901 BTC (about $185 million) after six years dormant",
+    "summary": "Psst... a six-year sleeping whale just moved one hundred eighty-five million dollars of Bitcoin.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -112364,6 +112582,429 @@
   ],
   "market_significance": "Stablecoin payments push in Asia.",
   "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_5c7839",
+  "headline": "Australian crypto app Bamboo freezes about $18.5 million for 10,579 users",
+  "summary": "Aussie crypto app Bamboo froze eighteen point five million dollars for over ten thousand users.",
+  "detected_at": "2026-12-14T10:12-05:00",
+  "active_since": "2026-12-14T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptonews.com/news/bamboo-crypto-app-administration-frozen-funds"
+  ],
+  "source_names": [
+   "Cryptonews"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptonews.com/news/bamboo-crypto-app-administration-frozen-funds",
+    "name": "Cryptonews",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptonews.com/news/bamboo-crypto-app-administration-frozen-funds",
+    "name": "Cryptonews",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cryptonews",
+     "url": "https://cryptonews.com/news/bamboo-crypto-app-administration-frozen-funds",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_935628",
+  "headline": "TRM Labs: crypto hacks hit a record of nearly $9 billion in 2026, mostly from North Korea",
+  "summary": "TRM's year-end report says nearly $9 billion was stolen in 2026, up 210%; the $6.36 billion October Binance theft was about 70% of it, and North Korea-linked losses were about $7.41 billion.",
+  "detected_at": "2026-12-14T10:19-05:00",
+  "active_since": "2026-12-14T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-14T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+   "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says"
+  ],
+  "source_names": [
+   "TRM Labs",
+   "Bloomberg"
+  ],
+  "sources": [
+   {
+    "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+    "name": "TRM Labs",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+    "name": "TRM Labs",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TRM Labs",
+     "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Annual research report, not a new incident"
+  ],
+  "market_significance": "medium",
+  "trigger": "TRM report and Bloomberg coverage",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_4c60e2",
+  "headline": "Cayman court strips BitMart parent's board and hands control to provisional liquidators; withdrawals stay frozen",
+  "summary": "A Dec 8 Cayman Islands order suspends the board of BitMart parent GBM Global Holding and appoints three provisional liquidators; withdrawals remain suspended and no claims process exists yet. Hearing set for Jan 20.",
+  "detected_at": "2026-12-14T10:19-05:00",
+  "active_since": "2026-12-14T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-08T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+   "https://crypto-economy.com/bitmart-parent-board-suspended/",
+   "https://www.chaincatcher.com/en/article/2312812"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "Crypto Economy",
+   "ChainCatcher"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto-economy.com/bitmart-parent-board-suspended/",
+    "name": "Crypto Economy",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.chaincatcher.com/en/article/2312812",
+    "name": "ChainCatcher",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto-economy.com/bitmart-parent-board-suspended/",
+    "name": "Crypto Economy",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.chaincatcher.com/en/article/2312812",
+    "name": "ChainCatcher",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Crypto Economy",
+     "url": "https://crypto-economy.com/bitmart-parent-board-suspended/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "ChainCatcher",
+     "url": "https://www.chaincatcher.com/en/article/2312812",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: BitMart has been shut since July; this is a legal step in an existing wind-down, order dated Dec 8"
+  ],
+  "market_significance": "medium",
+  "trigger": "Court order reported Dec 14",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_4fad3d",
+  "headline": "Bitmine buys another 7,578 ETH and repurchases $121 million in shares; Tom Lee says the selloff is largely behind us",
+  "summary": "Bitmine added 7,578 ETH and bought back $121 million of stock, per The Block.",
+  "detected_at": "2026-12-14T10:19-05:00",
+  "active_since": "2026-12-14T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-14T08:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine treasury buy"
+  ],
+  "market_significance": "low",
+  "trigger": "Company update",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_adf4bb",
+  "headline": "THORChain keeps Ethereum trading halted after a 0.667 ETH address-parsing exploit",
+  "summary": "An address-validation mismatch let an attacker extract 0.667 ETH on Dec 11; THORChain halted Ethereum signing and trading, still halted as of Dec 13. No official THORChain statement on the exploit.",
+  "detected_at": "2026-12-14T10:19-05:00",
+  "active_since": "2026-12-14T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "RUNE",
+   "ETH"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-11T17:20-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 1000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptotimes.io/2026/12/14/thorchain-hack-exploit-drains-0-667-eth-ethereum-trading-halted/"
+  ],
+  "source_names": [
+   "Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/14/thorchain-hack-exploit-drains-0-667-eth-ethereum-trading-halted/",
+    "name": "Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/14/thorchain-hack-exploit-drains-0-667-eth-ethereum-trading-halted/",
+    "name": "Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/14/thorchain-hack-exploit-drains-0-667-eth-ethereum-trading-halted/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Tiny loss; event Dec 11",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "low",
+  "trigger": "Crypto Times report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
