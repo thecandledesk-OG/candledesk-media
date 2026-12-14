@@ -110883,15 +110883,33 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://tokenpost.com/news/technology/73971"
+   "https://tokenpost.com/news/technology/73971",
+   "https://ethnews.com/conflux-outage-sends-cfx-prices-soaring-in-south-korea/",
+   "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/"
   ],
   "source_names": [
-   "TokenPost"
+   "TokenPost",
+   "ETHNews",
+   "The Crypto Basic"
   ],
   "sources": [
    {
     "url": "https://tokenpost.com/news/technology/73971",
     "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://ethnews.com/conflux-outage-sends-cfx-prices-soaring-in-south-korea/",
+    "name": "ETHNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/",
+    "name": "The Crypto Basic",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -110901,6 +110919,20 @@
    {
     "url": "https://tokenpost.com/news/technology/73971",
     "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://ethnews.com/conflux-outage-sends-cfx-prices-soaring-in-south-korea/",
+    "name": "ETHNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/",
+    "name": "The Crypto Basic",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -110920,6 +110952,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "ETHNews",
+     "url": "https://ethnews.com/conflux-outage-sends-cfx-prices-soaring-in-south-korea/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -110931,7 +110977,26 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-13T19:18-05:00",
+    "headline": "Conflux prepares an emergency hard fork after hours of irregular block production; Kraken, Bitget and Korean exchanges restrict CFX transfers",
+    "summary": "Conflux block production became irregular around 22:30 UTC on Dec 12. Upbit, Bithumb, Coinone and Bitget paused CFX deposits or withdrawals and Kraken restricted transfers. The team says it found no malicious activity and is preparing an emergency hard fork. CFX spiked as much as 363% on Upbit while the international price stayed broadly flat.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-13T19:18-05:00",
+    "headline": "Gate opens an investigation into Bitway (BTW) trading as two wallets hold 85% of supply",
+    "summary": "Gate added risk warnings to BTW spot and perpetual markets and opened an investigation into trading. Bitquery data shows two wallets hold 8.5 billion of the 10 billion BTW tokens, and who controls them is unclear. BTW rose about 46% on the week.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -110960,11 +111025,15 @@
   "emergency": false,
   "source_urls": [
    "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin/",
-   "https://decrypt.co/"
+   "https://decrypt.co/",
+   "https://www.coingecko.com/",
+   "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/"
   ],
   "source_names": [
    "crypto.news",
-   "Decrypt price ticker"
+   "Decrypt price ticker",
+   "CoinGecko",
+   "The Crypto Basic"
   ],
   "sources": [
    {
@@ -110978,6 +111047,20 @@
     "url": "https://decrypt.co/",
     "name": "Decrypt price ticker",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coingecko.com/",
+    "name": "CoinGecko",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -110994,6 +111077,20 @@
     "url": "https://decrypt.co/",
     "name": "Decrypt price ticker",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coingecko.com/",
+    "name": "CoinGecko",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -111019,6 +111116,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinGecko",
+     "url": "https://www.coingecko.com/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -111031,7 +111142,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-13T19:18-05:00",
+    "headline": "Crypto market stays quiet Sunday evening: bitcoin near $47,700, ether near $1,470, XRP near 79 cents, solana near $57, all within about 1%",
+    "summary": "Majors moved less than about 1.5% in 24 hours. Bitcoin touched about $48,750 Sunday before slipping back under $48,000; a weekly close above about $46,500 would be its first weekly gain since early October.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
