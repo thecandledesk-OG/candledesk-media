@@ -112116,7 +112116,8 @@
    "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
    "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
    "https://coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
-   "https://finfly.news/en/crypto/crypto-prices-2026-12-14"
+   "https://finfly.news/en/crypto/crypto-prices-2026-12-14",
+   "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
   ],
   "source_names": [
    "The Block",
@@ -112124,7 +112125,8 @@
    "Decrypt",
    "The Company Chronicle",
    "CoinDesk",
-   "FinFly (CoinGecko data)"
+   "FinFly (CoinGecko data)",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -112166,6 +112168,13 @@
     "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-14",
     "name": "FinFly (CoinGecko data)",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+    "name": "CoinDesk",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -112210,6 +112219,13 @@
     "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-14",
     "name": "FinFly (CoinGecko data)",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+    "name": "CoinDesk",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -112263,6 +112279,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -112307,6 +112330,15 @@
     "headline": "Bitcoin slips about 2% toward $47,000 on Monday; ether, XRP and solana down about 1%",
     "summary": "Bitcoin trades near $46,800 to $47,300, down about 2% in 24 hours. Ether is near $1,474, XRP near $0.78 and solana near $58, each down under 1%. BNB fell about 2.4%.",
     "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-14T16:18-05:00",
+    "headline": "Strategy buys 500 more bitcoin for $23.8 million, bringing its holdings to 853,500 BTC; Strive adds 99 BTC",
+    "summary": "Strategy's Dec 14 8-K filing shows it bought 500 BTC between Dec 7 and 13 at an average of about $47,590, for 853,500 BTC total. Strive added 99 BTC.",
+    "new_development": true,
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
@@ -113328,6 +113360,200 @@
   ],
   "market_significance": "Fed sentiment toward crypto",
   "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_2887d1",
+  "headline": "Bitcoin slips to about $46,400 as stocks fall; ether, XRP and solana down 2-4%",
+  "summary": "Bitcoin fell about 3% in 24 hours to roughly $46,400 as the S&P 500 and Nasdaq closed down 1.2%. Ether dropped about 3.4%, XRP about 3.7% and solana about 2%. Markets price a high chance of a January Fed rate hike.",
+  "detected_at": "2026-12-14T16:18-05:00",
+  "active_since": "2026-12-14T16:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-14T16:16-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -3.0
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+   "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-14/"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "The Daily Coins"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-14/",
+    "name": "The Daily Coins",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-14/",
+    "name": "The Daily Coins",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Daily Coins",
+     "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-14/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine move well below thresholds",
+   "price rule: BTC moved 3.0% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "low",
+  "trigger": "price check",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_8b9d9a",
+  "headline": "Solana perps exchange Velocity, formerly Drift, shuts down and ends its $150 million recovery plan for exploit victims",
+  "summary": "Velocity says trading stayed too low to cover costs. Reduce-only mode starts Dec 16, the app goes offline Dec 31, and balances return to wallets Jan 1-7. Tether's conditional $127.5 million commitment was never paid out.",
+  "detected_at": "2026-12-14T16:18-05:00",
+  "active_since": "2026-12-14T16:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "SOL",
+   "DRIFT"
+  ],
+  "event_type": "protocol_shutdown",
+  "event_time": "2026-12-14T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/velocity-drift-recovery-plan-shutdown/",
+   "https://en.coinotag.com/velocity-solana-perp-dex-wind-down-december-31"
+  ],
+  "source_names": [
+   "crypto.news",
+   "COINOTAG"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/velocity-drift-recovery-plan-shutdown/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.coinotag.com/velocity-solana-perp-dex-wind-down-december-31",
+    "name": "COINOTAG",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/velocity-drift-recovery-plan-shutdown/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.coinotag.com/velocity-solana-perp-dex-wind-down-december-31",
+    "name": "COINOTAG",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/velocity-drift-recovery-plan-shutdown/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "COINOTAG",
+     "url": "https://en.coinotag.com/velocity-solana-perp-dex-wind-down-december-31",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small DeFi venue wind-down, no new losses"
+  ],
+  "market_significance": "low-medium",
+  "trigger": "Velocity blog post",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
