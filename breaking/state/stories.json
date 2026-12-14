@@ -109187,10 +109187,14 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
+   "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+   "https://en.bloomingbit.io/feed/news/126503",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/"
   ],
   "source_names": [
-   "CoinDesk"
+   "CoinDesk",
+   "Bloomingbit (via Cointelegraph/CoinMarketCap)",
+   "The Motley Fool"
   ],
   "sources": [
    {
@@ -109199,6 +109203,20 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://en.bloomingbit.io/feed/news/126503",
+    "name": "Bloomingbit (via Cointelegraph/CoinMarketCap)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -109208,6 +109226,20 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://en.bloomingbit.io/feed/news/126503",
+    "name": "Bloomingbit (via Cointelegraph/CoinMarketCap)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -109224,6 +109256,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Bloomingbit (via Cointelegraph/CoinMarketCap)",
+     "url": "https://en.bloomingbit.io/feed/news/126503",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -109235,7 +109281,17 @@
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-13T22:18-05:00",
+    "headline": "Bitcoin snaps a nine-week losing streak with a weekly close near $47,600",
+    "summary": "Bitcoin closed the week at about $47,587, up roughly 2.5% from the week's open near $46,409, ending a nine-week run of weekly losses after a roughly 46% slide. Ether, XRP and solana rose about 1-1.5% on Sunday.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -110991,6 +111047,24 @@
     "at": "2026-12-13T19:18-05:00",
     "headline": "Gate opens an investigation into Bitway (BTW) trading as two wallets hold 85% of supply",
     "summary": "Gate added risk warnings to BTW spot and perpetual markets and opened an investigation into trading. Bitquery data shows two wallets hold 8.5 billion of the 10 billion BTW tokens, and who controls them is unclear. BTW rose about 46% on the week.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-13T22:18-05:00",
+    "headline": "Conflux releases mandatory v3.2.0 emergency upgrade after mainnet block production problems; Kraken pauses CFX transfers",
+    "summary": "Conflux released a mandatory node upgrade, v3.2.0, after block production problems on its mainnet. Kraken suspended CFX deposits and withdrawals on Sunday; Upbit had paused CFX transfers Saturday.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-13T22:18-05:00",
+    "headline": "Gate opens an investigation into Bitway (BTW) and adds risk warnings to its markets",
+    "summary": "Exchange Gate opened an investigation into the Bitway token and added warnings to its spot and perpetual markets. Bitquery reported two treasury-funded wallets hold 8.5 billion of the 10 billion BTW supply on BNB Chain.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
