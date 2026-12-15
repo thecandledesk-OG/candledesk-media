@@ -111562,13 +111562,15 @@
    "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html",
    "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin",
    "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us48000-as-extreme-fear-weighs-on-sentiment",
-   "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover"
+   "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
+   "https://coingape.com/crypto-price-today-btc-crashes-back-under-45k-eth-below-1400-as-liquidations-hit-728m/"
   ],
   "source_names": [
    "Koin Bülteni",
    "crypto.news",
    "Analytics Insight",
-   "Univest"
+   "Univest",
+   "CoinGape"
   ],
   "sources": [
    {
@@ -111596,6 +111598,13 @@
     "url": "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
     "name": "Univest",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coingape.com/crypto-price-today-btc-crashes-back-under-45k-eth-below-1400-as-liquidations-hit-728m/",
+    "name": "CoinGape",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -111626,6 +111635,13 @@
     "url": "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
     "name": "Univest",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coingape.com/crypto-price-today-btc-crashes-back-under-45k-eth-below-1400-as-liquidations-hit-728m/",
+    "name": "CoinGape",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -111662,6 +111678,13 @@
     {
      "name": "Univest",
      "url": "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinGape",
+     "url": "https://coingape.com/crypto-price-today-btc-crashes-back-under-45k-eth-below-1400-as-liquidations-hit-728m/",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -111702,6 +111725,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-15T10:12-05:00",
+    "headline": "Bitcoin slides under $45,000 as the Fear & Greed index hits 5",
+    "summary": "Here's what moved the chain today. Bitcoin slid under forty-five thousand, fear index at five.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -113770,10 +113802,14 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+   "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+   "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates",
+   "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "CoinGabbar",
+   "OCC Bulletin 2026-51"
   ],
   "sources": [
    {
@@ -113781,6 +113817,20 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates",
+    "name": "CoinGabbar",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "name": "OCC Bulletin 2026-51",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -113791,15 +113841,29 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates",
+    "name": "CoinGabbar",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "name": "OCC Bulletin 2026-51",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
-   "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "The Block",
@@ -113807,6 +113871,20 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "CoinGabbar",
+     "url": "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "OCC Bulletin 2026-51",
+     "url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
     }
    ]
   },
@@ -113816,9 +113894,37 @@
   "market_significance": "Sets the timeline for stablecoin issuers.",
   "trigger": "The Block latest feed",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-15T10:12-05:00",
+    "headline": "OCC opens its stablecoin license window under the GENIUS Act",
+    "summary": "Green candles only! The OCC opened its stablecoin license window. Regulated dollars, onchain!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-15T10:12-05:00",
+    "headline": "Unapproved stablecoin issuers face penalties after the January 18 GENIUS Act deadline",
+    "summary": "Check the yields first. Unapproved issuers face criminal penalties after January eighteenth.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-15T10:12-05:00",
+    "headline": "Strategy buys 500 BTC, bringing its holdings to 853,500",
+    "summary": "Psst... Strategy added five hundred Bitcoin. Stack now: eight hundred fifty-three thousand.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -114421,6 +114527,537 @@
   ],
   "market_significance": "Escalates the state-federal fight over prediction markets.",
   "trigger": "Lawsuit filed",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_1b0c1f",
+  "headline": "CertiK: hackers stole a record $9.6 billion in 2026",
+  "summary": "Hackers stole a record nine point six billion dollars in twenty twenty-six, CertiK says.",
+  "detected_at": "2026-12-15T10:12-05:00",
+  "active_since": "2026-12-15T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+   "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+   "https://crypto.news/ethereum-price-prediction-high-leverage-1300-support",
+   "https://www.fxleaders.com/news/2026/12/15/bitcoin-slips-back-below-45000-as-macro-jitters-trigger-wave-of-liquidations/"
+  ],
+  "source_names": [
+   "Cointelegraph",
+   "The Block",
+   "crypto.news",
+   "FX Leaders"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/ethereum-price-prediction-high-leverage-1300-support",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fxleaders.com/news/2026/12/15/bitcoin-slips-back-below-45000-as-macro-jitters-trigger-wave-of-liquidations/",
+    "name": "FX Leaders",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/ethereum-price-prediction-high-leverage-1300-support",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fxleaders.com/news/2026/12/15/bitcoin-slips-back-below-45000-as-macro-jitters-trigger-wave-of-liquidations/",
+    "name": "FX Leaders",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/ethereum-price-prediction-high-leverage-1300-support",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "FX Leaders",
+     "url": "https://www.fxleaders.com/news/2026/12/15/bitcoin-slips-back-below-45000-as-macro-jitters-trigger-wave-of-liquidations/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-15T10:18-05:00",
+    "headline": "Bitcoin slides to about $44,000, a nine-day low, as spot bitcoin ETFs log $289 million of Monday outflows",
+    "summary": "Bitcoin fell to roughly $44,000 overnight amid an equities selloff, a hawkish Fed outlook and year-end tax-loss harvesting. Spot bitcoin ETFs saw $289 million of net outflows Monday, a third straight day; ether ETFs lost $46.5 million. By mid-morning BTC was down about 4-5% on the day, ETH about 6%, XRP about 6%, SOL about 4%, with roughly $650-740 million of liquidations.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "VERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_eedfde",
+  "headline": "Ledger publishes postmortem on a Ledger OS randomness flaw that leaked signing keys in Bitcoin Taproot and seven other apps",
+  "summary": "Ledger's technical report says an OS random-number function returned values with the same six lowest bits, which some apps used as signature nonces, letting attackers recover keys from addresses that signed repeatedly. Affected: Bitcoin Taproot on older app versions plus Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps. Ledger ties about 1 BTC to potential exploitation; the fix reached all devices Dec 11, but users must move funds from addresses already used with affected apps.",
+  "detected_at": "2026-12-15T10:18-05:00",
+  "active_since": "2026-12-15T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-15T08:59-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 45000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+   "https://cryptobriefing.com/ledger-one-bitcoin-taproot-exploit/"
+  ],
+  "source_names": [
+   "The Block",
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/ledger-one-bitcoin-taproot-exploit/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/ledger-one-bitcoin-taproot-exploit/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/ledger-one-bitcoin-taproot-exploit/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Security advisory with small confirmed losses (~1 BTC); flaw first disclosed Dec 11 and already patched.",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Practical user-safety story: update and move funds to fresh addresses.",
+  "trigger": "Ledger postmortem",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_7fb64d",
+  "headline": "Researchers recover 410,566 private keys from weak signature nonces, exposing about $6.6 million across Bitcoin, Ethereum, Solana and Cardano",
+  "summary": "A research paper analyzing about 10.7 billion signatures recovered 410,566 private keys from predictable or reused nonces; exposed holdings were about $6.6 million, mostly in Bitcoin Taproot wallets.",
+  "detected_at": "2026-12-15T10:18-05:00",
+  "active_since": "2026-12-15T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC",
+   "ETH",
+   "SOL",
+   "ADA"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-15T01:14-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/crypto-signature-flaws-expose-6-6m-as-researchers-recover-410566-private-keys/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/crypto-signature-flaws-expose-6-6m-as-researchers-recover-410566-private-keys/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/crypto-signature-flaws-expose-6-6m-as-researchers-recover-410566-private-keys/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/crypto-signature-flaws-expose-6-6m-as-researchers-recover-410566-private-keys/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Research finding; small dollar exposure."
+  ],
+  "market_significance": "Ties into the Ledger nonce story and the wider key-security theme.",
+  "trigger": "crypto.news report on arXiv paper",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_00d1a0",
+  "headline": "ICP platform Menese Protocol loses 17,078 ICP (about $25,000) in a private-pool exploit and offers a 10% bounty",
+  "summary": "Menese Protocol says a bug in its own code let an attacker take 17,078 ICP from a private pool; it offered a 10% white-hat bounty for return by Dec 17.",
+  "detected_at": "2026-12-15T10:18-05:00",
+  "active_since": "2026-12-15T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "ICP"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-15T03:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 25100
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptotimes.io/2026/12/15/menese-protocol-exploit-17078-icp-stolen-from-private-pool-10-bounty-offered/"
+  ],
+  "source_names": [
+   "Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/15/menese-protocol-exploit-17078-icp-stolen-from-private-pool-10-bounty-offered/",
+    "name": "Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/15/menese-protocol-exploit-17078-icp-stolen-from-private-pool-10-bounty-offered/",
+    "name": "Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/15/menese-protocol-exploit-17078-icp-stolen-from-private-pool-10-bounty-offered/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small exploit, about $25,000.",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Minor.",
+  "trigger": "Crypto Times",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_c7b7bc",
+  "headline": "Swissquote and Taurus send a USDC transfer signed with a NIST post-quantum algorithm",
+  "summary": "Swiss bank Swissquote, with Taurus, completed a USDC transaction using a NIST-standard post-quantum signature algorithm, per The Block.",
+  "detected_at": "2026-12-15T10:18-05:00",
+  "active_since": "2026-12-15T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "USDC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Pilot-level announcement."
+  ],
+  "market_significance": "Part of the post-quantum theme.",
+  "trigger": "The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_7235be",
+  "headline": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+  "summary": "Chainlink is delivering real-time NYSE market data for stocks and ETFs to more than 70 blockchains, per The Block.",
+  "detected_at": "2026-12-15T10:18-05:00",
+  "active_since": "2026-12-15T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "LINK"
+  ],
+  "event_type": "partnership",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine partnership."
+  ],
+  "market_significance": "Tokenization data rails.",
+  "trigger": "The Block",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
