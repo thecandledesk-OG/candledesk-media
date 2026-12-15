@@ -113395,14 +113395,22 @@
    "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-14/",
    "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
    "https://thecompanychronicle.com/story/ether-bitcoin-evening-selloff-december-14-2026",
-   "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/"
+   "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/",
+   "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+   "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+   "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+   "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia"
   ],
   "source_names": [
    "CoinDesk",
    "The Daily Coins",
    "The Defiant",
    "The Company Chronicle",
-   "The Motley Fool"
+   "The Motley Fool",
+   "CoinDesk",
+   "The Block",
+   "Decrypt",
+   "Cointelegraph"
   ],
   "sources": [
    {
@@ -113439,6 +113447,34 @@
     "kind": "other",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -113476,15 +113512,43 @@
     "kind": "other",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 5,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "5 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -113520,6 +113584,34 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -113549,6 +113641,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-15T07:19-05:00",
+    "headline": "Bitcoin dips to about $43,700 overnight before bouncing near $45,300; about $742 million in crypto futures liquidated",
+    "summary": "Bitcoin fell to roughly $43,650-$43,700 overnight, a nine-day low, as a US tech selloff spread to Asia and the dollar index briefly topped 106. It recovered to about $45,300 by 7 AM ET, down about 3% over 24 hours (CoinDesk). Overnight the 24h drop reached about 7.3% (The Block). Ether is down about 4-5%, XRP about 3%, solana about 2%. CoinGlass data cited by CoinDesk shows about $742 million in liquidations, mostly longs. US spot bitcoin ETFs saw $289 million of net outflows on Monday.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 4,
     "verification": "VERIFIED"
    }
   ],
@@ -113994,6 +114095,332 @@
   ],
   "market_significance": "Signals state pushback on federal crypto exchange rules",
   "trigger": "Comment window closing",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_f64608",
+  "headline": "Circle sets March 31, 2027 target to make USDC minting, admin and custody keys quantum-safe",
+  "summary": "Circle said in a blog post it aims to move sensitive keys for USDC, EURC, Arc, CCTP and other products to quantum-safe cryptography by March 31, 2027, and plans an open post-quantum key registry this week.",
+  "detected_at": "2026-12-15T07:19-05:00",
+  "active_since": "2026-12-15T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "USDC"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-15T05:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+   "https://www.circle.com/blog/circles-post-quantum-readiness-targets"
+  ],
+  "source_names": [
+   "The Block",
+   "Circle blog"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets",
+    "name": "Circle blog",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets",
+    "name": "Circle blog",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Circle blog",
+     "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Roadmap announcement, nothing goes live yet."
+  ],
+  "market_significance": "Largest regulated stablecoin issuer joins the industry-wide quantum push.",
+  "trigger": "Circle blog post",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_2e8e66",
+  "headline": "Ethereum staking exit queue is more than four times the entry queue after the selloff",
+  "summary": "About 1.45-1.5 million ETH is waiting to leave staking, roughly 26 days of wait, versus about 337,000 ETH waiting to enter, per validatorqueue data cited by The Block.",
+  "detected_at": "2026-12-15T07:19-05:00",
+  "active_since": "2026-12-15T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-15T07:03-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: On-chain data point, not an event."
+  ],
+  "market_significance": "Signals stakers heading for the exits.",
+  "trigger": "Validator queue data",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_3da5df",
+  "headline": "Vitalik Buterin proposes 160-bit security as Ethereum's long-term target against AI-driven cryptanalysis",
+  "summary": "Buterin argued on the Ethereum Magicians forum that 128-bit security may not hold up long term; 160 bits would raise data and computation by roughly 25-50%.",
+  "detected_at": "2026-12-15T07:19-05:00",
+  "active_since": "2026-12-15T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-15T02:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Proposal only."
+  ],
+  "market_significance": "Part of the wider security debate.",
+  "trigger": "Forum post",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_b813e0",
+  "headline": "24 US states sue the CFTC in Ohio federal court to block its new sports prediction-market rule",
+  "summary": "A bipartisan coalition of 24 states co-led by New York's attorney general sued the CFTC and chairman Michael Selig over the rule approved Dec. 4 that replaces a ban on sports event contracts with a case-by-case public-interest test, set to take effect Feb. 8, 2027.",
+  "detected_at": "2026-12-15T07:19-05:00",
+  "active_since": "2026-12-15T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-14T15:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
+   "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html"
+  ],
+  "source_names": [
+   "Cointelegraph",
+   "CNBC"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Prediction markets, not a direct crypto market event."
+  ],
+  "market_significance": "Escalates the state-federal fight over prediction markets.",
+  "trigger": "Lawsuit filed",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
