@@ -113393,12 +113393,16 @@
   "source_urls": [
    "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
    "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-14/",
-   "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400"
+   "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
+   "https://thecompanychronicle.com/story/ether-bitcoin-evening-selloff-december-14-2026",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/"
   ],
   "source_names": [
    "CoinDesk",
    "The Daily Coins",
-   "The Defiant"
+   "The Defiant",
+   "The Company Chronicle",
+   "The Motley Fool"
   ],
   "sources": [
    {
@@ -113421,6 +113425,20 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/ether-bitcoin-evening-selloff-december-14-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -113444,6 +113462,20 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/ether-bitcoin-evening-selloff-december-14-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
@@ -113474,6 +113506,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/ether-bitcoin-evening-selloff-december-14-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -113494,6 +113540,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-14T22:13-05:00",
+    "headline": "Evening selloff pushes bitcoin to $45,000 and ether to $1,365, lowest since Dec 6; ETH down about 4.5% on the day",
+    "summary": "Around 5 PM ET bitcoin touched $45,000 and ether fell 4.1% in an hour to $1,365 on Coinbase. By 8:23 PM ET BTC was about $45,638 (-3.2% 24h), ETH $1,392 (-4.5%), XRP $0.748 (-4.1%), SOL $55.74 (-2.1%). About $20 million of ether longs were liquidated in the hour; no confirmed trigger.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -113799,6 +113854,146 @@
   ],
   "market_significance": "Prediction market regulation.",
   "trigger": "CoinDesk search result",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_e55123",
+  "headline": "NYC Council threatens Polymarket with a subpoena at a heated prediction market hearing",
+  "summary": "Council Speaker Julie Menin threatened to subpoena Polymarket at a five-hour hearing where Kalshi, Polymarket, Coinbase, Novig and Gemini Titan executives were questioned about sports betting and minors.",
+  "detected_at": "2026-12-14T22:13-05:00",
+  "active_since": "2026-12-14T22:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-14T18:59-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Local hearing, no action taken yet"
+  ],
+  "market_significance": "Adds to state and city pressure on prediction markets",
+  "trigger": "City council hearing",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261214_564568",
+  "headline": "California, New York, Illinois and Washington urge the CFTC to withdraw its crypto exchange registration proposal",
+  "summary": "The four states filed a joint comment letter on Dec 14, the last day of the comment window, saying the CFTC proposal exceeds its authority and would let crypto exchanges sidestep state licensing and consumer protections.",
+  "detected_at": "2026-12-14T22:13-05:00",
+  "active_since": "2026-12-14T22:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-14T16:59-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://wisevoter.com/world/us/2026/12/14/four-states-urge-cftc-withdraw-crypto-proposal"
+  ],
+  "source_names": [
+   "WiseVoter"
+  ],
+  "sources": [
+   {
+    "url": "https://wisevoter.com/world/us/2026/12/14/four-states-urge-cftc-withdraw-crypto-proposal",
+    "name": "WiseVoter",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://wisevoter.com/world/us/2026/12/14/four-states-urge-cftc-withdraw-crypto-proposal",
+    "name": "WiseVoter",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "WiseVoter",
+     "url": "https://wisevoter.com/world/us/2026/12/14/four-states-urge-cftc-withdraw-crypto-proposal",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Comment letter on a pending proposal, not a decision"
+  ],
+  "market_significance": "Signals state pushback on federal crypto exchange rules",
+  "trigger": "Comment window closing",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
