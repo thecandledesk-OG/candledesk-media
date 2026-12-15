@@ -113431,7 +113431,8 @@
    "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
    "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
    "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-   "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia"
+   "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
+   "https://www.sec.gov/Archives/edgar/data/0002055592/000110465926132152/tm2630565-1_s3.htm"
   ],
   "source_names": [
    "CoinDesk",
@@ -113442,7 +113443,8 @@
    "CoinDesk",
    "The Block",
    "Decrypt",
-   "Cointelegraph"
+   "Cointelegraph",
+   "SEC EDGAR (Gemini S-3)"
   ],
   "sources": [
    {
@@ -113506,6 +113508,13 @@
     "name": "Cointelegraph",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/0002055592/000110465926132152/tm2630565-1_s3.htm",
+    "name": "SEC EDGAR (Gemini S-3)",
+    "kind": "primary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -113571,6 +113580,13 @@
     "name": "Cointelegraph",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/0002055592/000110465926132152/tm2630565-1_s3.htm",
+    "name": "SEC EDGAR (Gemini S-3)",
+    "kind": "primary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -113644,6 +113660,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "SEC EDGAR (Gemini S-3)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002055592/000110465926132152/tm2630565-1_s3.htm",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
     }
    ]
   },
@@ -113682,6 +113705,42 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 4,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-15T13:24-05:00",
+    "headline": "Bitcoin slips below $45,000 as stocks fall and spot bitcoin ETFs post a third day of outflows",
+    "summary": "Bitcoin traded around $44,000-$45,600 on Dec 15, down roughly 3-4% over 24 hours after touching about $44,000 overnight, its lowest in nine days. Spot bitcoin ETFs saw $289 million of net outflows Monday, a third straight day; ether ETFs lost $46.5 million. Ether, XRP and solana fell about 2-4%. Analysts cite equity weakness, liquidations and year-end tax-loss selling.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-15T13:24-05:00",
+    "headline": "Gemini says it may sell bitcoin to meet redemptions on a proposed $50 million retail yield note",
+    "summary": "Gemini filed to offer up to $50 million of 'Premium Yield Notes' to retail investors to fund margin loans, and CoinDesk reports the filing says it may sell bitcoin to meet redemptions.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-15T13:24-05:00",
+    "headline": "Kraken pulls its backing from a $345 million SPAC",
+    "summary": "CoinDesk reports Kraken has withdrawn its backing from the $345 million blank-check company KRAKacquisition it helped launch.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-15T13:24-05:00",
+    "headline": "Sen. Warren presses the Trump administration's banking regulator over World Liberty Financial",
+    "summary": "CoinDesk reports Sen. Elizabeth Warren questioned the administration's top banking official about World Liberty Financial at a hearing on Dec 15.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "VERIFIED"
    }
   ],
@@ -115063,6 +115122,149 @@
   "related_story_ids": [],
   "updates": [],
   "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_ae7522",
+  "headline": "SEC staff gives WisdomTree no-action relief to issue tokenized shares of a 500-company ETF",
+  "summary": "On Dec 15 the SEC's Division of Investment Management issued a staff no-action letter letting WisdomTree's proposed WisdomTree 500 Digital ETF issue both traditional and onchain shares in the same fund, with the same NAV, voting and distribution rights and one-for-one conversion. WisdomTree says the issuer-sponsored model could be used by other 1940 Act ETFs. It is staff relief, not a Commission rule.",
+  "detected_at": "2026-12-15T13:24-05:00",
+  "active_since": "2026-12-15T13:24-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.8,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-15T10:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+   "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+   "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+   "https://cryptobriefing.com/wisdomtree-sec-no-action-letter-tokenized-etf/"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "The Block",
+   "SEC staff letter",
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+    "name": "SEC staff letter",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/wisdomtree-sec-no-action-letter-tokenized-etf/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+    "name": "SEC staff letter",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/wisdomtree-sec-no-action-letter-tokenized-etf/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "SEC staff letter",
+     "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/wisdomtree-sec-no-action-letter-tokenized-etf/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: First SEC staff relief for an issuer-sponsored tokenized share class of a 1940 Act ETF; a significant regulatory development for tokenization."
+  ],
+  "market_significance": "Sets a template other ETF issuers could follow to put fund shares onchain; US ETF assets are about $16 trillion.",
+  "trigger": "SEC staff no-action letter to WisdomTree, Dec 15, 2026",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b21871b354c4ab917280741",
+   "6b218723775bf43bef021964",
+   "6b218723701e6e971ebb7e90"
+  ],
   "needs_followup": false
  }
 ]

@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261215_ae7522",
+ "date_label": "DEC 15",
+ "headline": "SEC staff clears WisdomTree to put an ETF's shares onchain",
+ "sources": [
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization"
+  },
+  {
+   "name": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "The SEC's staff just cleared a way for a regular stock ETF to live on a blockchain, with tokenized shares carrying the same rights.",
+   "chunks": [
+    "SEC staff signs off",
+    "*ETF shares onchain*",
+    "Same rights"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "On Tuesday SEC staff sent WisdomTree a no action letter. Its planned five hundred Digital ETF can issue normal and tokenized shares in one fund, swappable one for one.",
+   "chunks": [
+    "*No-action letter*",
+    "500 Digital ETF",
+    "Swap one for one"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "CoinDesk · The Block"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. WisdomTree says other ETFs could copy this model, and American ETFs hold about sixteen trillion dollars.",
+   "chunks": [
+    "*A template*",
+    "Other ETFs could copy",
+    "About $16 trillion"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. This is staff relief for one fund, not a new SEC rule, and the fund itself hasn't launched yet.",
+   "chunks": [
+    "*Not a new rule*",
+    "One fund only",
+    "Not launched yet"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch for a launch date, which venues list the tokens, and whether other issuers ask for the same relief.",
+   "chunks": [
+    "*Launch date*",
+    "Which venues list it",
+    "Copycat requests"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
