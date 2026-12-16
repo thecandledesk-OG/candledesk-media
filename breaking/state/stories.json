@@ -116038,5 +116038,148 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261215_9efcd6",
+  "headline": "Two Solana DeFi exploits drain about $427,000 from Lavarage and Omnipair",
+  "summary": "Lavarage paused after the lending side of its SOL and USDC pools was drained for about $262K; Omnipair v1 lost about $165K from 26 pools to reserve-price manipulation, per CertiK, and offered a 10% bounty. No link between the two confirmed.",
+  "detected_at": "2026-12-15T22:18-05:00",
+  "active_since": "2026-12-15T22:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-14T16:12-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 427000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/solana-defi-exploits-lavarage-omnipair-427k/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/solana-defi-exploits-lavarage-omnipair-427k/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/solana-defi-exploits-lavarage-omnipair-427k/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/solana-defi-exploits-lavarage-omnipair-427k/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small losses well under the $10M hack threshold",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Ongoing run of small Solana DeFi exploits",
+  "trigger": "crypto.news report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_162503",
+  "headline": "CFTC holds its roundtable on moving derivatives markets to 24/7 trading",
+  "summary": "The CFTC hosted a public roundtable on Dec 15 on which asset classes are ready for 24/7 trading, risk management for round-the-clock clearing, and market structure needs. No rule or decision was announced.",
+  "detected_at": "2026-12-15T22:18-05:00",
+  "active_since": "2026-12-15T22:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-15T13:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cftc.gov/PressRoom/PressReleases/9332-26"
+  ],
+  "source_names": [
+   "CFTC"
+  ],
+  "sources": [
+   {
+    "url": "https://cftc.gov/PressRoom/PressReleases/9332-26",
+    "name": "CFTC",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cftc.gov/PressRoom/PressReleases/9332-26",
+    "name": "CFTC",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CFTC",
+     "url": "https://cftc.gov/PressRoom/PressReleases/9332-26",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Discussion event, no decision"
+  ],
+  "market_significance": "Signals where U.S. derivatives market hours may go",
+  "trigger": "CFTC press release",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
