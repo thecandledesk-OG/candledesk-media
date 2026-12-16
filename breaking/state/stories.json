@@ -112149,7 +112149,8 @@
    "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
    "https://coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
    "https://finfly.news/en/crypto/crypto-prices-2026-12-14",
-   "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
+   "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+   "https://www.cryptopolitan.com/strategy-halts-strc-sales-for-buybacks/"
   ],
   "source_names": [
    "The Block",
@@ -112158,7 +112159,8 @@
    "The Company Chronicle",
    "CoinDesk",
    "FinFly (CoinGecko data)",
-   "CoinDesk"
+   "CoinDesk",
+   "Cryptopolitan"
   ],
   "sources": [
    {
@@ -112207,6 +112209,13 @@
     "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
     "name": "CoinDesk",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptopolitan.com/strategy-halts-strc-sales-for-buybacks/",
+    "name": "Cryptopolitan",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -112258,6 +112267,13 @@
     "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
     "name": "CoinDesk",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptopolitan.com/strategy-halts-strc-sales-for-buybacks/",
+    "name": "Cryptopolitan",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -112318,6 +112334,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/strategy-halts-strc-sales-for-buybacks/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -112371,6 +112394,15 @@
     "headline": "Strategy buys 500 more bitcoin for $23.8 million, bringing its holdings to 853,500 BTC; Strive adds 99 BTC",
     "summary": "Strategy's Dec 14 8-K filing shows it bought 500 BTC between Dec 7 and 13 at an average of about $47,590, for 853,500 BTC total. Strive added 99 BTC.",
     "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-15T19:19-05:00",
+    "headline": "Strategy shares hit a 52-week low as the company keeps STRC sales paused and its mNAV sits near 1x",
+    "summary": "MSTR hit a 52-week low of about $56.59 on Tuesday. Strategy holds 853,500 BTC at an average cost of $75,392 and has not sold STRC through its at-the-market program since September, buying back $2.68 billion instead.",
+    "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
@@ -115477,16 +115509,34 @@
   },
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632"
+   "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+   "https://www.forbes.com/sites/digital-assets/2026/12/15/bitcoin-plunges-below-45000-as-interest-rate-concerns-roil-tech-stocks/",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "Forbes",
+   "Motley Fool"
   ],
   "sources": [
    {
     "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
     "name": "The Block",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.forbes.com/sites/digital-assets/2026/12/15/bitcoin-plunges-below-45000-as-interest-rate-concerns-roil-tech-stocks/",
+    "name": "Forbes",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/",
+    "name": "Motley Fool",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -115496,6 +115546,20 @@
     "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
     "name": "The Block",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.forbes.com/sites/digital-assets/2026/12/15/bitcoin-plunges-below-45000-as-interest-rate-concerns-roil-tech-stocks/",
+    "name": "Forbes",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/",
+    "name": "Motley Fool",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -115514,6 +115578,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/digital-assets/2026/12/15/bitcoin-plunges-below-45000-as-interest-rate-concerns-roil-tech-stocks/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -115526,7 +115604,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-15T19:19-05:00",
+    "headline": "Bitcoin drops to about $43,600, its lowest since Dec 6, before bouncing toward $45,500 as liquidations top $700 million",
+    "summary": "Bitcoin hit an intraday low near $43,630 on Coinbase on Tuesday, its lowest in more than a week, amid a tech-stock selloff, rate-hike worries and ETF outflows, then recovered toward $45,500. Ether, XRP and solana were roughly flat to slightly lower on the day.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -115664,6 +115752,286 @@
   ],
   "market_significance": "Political pressure on a Trump-linked crypto bank charter.",
   "trigger": "Senate hearing",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_d03604",
+  "headline": "Banque de France and Euroclear launch a tokenized commercial paper platform for a market of about €300 billion",
+  "summary": "Euroclear and the Banque de France launched a platform to issue tokenized short-term commercial paper in Paris, with eight issuers including Crédit Agricole expected in the first round this week.",
+  "detected_at": "2026-12-15T19:19-05:00",
+  "active_since": "2026-12-15T19:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.reuters.com/legal/transactional/euroclear-french-central-bank-tokenise-debt-latest-blockchain-push-2026-12-15/"
+  ],
+  "source_names": [
+   "Reuters"
+  ],
+  "sources": [
+   {
+    "url": "https://www.reuters.com/legal/transactional/euroclear-french-central-bank-tokenise-debt-latest-blockchain-push-2026-12-15/",
+    "name": "Reuters",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.reuters.com/legal/transactional/euroclear-french-central-bank-tokenise-debt-latest-blockchain-push-2026-12-15/",
+    "name": "Reuters",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/transactional/euroclear-french-central-bank-tokenise-debt-latest-blockchain-push-2026-12-15/",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: TradFi tokenization step, not directly market moving"
+  ],
+  "market_significance": "Institutional tokenization",
+  "trigger": "news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_fd9f9b",
+  "headline": "Evernorth's XRP treasury tops 500 million XRP",
+  "summary": "Evernorth held over 500 million XRP as of November 30, about 25 million more than at its Nasdaq debut, and plans to use the XRP Ledger lending protocol once it launches.",
+  "detected_at": "2026-12-15T19:19-05:00",
+  "active_since": "2026-12-15T19:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "XRP"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://thecryptobasic.com/2026/12/15/tcb-daily-edition-what-happened-in-crypto-on-december-15-2026/"
+  ],
+  "source_names": [
+   "The Crypto Basic"
+  ],
+  "sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/15/tcb-daily-edition-what-happened-in-crypto-on-december-15-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/15/tcb-daily-edition-what-happened-in-crypto-on-december-15-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/15/tcb-daily-edition-what-happened-in-crypto-on-december-15-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Incremental treasury update"
+  ],
+  "market_significance": "XRP treasury demand",
+  "trigger": "news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_f23cf1",
+  "headline": "Australia cancels crypto ATM operator Cryptolink's registration amid crackdown",
+  "summary": "Australian regulators cancelled the registration of crypto ATM provider Cryptolink as part of a wider crackdown on crypto kiosks.",
+  "detected_at": "2026-12-15T19:19-05:00",
+  "active_since": "2026-12-15T19:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.55,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.bloomberg.com/news/articles/2026-12-15/australia-axes-crypto-atm-provider-s-registration-amid-crackdown"
+  ],
+  "source_names": [
+   "Bloomberg"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-axes-crypto-atm-provider-s-registration-amid-crackdown",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-axes-crypto-atm-provider-s-registration-amid-crackdown",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-axes-crypto-atm-provider-s-registration-amid-crackdown",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Local regulatory action"
+  ],
+  "market_significance": "Crypto ATM crackdown",
+  "trigger": "news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261215_84e7d0",
+  "headline": "UK Treasury Committee opens an inquiry into stablecoins, tokenisation and the digital pound",
+  "summary": "The UK Parliament's Treasury Committee launched a new inquiry into digital assets in financial services, covering stablecoins, tokenisation and a digital pound.",
+  "detected_at": "2026-12-15T19:19-05:00",
+  "active_since": "2026-12-15T19:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/"
+  ],
+  "source_names": [
+   "UK Parliament"
+  ],
+  "sources": [
+   {
+    "url": "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/",
+    "name": "UK Parliament",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/",
+    "name": "UK Parliament",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "UK Parliament",
+     "url": "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Inquiry launch, no rule change"
+  ],
+  "market_significance": "UK policy direction",
+  "trigger": "news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
