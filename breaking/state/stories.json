@@ -112447,6 +112447,15 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-16T13:19-05:00",
+    "headline": "Strategy's bitcoin 'floor price' falls to $16,152 after $3.7 billion of STRC buybacks",
+    "summary": "The bitcoin price Strategy needs to cover its net debt and preferred claims fell 36% from a May peak of $25,414 to $16,152, mainly from about $3.71B of STRC preferred buybacks funded largely by common stock sales.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -112856,11 +112865,13 @@
   "emergency": false,
   "source_urls": [
    "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
-   "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says"
+   "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says",
+   "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
   ],
   "source_names": [
    "TRM Labs",
-   "Bloomberg"
+   "Bloomberg",
+   "TechCrunch"
   ],
   "sources": [
    {
@@ -112875,6 +112886,13 @@
     "name": "Bloomberg",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+    "name": "TechCrunch",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -112892,15 +112910,22 @@
     "kind": "secondary",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+    "name": "TechCrunch",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "TRM Labs",
@@ -112915,6 +112940,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -112926,7 +112958,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-16T13:19-05:00",
+    "headline": "TRM Labs: North Korean hackers stole a record $7.4 billion in crypto in 2026",
+    "summary": "TechCrunch reports TRM Labs data showing North Korea behind $7.4B of 2026 crypto thefts, over 83% of the total, driven by the $6.36B Binance theft.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -115558,7 +115600,9 @@
    "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
    "https://cryptoticker.io/en/crypto-market-december-16-2026/",
    "https://fortune.com/article/price-of-bitcoin-12-16-2026/",
-   "https://cryptobriefing.com/bitcoins-quantum-defense-milestone-shrincs-becomes-bip-363/"
+   "https://cryptobriefing.com/bitcoins-quantum-defense-milestone-shrincs-becomes-bip-363/",
+   "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+   "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
   ],
   "source_names": [
    "The Block",
@@ -115569,7 +115613,9 @@
    "CoinDesk",
    "CryptoTicker",
    "Fortune",
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "The Block",
+   "Decrypt"
   ],
   "sources": [
    {
@@ -115633,6 +115679,20 @@
     "name": "Crypto Briefing",
     "kind": "other",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -115699,15 +115759,29 @@
     "kind": "other",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 3,
+   "independent_sources": 4,
    "has_primary": false,
    "score": 0.8,
-   "reason": "3 independent credible sources confirm it (no primary source yet)",
+   "reason": "4 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
@@ -115771,6 +115845,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -115827,6 +115915,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-16T13:19-05:00",
+    "headline": "Bitcoin slides toward $43,000 as spot ETF outflows hit about $778 million; ether, XRP and solana down 2-5%",
+    "summary": "Bitcoin briefly dipped below $43,000 and was down about 4-5% on the day; U.S. spot bitcoin ETFs saw about $778 million of net outflows over four sessions. Ether fell about 5%, XRP and solana about 2-3.5%. Fear and Greed index at extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -117339,6 +117436,219 @@
   ],
   "market_significance": "Prediction-market crackdown spreads.",
   "trigger": "CoinDesk",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_6f894d",
+  "headline": "Initia loses about $3.5 million in USDC in a MoveVM exploit, its third attack in under two months; L1 halted",
+  "summary": "An attacker abused a MoveVM flaw to impersonate Initia's governance address, lift USDC route rate limits and bridge about $3.5M out; Initia halted its L1 and several rollups. Total lost across three attacks about $6.8M.",
+  "detected_at": "2026-12-16T13:19-05:00",
+  "active_since": "2026-12-16T13:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "INIT"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-16T07:56-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 3500000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Loss below $10M hack threshold; not a major asset",
+   "hack rule: about $4M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Repeat exploit on a smaller L1",
+  "trigger": "News scan",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_d6516e",
+  "headline": "CryptoQuant: bitcoin supply exposed to quantum risk drops by 919,000 BTC as exchanges move coins",
+  "summary": "Bitcoin exposed to potential quantum risk fell by 919,000 BTC between Dec. 3 and Dec. 13 to 6.35 million BTC, about 31.6% of supply, mostly because Binance and Upbit moved coins to new addresses.",
+  "detected_at": "2026-12-16T13:19-05:00",
+  "active_since": "2026-12-16T13:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-16T13:12-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Data report, no market-moving event"
+  ],
+  "market_significance": "Quantum-safety theme",
+  "trigger": "News scan",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_69e131",
+  "headline": "AI-assisted paper claims a theoretical advance against Bitcoin's elliptic-curve cryptography; experts say it is not a practical threat",
+  "summary": "A Tsinghua researcher using OpenAI's Codex proposed a classical algorithm for the elliptic curve discrete log problem; cryptographers say it does not practically threaten secp256k1.",
+  "detected_at": "2026-12-16T13:19-05:00",
+  "active_since": "2026-12-16T13:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-16T08:55-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Theoretical research, no practical impact"
+  ],
+  "market_significance": "Quantum/crypto-security theme",
+  "trigger": "News scan",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
