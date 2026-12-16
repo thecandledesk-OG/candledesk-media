@@ -1,0 +1,32 @@
+{
+ "story_id": "st_20261216_a74322",
+ "date_label": "DEC 16",
+ "headline": "Coinbase puts 11 BlackRock ETFs onchain",
+ "sources": [
+  {"name": "CoinDesk", "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base"},
+  {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"},
+  {"name": "Decrypt", "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"}
+ ],
+ "scenes": [
+  {"beat": "hook", "who": "ledger",
+   "vo": "Eleven BlackRock ETFs, including its bitcoin fund, can now trade on a blockchain around the clock.",
+   "chunks": ["*11 BlackRock ETFs*", "Now onchain", "Trading *24/7*"]},
+  {"beat": "what_happened", "who": "ledger",
+   "vo": "Here's what changed. On Wednesday Coinbase launched tokens on its Base network that track eleven BlackRock ETFs. Each token is backed by a real ETF share held with a regulated custodian.",
+   "chunks": ["Coinbase *on Base*", "Tracks 11 ETFs", "*Backed one for one*"],
+   "stat": {"label": "Sources", "text": "CoinDesk · The Block · Decrypt"}},
+  {"beat": "why_it_matters", "who": "bruno",
+   "vo": "Here's why traders are watching it. The world's biggest asset manager now has funds trading onchain, and Coinbase says its tokenized stocks have topped eleven billion dollars in trading.",
+   "chunks": ["*Biggest asset manager*", "Now onchain", "*$11B+* traded"]},
+  {"beat": "why_it_matters", "who": "ursa",
+   "vo": "The catch. These are Coinbase products, not actual fund shares, and Americans can't buy them. It's only for eligible investors outside the United States.",
+   "chunks": ["*Not fund shares*", "Coinbase-issued", "*No US buyers*"]},
+  {"beat": "watch_next", "who": "moby",
+   "vo": "Here's what happens next. Watch how much trading these tokens actually get, and whether other fund giants follow.",
+   "chunks": ["*Real volume?*", "Other fund giants", "*Who follows next*"]},
+  {"beat": "cta", "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"}
+ ]
+}
