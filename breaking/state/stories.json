@@ -112150,7 +112150,8 @@
    "https://coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
    "https://finfly.news/en/crypto/crypto-prices-2026-12-14",
    "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
-   "https://www.cryptopolitan.com/strategy-halts-strc-sales-for-buybacks/"
+   "https://www.cryptopolitan.com/strategy-halts-strc-sales-for-buybacks/",
+   "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks"
   ],
   "source_names": [
    "The Block",
@@ -112160,7 +112161,8 @@
    "CoinDesk",
    "FinFly (CoinGecko data)",
    "CoinDesk",
-   "Cryptopolitan"
+   "Cryptopolitan",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -112217,6 +112219,13 @@
     "name": "Cryptopolitan",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -112275,6 +112284,13 @@
     "name": "Cryptopolitan",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -112341,6 +112357,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -112402,6 +112425,15 @@
     "at": "2026-12-15T19:19-05:00",
     "headline": "Strategy shares hit a 52-week low as the company keeps STRC sales paused and its mNAV sits near 1x",
     "summary": "MSTR hit a 52-week low of about $56.59 on Tuesday. Strategy holds 853,500 BTC at an average cost of $75,392 and has not sold STRC through its at-the-market program since September, buying back $2.68 billion instead.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-16T07:23-05:00",
+    "headline": "Strategy's bitcoin floor price falls to about $16,152 after STRC preferred buybacks",
+    "summary": "CoinDesk reports Strategy's STRC buybacks cut its bitcoin floor price to about $16,152, down about 36% since May.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -115511,12 +115543,16 @@
   "source_urls": [
    "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
    "https://www.forbes.com/sites/digital-assets/2026/12/15/bitcoin-plunges-below-45000-as-interest-rate-concerns-roil-tech-stocks/",
-   "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/"
+   "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/",
+   "https://www.tokenpost.com/news/investing/76614",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
   ],
   "source_names": [
    "The Block",
    "Forbes",
-   "Motley Fool"
+   "Motley Fool",
+   "TokenPost",
+   "KuCoin daily report"
   ],
   "sources": [
    {
@@ -115536,6 +115572,20 @@
    {
     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/",
     "name": "Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/76614",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026",
+    "name": "KuCoin daily report",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -115559,6 +115609,20 @@
    {
     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/",
     "name": "Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/76614",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026",
+    "name": "KuCoin daily report",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -115592,6 +115656,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/76614",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin daily report",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -115610,6 +115688,15 @@
     "headline": "Bitcoin drops to about $43,600, its lowest since Dec 6, before bouncing toward $45,500 as liquidations top $700 million",
     "summary": "Bitcoin hit an intraday low near $43,630 on Coinbase on Tuesday, its lowest in more than a week, amid a tech-stock selloff, rate-hike worries and ETF outflows, then recovered toward $45,500. Ether, XRP and solana were roughly flat to slightly lower on the day.",
     "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-16T07:23-05:00",
+    "headline": "Bitcoin slides below $44,000 as stocks and the dollar rise; ether, XRP and solana down about 2-3%",
+    "summary": "Bitcoin traded near $43,900 early Wednesday, down about 4% in 24 hours, its lowest in weeks. Ether fell about 2% to near $1,373, XRP about 2.7% to $0.73 and solana about 1.9% to $55. U.S. retail sales data is due today.",
+    "new_development": true,
     "level": "NORMAL",
     "sources_added": 2,
     "verification": "UNVERIFIED"
@@ -116175,6 +116262,474 @@
   ],
   "market_significance": "Signals where U.S. derivatives market hours may go",
   "trigger": "CFTC press release",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_6304ed",
+  "headline": "Kraken hits deposit and withdrawal delays for bitcoin, Lightning, USD and EUR; fix applied after about 40 minutes",
+  "summary": "Kraken's status page reported deposit and withdrawal delays starting 03:54 UTC Dec 16; a fix was applied at 04:34 UTC and is being monitored. Trading was not reported affected.",
+  "detected_at": "2026-12-16T07:23-05:00",
+  "active_since": "2026-12-16T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-15T22:54-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://status.kraken.com/",
+   "https://www.tokenpost.com/news/business/76299"
+  ],
+  "source_names": [
+   "Kraken Status",
+   "TokenPost"
+  ],
+  "sources": [
+   {
+    "url": "https://status.kraken.com/",
+    "name": "Kraken Status",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/business/76299",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://status.kraken.com/",
+    "name": "Kraken Status",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/business/76299",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Kraken Status",
+     "url": "https://status.kraken.com/",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/business/76299",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Short funding delay at one exchange, already fixed; not a network outage"
+  ],
+  "market_significance": "Minor operational incident",
+  "trigger": "news aggregator",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_e6c507",
+  "headline": "Ark Invest buys about $8.1 million each of Coinbase and Circle shares as both hit 52-week lows",
+  "summary": "Cathie Wood's Ark Invest added roughly $8.1 million each of Coinbase and Circle stock as both traded at 52-week lows.",
+  "detected_at": "2026-12-16T07:23-05:00",
+  "active_since": "2026-12-16T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-16T01:34-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+   "https://cryptobriefing.com/ark-invest-buys-coinbase-circle-shares/"
+  ],
+  "source_names": [
+   "The Block",
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/ark-invest-buys-coinbase-circle-shares/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/ark-invest-buys-coinbase-circle-shares/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/ark-invest-buys-coinbase-circle-shares/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine fund trade"
+  ],
+  "market_significance": "Institutional buying of crypto equities into weakness",
+  "trigger": "The Block feed",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_338fe7",
+  "headline": "Court sets a Jan. 8 oral ruling on Roman Storm's acquittal motion in the Tornado Cash case",
+  "summary": "A U.S. court will rule orally on January 8 on Tornado Cash developer Roman Storm's motion for acquittal.",
+  "detected_at": "2026-12-16T07:23-05:00",
+  "active_since": "2026-12-16T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-15T23:23-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Scheduling step"
+  ],
+  "market_significance": "Developer liability case",
+  "trigger": "The Block feed",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_4a6da2",
+  "headline": "Curve Finance adds Chainlink to its Block Oracle alongside LayerZero",
+  "summary": "Curve Finance added Chainlink as a provider for its Block Oracle, next to LayerZero.",
+  "detected_at": "2026-12-16T07:23-05:00",
+  "active_since": "2026-12-16T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "CRV",
+   "LINK"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-16T06:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Minor integration"
+  ],
+  "market_significance": "DeFi infrastructure",
+  "trigger": "The Block feed",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_a5ed75",
+  "headline": "Nasdaq clears a listing path for GraniteShares 3x bitcoin and ether ETPs, pending registration",
+  "summary": "Nasdaq cleared a listing path for GraniteShares' triple-leveraged bitcoin and ether products; they still need an effective registration.",
+  "detected_at": "2026-12-16T07:23-05:00",
+  "active_since": "2026-12-16T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "etf",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/nasdaq-graniteshares-3x-bitcoin-ethereum-etps/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/nasdaq-graniteshares-3x-bitcoin-ethereum-etps/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/nasdaq-graniteshares-3x-bitcoin-ethereum-etps/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/nasdaq-graniteshares-3x-bitcoin-ethereum-etps/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Leveraged product listing step, not yet effective"
+  ],
+  "market_significance": "More leveraged crypto ETPs",
+  "trigger": "aggregator",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_28e017",
+  "headline": "Kalshi agrees to pay $150,000 to settle a Michigan contempt motion",
+  "summary": "Prediction market Kalshi agreed to pay $150,000 to settle a contempt motion in Michigan.",
+  "detected_at": "2026-12-16T07:23-05:00",
+  "active_since": "2026-12-16T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-15T22:49-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small settlement"
+  ],
+  "market_significance": "Prediction market legal fight",
+  "trigger": "The Block feed",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
