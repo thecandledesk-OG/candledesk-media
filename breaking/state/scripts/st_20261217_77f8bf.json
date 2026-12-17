@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261217_77f8bf",
+ "date_label": "DEC 17",
+ "headline": "Zcash turns on quantum-resistant signatures for public addresses",
+ "sources": [
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch"
+  },
+  {
+   "name": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "Zcash just switched on quantum-resistant signatures on its live network. Here's what changed.",
+   "chunks": [
+    "Zcash upgrade is live",
+    "*Quantum-resistant*",
+    "On mainnet now"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "Network Upgrade Eight activated overnight. It adds a new kind of public, transparent address signed with Bonsai, a hash-based scheme built to hold up against future quantum computers.",
+   "chunks": [
+    "Network Upgrade Eight",
+    "*New public addresses*",
+    "Hash-based signatures"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "CoinDesk \u00b7 The Block"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. Quantum risk has been the big security story this month, and Zcash is one of the first major coins to put a defense on its live chain.",
+   "chunks": [
+    "Quantum risk in focus",
+    "*Among the first*",
+    "Live, not a test"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. Private, shielded funds get no quantum protection yet. And users have to move coins to the new addresses themselves. So far, almost nobody has.",
+   "chunks": [
+    "Shielded not covered",
+    "*Opt-in addresses*",
+    "Few users so far"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Developers are aiming for a shielded upgrade in January. Watch whether it ships on time, and how fast users adopt the new addresses.",
+   "chunks": [
+    "Shielded upgrade next",
+    "*Targeted for January*",
+    "Watch adoption"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
