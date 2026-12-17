@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261217_66f0df",
+ "date_label": "DEC 17",
+ "headline": "EU bans transactions with KuCoin Global in new Russia sanctions",
+ "sources": [
+  {
+   "name": "KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision"
+  },
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "The European Union just banned transactions with crypto exchange KuCoin. If you live in the EU, here's what changed.",
+   "chunks": [
+    "EU bans KuCoin dealings",
+    "*Transaction ban*",
+    "EU users affected"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "The ban is part of the EU's twenty-second Russia sanctions package, adopted today. KuCoin says it's not an asset freeze, but EU users should withdraw before January seventh.",
+   "chunks": [
+    "Russia sanctions package",
+    "*Not an asset freeze*",
+    "Withdraw by January 7"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "KuCoin · CoinDesk"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. KuCoin says users outside the EU see no change, and its Austrian company isn't covered.",
+   "chunks": [
+    "Non-EU users unaffected",
+    "*Austrian arm separate*",
+    "Per KuCoin"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. KuCoin says EU law now blocks deposits and withdrawals, and other platforms or banks may refuse transfers to or from it.",
+   "chunks": [
+    "Deposits and withdrawals",
+    "*Transfers may be blocked*",
+    "Holiday deadline"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. KuCoin says it will challenge the decision, including at the EU's top court. Watch for the Council's response and whether the January deadline holds.",
+   "chunks": [
+    "Court challenge planned",
+    "*EU's top court*",
+    "Watch January 7"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
