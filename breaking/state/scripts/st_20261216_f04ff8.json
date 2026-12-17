@@ -1,0 +1,32 @@
+{
+ "story_id": "st_20261216_f04ff8",
+ "date_label": "DEC 16",
+ "headline": "SEC staff: some DeFi lending pools aren't securities",
+ "sources": [
+  {"name": "SEC", "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626"},
+  {"name": "The Block", "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"},
+  {"name": "Crypto Briefing", "url": "https://cryptobriefing.com/sec-crypto-lending-pools-not-securities/"}
+ ],
+ "scenes": [
+  {"beat": "hook", "who": "ledger",
+   "vo": "SEC staff just said some crypto lending pools are not securities.",
+   "chunks": ["*SEC staff*", "Crypto lending pools", "*Not securities*"]},
+  {"beat": "what_happened", "who": "ledger",
+   "vo": "Here's what changed. On Wednesday, the SEC's corporate finance staff said open, onchain pools that lend crypto like bitcoin or ether don't need securities registration, as long as no one controls the returns.",
+   "chunks": ["Open onchain pools", "*No registration*", "If no one controls"],
+   "stat": {"label": "Sources", "text": "SEC · The Block"}},
+  {"beat": "why_it_matters", "who": "bruno",
+   "vo": "Here's why traders are watching it. It's the first time SEC staff have said this about DeFi lending, after similar statements on staking and mining.",
+   "chunks": ["*First for DeFi*", "Lending pools", "After *staking*"]},
+  {"beat": "why_it_matters", "who": "ursa",
+   "vo": "The catch. This is a staff view, not a rule. The SEC itself hasn't approved it, it has no legal force, and pools where someone can change the settings may not qualify.",
+   "chunks": ["*Staff view only*", "No legal force", "*Strict conditions*"]},
+  {"beat": "watch_next", "who": "moby",
+   "vo": "Here's what happens next. Watch whether the full commission backs it, and how big lending protocols respond.",
+   "chunks": ["*Full SEC vote?*", "Lending protocols", "*How they respond*"]},
+  {"beat": "cta", "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"}
+ ]
+}

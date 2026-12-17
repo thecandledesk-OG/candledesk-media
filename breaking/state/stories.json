@@ -115603,7 +115603,8 @@
    "https://cryptobriefing.com/bitcoins-quantum-defense-milestone-shrincs-becomes-bip-363/",
    "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
    "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-   "https://kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+   "https://kucoin.com/news/articles/crypto-daily-market-report-december-16-2026",
+   "https://www.coindesk.com/prices/"
   ],
   "source_names": [
    "The Block",
@@ -115617,7 +115618,8 @@
    "Crypto Briefing",
    "The Block",
    "Decrypt",
-   "KuCoin News"
+   "KuCoin News",
+   "CoinDesk prices"
   ],
   "sources": [
    {
@@ -115703,6 +115705,13 @@
     "kind": "other",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.coindesk.com/prices/",
+    "name": "CoinDesk prices",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -115789,6 +115798,13 @@
     "kind": "other",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://www.coindesk.com/prices/",
+    "name": "CoinDesk prices",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
@@ -115882,6 +115898,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk prices",
+     "url": "https://www.coindesk.com/prices/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -115974,6 +115997,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-16T19:19-05:00",
+    "headline": "Bitcoin steadies near $44,000 after a 4% drop as spot ETF outflows continue; ether, XRP and solana edge higher",
+    "summary": "Bitcoin fell about 4% to around $43,200 on Wednesday morning as spot bitcoin ETFs saw roughly $778 million of net outflows from December 10 to 15, then recovered to about $44,000, up about 1% on CoinDesk's 24-hour figure. Ether is near $1,358 (+2%), XRP $0.73 (+0.7%), solana $54 (+1.6%).",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -117699,6 +117731,243 @@
   ],
   "market_significance": "Quantum/crypto-security theme",
   "trigger": "News scan",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_f04ff8",
+  "headline": "SEC staff says permissionless onchain lending pools for non-security crypto assets do not involve securities",
+  "summary": "The SEC's Division of Corporation Finance published a staff statement on December 16 saying covered onchain lending pool activities, where anyone can supply or borrow non-security crypto assets through immutable or non-privileged smart contracts, are not offers or sales of securities, so participants do not need to register those transactions. It is staff guidance only: the Commission has neither approved nor disapproved it and it has no legal force.",
+  "detected_at": "2026-12-16T19:19-05:00",
+  "active_since": "2026-12-16T19:19-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.9,
+  "assets": [
+   "TOTAL_MARKET",
+   "ETH"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-16T17:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+   "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+   "https://cryptobriefing.com/sec-crypto-lending-pools-not-securities/"
+  ],
+  "source_names": [
+   "SEC Division of Corporation Finance",
+   "The Block",
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+    "name": "SEC Division of Corporation Finance",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/sec-crypto-lending-pools-not-securities/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+    "name": "SEC Division of Corporation Finance",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/sec-crypto-lending-pools-not-securities/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": true,
+   "score": 1.0,
+   "reason": "2 independent credible sources confirm it (incl. a primary source)",
+   "sources_checked": [
+    {
+     "name": "SEC Division of Corporation Finance",
+     "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/sec-crypto-lending-pools-not-securities/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Official SEC staff position covering DeFi lending pools; confirmed on sec.gov and by The Block and Crypto Briefing."
+  ],
+  "market_significance": "First SEC staff view that permissionless DeFi lending (Aave-style pools) is outside securities registration, following earlier staking and mining statements. Non-binding.",
+  "trigger": "sec.gov statement published Dec 16, 2026; The Block report 5:35 PM ET",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b232bb3ee13432a339bcd87",
+   "6b232bbaee13432a339bce4c",
+   "6b232bbbb6be098f594342f5"
+  ],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_e6f738",
+  "headline": "Robinhood files with the OCC for a national trust bank charter to offer crypto custody",
+  "summary": "Robinhood applied to the OCC for a Robinhood National Trust Bank charter that would provide fiduciary crypto custody for its customers if approved. It is an application, not an approval; Robinhood withdrew an earlier bank charter bid in 2019.",
+  "detected_at": "2026-12-16T19:19-05:00",
+  "active_since": "2026-12-16T19:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-16T14:20-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+   "https://www.fa-mag.com/news/robinhood-applies-to-become-a-national-trust-bank-in-the-u-s-89620.html",
+   "https://x.com/EleanorTerrett/status/2133229756179009579"
+  ],
+  "source_names": [
+   "The Block",
+   "Financial Advisor Magazine",
+   "Eleanor Terrett on X"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fa-mag.com/news/robinhood-applies-to-become-a-national-trust-bank-in-the-u-s-89620.html",
+    "name": "Financial Advisor Magazine",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/EleanorTerrett/status/2133229756179009579",
+    "name": "Eleanor Terrett on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fa-mag.com/news/robinhood-applies-to-become-a-national-trust-bank-in-the-u-s-89620.html",
+    "name": "Financial Advisor Magazine",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/EleanorTerrett/status/2133229756179009579",
+    "name": "Eleanor Terrett on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Financial Advisor Magazine",
+     "url": "https://www.fa-mag.com/news/robinhood-applies-to-become-a-national-trust-bank-in-the-u-s-89620.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Eleanor Terrett on X",
+     "url": "https://x.com/EleanorTerrett/status/2133229756179009579",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Charter application only; OCC has received dozens of similar applications."
+  ],
+  "market_significance": "Another big broker seeking a federal crypto custody charter.",
+  "trigger": "The Block report Dec 16, 2:21 PM ET",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
