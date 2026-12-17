@@ -115604,7 +115604,9 @@
    "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
    "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
    "https://kucoin.com/news/articles/crypto-daily-market-report-december-16-2026",
-   "https://www.coindesk.com/prices/"
+   "https://www.coindesk.com/prices/",
+   "https://www.blockchain.com/prices",
+   "https://thecryptobasic.com/2026/12/16/bitcoin-crashes-below-43000-as-ethereum-loses-1320-xrp-falls-toward-0-72-and-solana-drops-below-54/"
   ],
   "source_names": [
    "The Block",
@@ -115619,7 +115621,9 @@
    "The Block",
    "Decrypt",
    "KuCoin News",
-   "CoinDesk prices"
+   "CoinDesk prices",
+   "Blockchain.com",
+   "The Crypto Basic"
   ],
   "sources": [
    {
@@ -115710,6 +115714,20 @@
     "url": "https://www.coindesk.com/prices/",
     "name": "CoinDesk prices",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.blockchain.com/prices",
+    "name": "Blockchain.com",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/16/bitcoin-crashes-below-43000-as-ethereum-loses-1320-xrp-falls-toward-0-72-and-solana-drops-below-54/",
+    "name": "The Crypto Basic",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -115803,6 +115821,20 @@
     "url": "https://www.coindesk.com/prices/",
     "name": "CoinDesk prices",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.blockchain.com/prices",
+    "name": "Blockchain.com",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/16/bitcoin-crashes-below-43000-as-ethereum-loses-1320-xrp-falls-toward-0-72-and-solana-drops-below-54/",
+    "name": "The Crypto Basic",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -115905,6 +115937,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Blockchain.com",
+     "url": "https://www.blockchain.com/prices",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/16/bitcoin-crashes-below-43000-as-ethereum-loses-1320-xrp-falls-toward-0-72-and-solana-drops-below-54/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -116006,6 +116052,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-16T22:13-05:00",
+    "headline": "Bitcoin dips toward $44,000 as four days of spot ETF outflows weigh; ether, XRP and solana down 1-2%",
+    "summary": "Bitcoin trades near $44,000, down under 1% on the day after briefly falling below $43,000, with ether about 2% lower and XRP and solana down 1-2%. US spot bitcoin ETFs saw a fourth straight session of outflows.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -117968,6 +118023,99 @@
   ],
   "market_significance": "Another big broker seeking a federal crypto custody charter.",
   "trigger": "The Block report Dec 16, 2:21 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261216_c17de3",
+  "headline": "SEC and CFTC agree to coordinate examinations with FINRA and NFA",
+  "summary": "At a Dec. 15 summit the SEC, CFTC, FINRA and NFA agreed to meet regularly and coordinate certain shared examinations as part of harmonization; no new crypto rules were announced.",
+  "detected_at": "2026-12-16T22:13-05:00",
+  "active_since": "2026-12-16T22:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.9,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-15T14:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "https://cryptotimes.io/2026/12/16/sec-cftc-agree-to-coordinate-exams-with-finra-and-nfa"
+  ],
+  "source_names": [
+   "SEC",
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+    "name": "SEC",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptotimes.io/2026/12/16/sec-cftc-agree-to-coordinate-exams-with-finra-and-nfa",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+    "name": "SEC",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptotimes.io/2026/12/16/sec-cftc-agree-to-coordinate-exams-with-finra-and-nfa",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "SEC",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://cryptotimes.io/2026/12/16/sec-cftc-agree-to-coordinate-exams-with-finra-and-nfa",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Process coordination, no new rules"
+  ],
+  "market_significance": "Part of SEC-CFTC harmonization",
+  "trigger": "SEC press release",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
