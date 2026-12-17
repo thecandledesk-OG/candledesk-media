@@ -1,0 +1,31 @@
+{
+ "story_id": "st_20261216_69e131",
+ "date_label": "DEC 17",
+ "headline": "Ethereum researcher warns of an unpublished attack on crypto's core cryptography",
+ "sources": [
+  {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"},
+  {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days"}
+ ],
+ "scenes": [
+  {"beat": "hook", "who": "ledger",
+   "vo": "An Ethereum Foundation researcher says his team found a new attack on the math that secures crypto wallets. Here's what changed.",
+   "chunks": ["Ethereum researcher", "*New attack found*", "Details not public"]},
+  {"beat": "what_happened", "who": "ledger",
+   "vo": "On a webinar, Justin Drake said seven Foundation researchers found a much more devastating attack on elliptic curve cryptography. They have not published it yet.",
+   "chunks": ["Justin Drake says", "*Seven researchers*", "Attack unpublished"],
+   "stat": {"label": "Sources", "text": "The Block · Cointelegraph"}},
+  {"beat": "why_it_matters", "who": "ursa",
+   "vo": "Here's why traders are watching it. Drake told Tornado Cash users to withdraw over the coming days, and told institutions holding over a billion dollars at exposed keys to move funds.",
+   "chunks": ["Tornado Cash users", "*Exit in days*", "Big holders: move"]},
+  {"beat": "why_it_matters", "who": "bruno",
+   "vo": "The calmer read. Drake said there's no reason to panic, and small holders don't need to act right away. Ethereum is already planning post-quantum upgrades.",
+   "chunks": ["No reason to panic", "*Small holders wait*", "Upgrades planned"]},
+  {"beat": "watch_next", "who": "moby",
+   "vo": "Here's what happens next. Watch for the Foundation to publish the details, and for big wallets and Tornado Cash funds to start moving.",
+   "chunks": ["Watch the paper", "*Big wallets moving?*", "Tornado outflows"]},
+  {"beat": "cta", "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"}
+ ]
+}

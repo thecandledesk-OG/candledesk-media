@@ -117117,15 +117117,33 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://cryptobriefing.com/bitcoin-supply-at-loss-11-year-high/"
+   "https://cryptobriefing.com/bitcoin-supply-at-loss-11-year-high/",
+   "https://www.tokenpost.com/news/investing/77251",
+   "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
   ],
   "source_names": [
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "TokenPost",
+   "The Block"
   ],
   "sources": [
    {
     "url": "https://cryptobriefing.com/bitcoin-supply-at-loss-11-year-high/",
     "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/77251",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+    "name": "The Block",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -117138,15 +117156,29 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/77251",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "Crypto Briefing",
@@ -117154,6 +117186,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/77251",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -117165,7 +117211,26 @@
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-17T10:12-05:00",
+    "headline": "Bitcoin bounces 7.4% off its $42,451 low while Fear & Greed sits at 8",
+    "summary": "Here's what moved the chain today. Bitcoin bounced seven percent, but fear sits at eight.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-17T10:12-05:00",
+    "headline": "Zcash rolls out quantum-resistant transparent addresses; ZEC jumps 8.8%",
+    "summary": "Wildcard: Zcash rolled out quantum-resistant addresses, and the coin jumped nearly nine percent.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -117728,10 +117793,10 @@
   "headline": "AI-assisted paper claims a theoretical advance against Bitcoin's elliptic-curve cryptography; experts say it is not a practical threat",
   "summary": "A Tsinghua researcher using OpenAI's Codex proposed a classical algorithm for the elliptic curve discrete log problem; cryptographers say it does not practically threaten secp256k1.",
   "detected_at": "2026-12-16T13:19-05:00",
-  "active_since": "2026-12-16T13:19-05:00",
-  "classification": "NORMAL",
+  "active_since": "2026-12-17T10:24-05:00",
+  "classification": "IMPORTANT",
   "proposed_level": "NORMAL",
-  "confidence": 0.75,
+  "confidence": 0.78,
   "assets": [
    "BTC"
   ],
@@ -117741,10 +117806,18 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
+   "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+   "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+   "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+   "https://cryptobriefing.com/ethereum-foundation-drake-elliptic-curve-attack/",
+   "https://www.youtube.com/watch?v=wou8PLzIN0M&t=302s"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "The Block",
+   "Cointelegraph",
+   "Crypto Briefing",
+   "Ethereum Institutional webinar (YouTube)"
   ],
   "sources": [
    {
@@ -117753,44 +117826,129 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
-   }
-  ],
-  "gate_sources": [
+   },
    {
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
     "name": "The Block",
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/ethereum-foundation-drake-elliptic-curve-attack/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wou8PLzIN0M&t=302s",
+    "name": "Ethereum Institutional webinar (YouTube)",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/ethereum-foundation-drake-elliptic-curve-attack/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wou8PLzIN0M&t=302s",
+    "name": "Ethereum Institutional webinar (YouTube)",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/ethereum-foundation-drake-elliptic-curve-attack/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Ethereum Institutional webinar (YouTube)",
+     "url": "https://www.youtube.com/watch?v=wou8PLzIN0M&t=302s",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
     }
    ]
   },
   "classification_reason": [
-   "AI proposed NORMAL: Theoretical research, no practical impact"
+   "AI proposed NORMAL: Theoretical research, no practical impact",
+   "AI proposed IMPORTANT: A senior Ethereum Foundation researcher publicly told users of a major protocol to withdraw funds and told large custodians to move coins at exposed keys; new facts beyond the Dec 16 Zhang paper story."
   ],
   "market_significance": "Quantum/crypto-security theme",
   "trigger": "News scan",
-  "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "content_created": true,
+  "publication_status": "DRAFTED",
   "related_story_ids": [],
-  "updates": [],
-  "posts": [],
+  "updates": [
+   {
+    "at": "2026-12-17T10:24-05:00",
+    "headline": "Ethereum Foundation's Justin Drake says EF researchers found an unpublished 'much more devastating' attack on elliptic curve cryptography and urges Tornado Cash users to exit within days",
+    "summary": "On an Ethereum Institutional webinar on Wednesday, Dec 16, EF researcher Justin Drake said a seven-person Ethereum Foundation team found an attack on elliptic curve cryptography it has not yet published. He urged Tornado Cash users to withdraw 'over the coming days', saying a BN254 attack could cost far less than the roughly $362 million the protocol holds, told institutions with over $1 billion at exposed public keys to move funds 'relatively soon', and said Binance is moving to 'bunker mode'. He said there is no reason to panic and small holders need not act right away. The attack details are not public.",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 4,
+    "verification": "VERIFIED"
+   }
+  ],
+  "posts": [
+   "6b23ffc83cc45767922b8261",
+   "6b23ffc93cc45767922b8291",
+   "6b23ffc943faec031b79b46d"
+  ],
   "needs_followup": false
  },
  {
@@ -117934,12 +118092,14 @@
   "source_urls": [
    "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
    "https://www.fa-mag.com/news/robinhood-applies-to-become-a-national-trust-bank-in-the-u-s-89620.html",
-   "https://x.com/EleanorTerrett/status/2133229756179009579"
+   "https://x.com/EleanorTerrett/status/2133229756179009579",
+   "https://www.americanbanker.com/news/robinhood-applies-for-national-trust-bank-charter-from-occ"
   ],
   "source_names": [
    "The Block",
    "Financial Advisor Magazine",
-   "Eleanor Terrett on X"
+   "Eleanor Terrett on X",
+   "American Banker"
   ],
   "sources": [
    {
@@ -117961,6 +118121,13 @@
     "name": "Eleanor Terrett on X",
     "kind": "social",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.americanbanker.com/news/robinhood-applies-for-national-trust-bank-charter-from-occ",
+    "name": "American Banker",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -117984,6 +118151,13 @@
     "name": "Eleanor Terrett on X",
     "kind": "social",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.americanbanker.com/news/robinhood-applies-for-national-trust-bank-charter-from-occ",
+    "name": "American Banker",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -118015,6 +118189,13 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "American Banker",
+     "url": "https://www.americanbanker.com/news/robinhood-applies-for-national-trust-bank-charter-from-occ",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -118024,9 +118205,28 @@
   "market_significance": "Another big broker seeking a federal crypto custody charter.",
   "trigger": "The Block report Dec 16, 2:21 PM ET",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-17T10:12-05:00",
+    "headline": "Robinhood files with the OCC for a national trust bank charter for crypto custody",
+    "summary": "Green candles only! Robinhood wants a national trust bank charter for crypto custody!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-17T10:12-05:00",
+    "headline": "Robinhood's OCC trust charter is only an application; it withdrew its last bank bid",
+    "summary": "Check the yields first. It's only an application, and Robinhood pulled its last bank bid.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -118245,11 +118445,17 @@
   "emergency": false,
   "source_urls": [
    "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-   "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
+   "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+   "https://www.coindesk.com/price/bitcoin",
+   "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
   ],
   "source_names": [
    "CoinDesk",
-   "CoinDesk"
+   "CoinDesk",
+   "CoinDesk",
+   "Invezz",
+   "The Company Chronicle"
   ],
   "sources": [
    {
@@ -118263,6 +118469,27 @@
     "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
     "name": "CoinDesk",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
+    "name": "Invezz",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -118279,6 +118506,27 @@
     "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
     "name": "CoinDesk",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
+    "name": "Invezz",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -118304,6 +118552,27 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/price/bitcoin",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Invezz",
+     "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -118324,6 +118593,24 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-17T10:24-05:00",
+    "headline": "Bitcoin tops $45,800 and briefly $46,000 as short liquidations pile up; ether, XRP and dogecoin up about 4-6%",
+    "summary": "BTC traded near $45,600-$45,900, up roughly 3.6-6.6% in 24 hours depending on the source and about 7.5% off Wednesday's $42,450 low. Ether +4.7%, XRP +4.4%, SOL +3.1%, DOGE +5.6%. Spot bitcoin ETFs saw a fifth day of outflows ($281.6M on Dec 16). Fear & Greed 8.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-17T10:24-05:00",
+    "headline": "Bank of England holds at 4% in a 5-4 vote while the ECB hikes by 25 basis points",
+    "summary": "The BoE kept its rate at 4% with four members wanting a hike; the ECB raised rates 25 basis points. Crypto rose alongside risk assets.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -118533,6 +118820,390 @@
   ],
   "market_significance": "Quantum-readiness race among major chains.",
   "trigger": "The Block report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_705ae2",
+  "headline": "Spot bitcoin ETFs see $1.06 billion of outflows over five days (Dec 10-16)",
+  "summary": "Psst... spot bitcoin ETFs bled one point oh six billion dollars in five days.",
+  "detected_at": "2026-12-17T10:12-05:00",
+  "active_since": "2026-12-17T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "etf",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
+  ],
+  "source_names": [
+   "TechBullion"
+  ],
+  "sources": [
+   {
+    "url": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/",
+    "name": "TechBullion",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/",
+    "name": "TechBullion",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TechBullion",
+     "url": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_6bbbe9",
+  "headline": "Kraken parent Payward launches xPO to tokenize shares in private companies, first offerings in January",
+  "summary": "Payward launched xPO, tokens backed one-to-one by private-company shares held in separate entities, for eligible investors via Kraken Launch and xStocks partners. First three offerings expected January 2027; target over $1 billion raised.",
+  "detected_at": "2026-12-17T10:24-05:00",
+  "active_since": "2026-12-17T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+   "https://blog.kraken.com/news/introducing-xpos"
+  ],
+  "source_names": [
+   "The Block",
+   "Kraken blog"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://blog.kraken.com/news/introducing-xpos",
+    "name": "Kraken blog",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://blog.kraken.com/news/introducing-xpos",
+    "name": "Kraken blog",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Kraken blog",
+     "url": "https://blog.kraken.com/news/introducing-xpos",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Product launch; offerings not live until January."
+  ],
+  "market_significance": "Tokenization push by a major exchange.",
+  "trigger": "The Block, Dec 17 10:09 AM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_a64261",
+  "headline": "Avalanche unveils Quill, opt-in post-quantum signing for multisig wallets, live on testnet",
+  "summary": "Ava Labs introduced Quill, an ML-DSA precompile plus verifier contract so existing smart wallets such as Safe multisigs can add quantum-resistant checks. Live on an Avalanche L1 testnet; audits needed before mainnet.",
+  "detected_at": "2026-12-17T10:24-05:00",
+  "active_since": "2026-12-17T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "AVAX"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Testnet only."
+  ],
+  "market_significance": "Part of the post-quantum wave.",
+  "trigger": "The Block, Dec 17 9:00 AM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_343806",
+  "headline": "Solana developers propose SIMD-0772 to add post-quantum signature checks to Alpenglow consensus",
+  "summary": "Draft SIMD-0772 from Charlie Li and Ashwin Sekar adds a second, post-quantum voting verification to Alpenglow without replacing the existing one.",
+  "detected_at": "2026-12-17T10:24-05:00",
+  "active_since": "2026-12-17T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.gate.com/news/detail/gate-crypto-daily-market-reportdecember-17-2026-26323528"
+  ],
+  "source_names": [
+   "Gate"
+  ],
+  "sources": [
+   {
+    "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-reportdecember-17-2026-26323528",
+    "name": "Gate",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-reportdecember-17-2026-26323528",
+    "name": "Gate",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Gate",
+     "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-reportdecember-17-2026-26323528",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Draft proposal only."
+  ],
+  "market_significance": "Solana post-quantum roadmap.",
+  "trigger": "Gate daily report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-17T10:24-05:00",
+    "headline": "Sherrod Brown set to chair the Senate Agriculture Committee, which oversees the CFTC",
+    "summary": "Reported that Sherrod Brown will chair the Senate Agriculture Committee.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_d8990b",
+  "headline": "FDIC chair and Senator Hagerty plan a GENIUS Act amendment on stablecoin issuers in bank failures",
+  "summary": "Reported plan to clarify how stablecoin issuers are resolved when a bank fails.",
+  "detected_at": "2026-12-17T10:24-05:00",
+  "active_since": "2026-12-17T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "USDC",
+   "USDT"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+  ],
+  "source_names": [
+   "KuCoin"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Plan only, single aggregator source."
+  ],
+  "market_significance": "Stablecoin rules.",
+  "trigger": "KuCoin daily report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
