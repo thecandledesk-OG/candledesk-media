@@ -118503,8 +118503,8 @@
   "headline": "Bitcoin reclaims $45,000 as the dollar eases; ether, XRP and solana up about 3-5%",
   "summary": "Bitcoin climbed back above $45,000 early Thursday as the dollar index dipped and tech futures rose. CoinDesk's ticker showed BTC up about 3.8%, ETH about 4.5%, XRP about 4.6% and SOL about 3.5%. Bitcoin is still down about 45% this quarter; futures open interest sits near a record 800,000 BTC.",
   "detected_at": "2026-12-17T07:19-05:00",
-  "active_since": "2026-12-17T07:19-05:00",
-  "classification": "NORMAL",
+  "active_since": "2026-12-17T16:19-05:00",
+  "classification": "IMPORTANT",
   "proposed_level": "NORMAL",
   "confidence": 0.8,
   "assets": [
@@ -118527,7 +118527,10 @@
    "https://www.coindesk.com/price/bitcoin",
    "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
    "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026",
-   "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966"
+   "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+   "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5092995",
+   "https://paragraph.com/@bscnalpha/ether-rebounds-past-tether-to-reclaim-second-largest-spot"
   ],
   "source_names": [
    "CoinDesk",
@@ -118535,7 +118538,10 @@
    "CoinDesk",
    "Invezz",
    "The Company Chronicle",
-   "The Block"
+   "The Block",
+   "Cointelegraph",
+   "Investing.com",
+   "BSC News"
   ],
   "sources": [
    {
@@ -118579,6 +118585,27 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5092995",
+    "name": "Investing.com",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://paragraph.com/@bscnalpha/ether-rebounds-past-tether-to-reclaim-second-largest-spot",
+    "name": "BSC News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -118590,37 +118617,23 @@
     "confirms": true
    },
    {
-    "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-    "name": "CoinDesk",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "name": "Cointelegraph",
     "kind": "secondary",
     "checked": true,
     "confirms": true
    },
    {
-    "url": "https://www.coindesk.com/price/bitcoin",
-    "name": "CoinDesk",
-    "kind": "secondary",
-    "checked": true,
-    "confirms": true
-   },
-   {
-    "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
-    "name": "Invezz",
+    "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5092995",
+    "name": "Investing.com",
     "kind": "other",
     "checked": true,
     "confirms": true
    },
    {
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026",
-    "name": "The Company Chronicle",
+    "url": "https://paragraph.com/@bscnalpha/ether-rebounds-past-tether-to-reclaim-second-largest-spot",
+    "name": "BSC News",
     "kind": "other",
-    "checked": true,
-    "confirms": true
-   },
-   {
-    "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-    "name": "The Block",
-    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -118641,50 +118654,38 @@
      "note": "credible news organization"
     },
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
     },
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/price/bitcoin",
-     "category": "secondary",
-     "counts": true,
-     "note": "credible news organization"
-    },
-    {
-     "name": "Invezz",
-     "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5092995",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
     },
     {
-     "name": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026",
+     "name": "BSC News",
+     "url": "https://paragraph.com/@bscnalpha/ether-rebounds-past-tether-to-reclaim-second-largest-spot",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
-    },
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-     "category": "secondary",
-     "counts": true,
-     "note": "credible news organization"
     }
    ]
   },
   "classification_reason": [
    "AI proposed NORMAL: Routine rebound well below the move thresholds.",
-   "price rule: BTC moved 3.8% in 24h (thresholds 7%/12%) -> NORMAL"
+   "price rule: BTC moved 3.8% in 24h (thresholds 7%/12%) -> NORMAL",
+   "AI proposed IMPORTANT: ETH's 24h move (~10.3%) is above the 9% IMPORTANT threshold; it also reverses yesterday's flip by USDT.",
+   "price rule: ETH moved 10.3% in 24h (thresholds 9%/15%) -> IMPORTANT"
   ],
   "market_significance": "Context for the morning episode.",
   "trigger": "CoinDesk live updates",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "DEMOTED_TO_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -118721,6 +118722,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-17T16:19-05:00",
+    "headline": "Ether jumps about 10% in 24 hours and retakes the No. 2 spot from Tether's USDT; bitcoin up about 5% near $46,000",
+    "summary": "Ether climbed roughly 10% over 24 hours to about $1,490, its largest one-day gain since August, and moved back above USDT by market cap (about $181B vs $172B per CoinGecko data cited by BSC News). Bitcoin rose about 4.6% to near $46,000, XRP and solana gained about 7%, alongside a Nasdaq rally of nearly 4%.",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 3,
     "verification": "VERIFIED"
    }
   ],
@@ -119620,6 +119630,357 @@
   ],
   "market_significance": "Viewers on Coinbase should plan around the window.",
   "trigger": "Coinbase Markets notice, reported by Crypto Briefing Dec 14",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_5da43f",
+  "headline": "JPMorgan says bitcoin positioning has turned 'extremely bearish' amid quantum fears, with IBIT short interest at a record",
+  "summary": "JPMorgan analysts led by Nikolaos Panigirtzoglou say several bitcoin positioning and flow indicators are in extreme bearish territory; IBIT short interest hit an all-time high and CME futures positioning fell at a record pace since early December.",
+  "detected_at": "2026-12-17T16:19-05:00",
+  "active_since": "2026-12-17T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Analyst note; no market event."
+  ],
+  "market_significance": "Context for the daily show.",
+  "trigger": "The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_d72e3c",
+  "headline": "Eigen Labs proposes ending EIGEN token inflation and scaling back crypto operations to focus on AI",
+  "summary": "Eigen Labs proposed ending token inflation and scaling back its crypto operations to focus on AI.",
+  "detected_at": "2026-12-17T16:19-05:00",
+  "active_since": "2026-12-17T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "EIGEN"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Proposal only, small asset."
+  ],
+  "market_significance": "Daily lead.",
+  "trigger": "The Block search result",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_b6b34f",
+  "headline": "Binance lays out a post-quantum plan with infrastructure upgrades, wallet migration and $10 million in funding",
+  "summary": "Binance published a post-quantum security plan covering infrastructure upgrades, wallet migration and $10 million in funding.",
+  "detected_at": "2026-12-17T16:19-05:00",
+  "active_since": "2026-12-17T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BNB",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Plan announcement; part of the ongoing quantum theme."
+  ],
+  "market_significance": "Daily lead.",
+  "trigger": "The Block search result",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_08c0cf",
+  "headline": "Arbitrum developer targets 2027 for post-quantum upgrades that let users keep their wallet addresses",
+  "summary": "Offchain Labs targets 2027 for post-quantum upgrades on Arbitrum; a co-founder warned AI risk is more immediate.",
+  "detected_at": "2026-12-17T16:19-05:00",
+  "active_since": "2026-12-17T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ARB"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-17-arbitrum-developer-targets-2027-for-post-quantum-upgrades-that-would-let-users-keep-their-wallet-addresses-455922"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-arbitrum-developer-targets-2027-for-post-quantum-upgrades-that-would-let-users-keep-their-wallet-addresses-455922",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-arbitrum-developer-targets-2027-for-post-quantum-upgrades-that-would-let-users-keep-their-wallet-addresses-455922",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-arbitrum-developer-targets-2027-for-post-quantum-upgrades-that-would-let-users-keep-their-wallet-addresses-455922",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Roadmap target, not live."
+  ],
+  "market_significance": "Daily lead.",
+  "trigger": "The Block search result",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_1e4a3c",
+  "headline": "Brazil's Mercado Bitcoin reopens crypto withdrawals six weeks after a hack",
+  "summary": "Mercado Bitcoin reopened crypto withdrawals six weeks after a hack.",
+  "detected_at": "2026-12-17T16:19-05:00",
+  "active_since": "2026-12-17T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack"
+  ],
+  "source_names": [
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Recovery update on an old incident."
+  ],
+  "market_significance": "Daily lead.",
+  "trigger": "Decrypt search result",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
