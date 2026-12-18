@@ -112866,12 +112866,14 @@
   "source_urls": [
    "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
    "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says",
-   "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
+   "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+   "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
   ],
   "source_names": [
    "TRM Labs",
    "Bloomberg",
-   "TechCrunch"
+   "TechCrunch",
+   "Cointelegraph"
   ],
   "sources": [
    {
@@ -112891,6 +112893,13 @@
    {
     "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
     "name": "TechCrunch",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+    "name": "Cointelegraph",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -112917,15 +112926,22 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "TRM Labs",
@@ -112944,6 +112960,13 @@
     {
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
@@ -112967,6 +112990,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-17T19:13-05:00",
+    "headline": "Chainalysis: crypto theft more than doubles to a record $10 billion in 2026, North Korea behind nearly $8 billion",
+    "summary": "Chainalysis says crypto theft hit a record $10 billion in 2026 across more than 350 attacks, with suspected North Korean hackers taking nearly $8 billion; October's $6.4 billion Binance hack was about 65% of the total.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -117813,7 +117845,8 @@
    "https://www.youtube.com/watch?v=wou8PLzIN0M&t=302s",
    "https://news.bitcoin.com/featured/ethereums-justin-drake-warns-much-more-devastating-cryptographic-attack/",
    "https://www.kucoin.com/news/flash/ethereum-foundation-researchers-warn-of-elliptic-curve-attack-binance-enters-bunker-mode",
-   "https://x.com/TheBlockCo/status/2133551627718299892"
+   "https://x.com/TheBlockCo/status/2133551627718299892",
+   "https://www.forbes.com/sites/digital-assets/2026/12/17/bitcoin-braced-for-devastating-crypto-attack-as-extreme-fear-fuels-price-panic/"
   ],
   "source_names": [
    "The Block",
@@ -117823,7 +117856,8 @@
    "Ethereum Institutional webinar (YouTube)",
    "Bitcoin.com News",
    "KuCoin News (BlockTempo republish)",
-   "The Block on X"
+   "The Block on X",
+   "Forbes"
   ],
   "sources": [
    {
@@ -117881,6 +117915,13 @@
     "kind": "social",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://www.forbes.com/sites/digital-assets/2026/12/17/bitcoin-braced-for-devastating-crypto-attack-as-extreme-fear-fuels-price-panic/",
+    "name": "Forbes",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -117931,6 +117972,13 @@
     "name": "The Block on X",
     "kind": "social",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.forbes.com/sites/digital-assets/2026/12/17/bitcoin-braced-for-devastating-crypto-attack-as-extreme-fear-fuels-price-panic/",
+    "name": "Forbes",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -117990,6 +118038,13 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/digital-assets/2026/12/17/bitcoin-braced-for-devastating-crypto-attack-as-extreme-fear-fuels-price-panic/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -118019,6 +118074,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-17T19:13-05:00",
+    "headline": "Ethereum Foundation's Justin Drake says researchers found an unpublished, 'much more devastating' attack on elliptic-curve cryptography",
+    "summary": "Drake said seven EF researchers identified an undisclosed attack on elliptic-curve cryptography, more serious than this week's theoretical advance, and urged holders of large exposed keys and Tornado Cash users to move funds. Details are not public, no funds have been lost, and he said there is no reason to panic.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -118530,7 +118594,10 @@
    "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
    "https://cointelegraph.com/news/what-happened-in-crypto-today",
    "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5092995",
-   "https://paragraph.com/@bscnalpha/ether-rebounds-past-tether-to-reclaim-second-largest-spot"
+   "https://paragraph.com/@bscnalpha/ether-rebounds-past-tether-to-reclaim-second-largest-spot",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+   "https://www.cryptotimes.io/2026/12/17/crypto-market-gains-4-2-as-bitcoin-climbs-5-and-ethereum-jumps-10/",
+   "https://fortune.com/article/price-of-bitcoin-12-17-2026/"
   ],
   "source_names": [
    "CoinDesk",
@@ -118541,7 +118608,10 @@
    "The Block",
    "Cointelegraph",
    "Investing.com",
-   "BSC News"
+   "BSC News",
+   "The Motley Fool",
+   "The Crypto Times",
+   "Fortune"
   ],
   "sources": [
    {
@@ -118606,6 +118676,27 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+    "name": "The Motley Fool",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/17/crypto-market-gains-4-2-as-bitcoin-climbs-5-and-ethereum-jumps-10/",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/",
+    "name": "Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -118636,6 +118727,27 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+    "name": "The Motley Fool",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/17/crypto-market-gains-4-2-as-bitcoin-climbs-5-and-ethereum-jumps-10/",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/",
+    "name": "Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
@@ -118673,6 +118785,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/17/crypto-market-gains-4-2-as-bitcoin-climbs-5-and-ethereum-jumps-10/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
     }
    ]
   },
@@ -118728,6 +118861,15 @@
     "at": "2026-12-17T16:19-05:00",
     "headline": "Ether jumps about 10% in 24 hours and retakes the No. 2 spot from Tether's USDT; bitcoin up about 5% near $46,000",
     "summary": "Ether climbed roughly 10% over 24 hours to about $1,490, its largest one-day gain since August, and moved back above USDT by market cap (about $181B vs $172B per CoinGecko data cited by BSC News). Bitcoin rose about 4.6% to near $46,000, XRP and solana gained about 7%, alongside a Nasdaq rally of nearly 4%.",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-17T19:13-05:00",
+    "headline": "Ether jumps about 10% in a day after SEC staff guidance on DeFi lending; bitcoin up about 4-5%",
+    "summary": "Ether rose roughly 9.6-10.7% over 24 hours to around $1,460, its biggest daily gain in weeks, while bitcoin climbed about 4.5-5% to around $45,300 and total crypto market cap rose about 4.2%. Coverage ties the rally to Tuesday's SEC staff statement that permissionless lending of non-security crypto assets does not involve securities.",
     "new_development": true,
     "level": "IMPORTANT",
     "sources_added": 3,
