@@ -121530,5 +121530,191 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261218_9a01eb",
+  "headline": "Coinbase cuts ties with ID-verification vendor Au10tix after a breach exposed some Coinbase customer data",
+  "summary": "Coinbase said on Friday it ended its relationship with identity verification provider Au10tix after a breach at Au10tix's systems involved data on a small group of Coinbase customers, who were notified directly. Coinbase says funds, logins, Social Security numbers and banking details were not accessed. Au10tix says it detected the unauthorized access on Nov. 25.",
+  "detected_at": "2026-12-18T16:24-05:00",
+  "active_since": "2026-12-18T16:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-18T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "https://x.com/CoinbaseSupport/status/2133959752283492512",
+   "https://www.au10tix.com/blog/security-incident-update/"
+  ],
+  "source_names": [
+   "Decrypt",
+   "Coinbase Support (X)",
+   "Au10tix"
+  ],
+  "sources": [
+   {
+    "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/CoinbaseSupport/status/2133959752283492512",
+    "name": "Coinbase Support (X)",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.au10tix.com/blog/security-incident-update/",
+    "name": "Au10tix",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/CoinbaseSupport/status/2133959752283492512",
+    "name": "Coinbase Support (X)",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.au10tix.com/blog/security-incident-update/",
+    "name": "Au10tix",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Coinbase Support (X)",
+     "url": "https://x.com/CoinbaseSupport/status/2133959752283492512",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "Au10tix",
+     "url": "https://www.au10tix.com/blog/security-incident-update/",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Vendor data breach with a limited number of affected users, no funds lost"
+  ],
+  "market_significance": "Low market impact; customer-security story for the daily show",
+  "trigger": "Decrypt report Dec 18; Coinbase Support post",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261218_8602ca",
+  "headline": "Kalshi and five Native American tribes launch a tribe-owned prediction-markets consortium",
+  "summary": "Kalshi and five federally recognized tribes launched a prediction-markets consortium. The tribes own and run the customer-facing business while Kalshi, a part owner, handles clearing, custody and market surveillance. Revenue is meant to fund tribal housing, education and infrastructure. Other tribes remain divided, and some have sued Kalshi.",
+  "detected_at": "2026-12-18T16:24-05:00",
+  "active_since": "2026-12-18T16:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-18T15:48-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Prediction-market business news, not a crypto market mover"
+  ],
+  "market_significance": "Part of the ongoing prediction-market legal fight; daily-show material",
+  "trigger": "The Block, Dec 18 3:48 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
