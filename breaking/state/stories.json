@@ -116094,6 +116094,15 @@
     "level": "NORMAL",
     "sources_added": 2,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-18T10:13-05:00",
+    "headline": "Crypto market steady: bitcoin near $44,750, ether up about 2%, XRP up about 2%, solana flat",
+    "summary": "Bitcoin about $44,751 (-0.4% 24h), ether $1,430 (+2.1%), XRP $0.76 (+2.1%), solana $55.62 (+0.2%). No major move.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -117284,15 +117293,24 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.tokenpost.com/news/investing/76519"
+   "https://www.tokenpost.com/news/investing/76519",
+   "https://en.sedaily.com/world/2026/12/18/bank-of-japan-lifts-rate-to-15-percent-third-hike-in-a-year"
   ],
   "source_names": [
-   "TokenPost"
+   "TokenPost",
+   "Seoul Economic Daily"
   ],
   "sources": [
    {
     "url": "https://www.tokenpost.com/news/investing/76519",
     "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.sedaily.com/world/2026/12/18/bank-of-japan-lifts-rate-to-15-percent-third-hike-in-a-year",
+    "name": "Seoul Economic Daily",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -117302,6 +117320,13 @@
    {
     "url": "https://www.tokenpost.com/news/investing/76519",
     "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.sedaily.com/world/2026/12/18/bank-of-japan-lifts-rate-to-15-percent-third-hike-in-a-year",
+    "name": "Seoul Economic Daily",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -117318,6 +117343,13 @@
     {
      "name": "TokenPost",
      "url": "https://www.tokenpost.com/news/investing/76519",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/18/bank-of-japan-lifts-rate-to-15-percent-third-hike-in-a-year",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -117340,6 +117372,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-18T10:12-05:00",
+    "headline": "Bank of Japan raises rates to 1.5%, its third hike this year",
+    "summary": "Check the yields first. Japan hiked to one point five percent, third this year.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -117670,7 +117711,7 @@
   "market_significance": "Symbolic sign of ETH weakness.",
   "trigger": "CoinDesk Crypto Daily",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -117689,6 +117730,42 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-18T10:12-05:00",
+    "headline": "Ether jumps 12% in 24 hours and reclaims crypto's number two spot",
+    "summary": "Here's what moved the chain today. Ether jumped twelve percent, reclaiming crypto's number two spot.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-18T10:12-05:00",
+    "headline": "Ether's market cap of $179.4 billion moves back above Tether's USDT at $171.5 billion",
+    "summary": "Green candles only! Ether's back above Tether, worth one hundred seventy-nine billion dollars!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-18T10:12-05:00",
+    "headline": "Short-term holders send 1.4 million BTC to exchanges at a loss over 30 days",
+    "summary": "Psst... short-term holders sent one point four million bitcoin to exchanges at a loss.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-18T10:12-05:00",
+    "headline": "Initia hacked again: $3.5 million taken, third chain halt since October",
+    "summary": "Initia got hacked again. Third chain halt since October, three and a half million gone.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -121045,6 +121122,216 @@
     "verification": "UNVERIFIED"
    }
   ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261218_11086b",
+  "headline": "Bittensor moves validators to post-quantum ML-DSA signatures and adds a break-glass switch it can trigger in under five minutes",
+  "summary": "Bittensor validators now produce and finalize blocks with NIST-standardized ML-DSA post-quantum signatures and governance keys were upgraded; TAO wallet migration is voluntary. A switch to restrict old elliptic-curve transfers exists but has not been activated.",
+  "detected_at": "2026-12-18T10:13-05:00",
+  "active_since": "2026-12-18T10:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "TAO"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-18T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Live upgrade on a mid-cap network; one more post-quantum step in a week full of them"
+  ],
+  "market_significance": "low",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261218_abd581",
+  "headline": "Standard Chartered keeps its bullish Arbitrum view and $10 end-2030 ARB target despite the selloff, with ARB near $0.10",
+  "summary": "Standard Chartered's Geoffrey Kendrick reiterated his bullish Arbitrum view in the Arbitrum Foundation's institutional report. ARB trades near $0.10 against the bank's $10 end-2030 target; the DAO treasury earned $7.4 million in Q3.",
+  "detected_at": "2026-12-18T10:13-05:00",
+  "active_since": "2026-12-18T10:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "ARB"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-18T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Analyst reiteration, no new event"
+  ],
+  "market_significance": "low",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261218_c0175c",
+  "headline": "Coinbase CEO Brian Armstrong says Coinbase is 'no longer just a crypto company', naming agentic finance as its new focus",
+  "summary": "Brian Armstrong declared agentic finance, AI agents that transact on users' behalf, as Coinbase's new strategic focus.",
+  "detected_at": "2026-12-18T10:13-05:00",
+  "active_since": "2026-12-18T10:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-17T21:36-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Strategy statement, no concrete launch"
+  ],
+  "market_significance": "low",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
   "posts": [],
   "needs_followup": false
  }
