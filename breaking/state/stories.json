@@ -117555,10 +117555,16 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
+   "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+   "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin"
   ],
   "source_names": [
-   "CoinDesk"
+   "CoinDesk",
+   "CoinMarketCap",
+   "The Motley Fool",
+   "Decrypt"
   ],
   "sources": [
    {
@@ -117566,6 +117572,27 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+    "name": "The Motley Fool",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -117575,6 +117602,27 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+    "name": "The Motley Fool",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -117592,6 +117640,27 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -117603,7 +117672,26 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-17T22:24-05:00",
+    "headline": "Ether rallies about 10% on SEC DeFi lending guidance and retakes No. 2 from USDT; gains fade by evening",
+    "summary": "Ether rose roughly 10-12% over 24 hours on Thursday to about $1,480-1,490, retaking the No. 2 spot by market cap from Tether's USDT, after SEC staff said certain permissionless lending pools do not involve securities. By late evening the 24-hour gain had narrowed to low single digits.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-17T22:24-05:00",
+    "headline": "Justin Drake says Ethereum Foundation researchers found an undisclosed, 'much more devastating' attack on elliptic-curve cryptography and urges Tornado Cash users to exit",
+    "summary": "Ethereum Foundation researcher Justin Drake said EF experts found an attack on elliptic-curve cryptography they have not yet disclosed, and urged Tornado Cash users to exit potentially over the coming days. No funds are reported lost and no technical details have been published.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -120123,6 +120211,378 @@
   ],
   "market_significance": "Daily lead.",
   "trigger": "Decrypt search result",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_8714a4",
+  "headline": "Block, the Cash App operator, agrees to pay $964 million and admits Bank Secrecy Act violations in a DOJ deferred prosecution deal",
+  "summary": "The Justice Department said Block admitted criminal Bank Secrecy Act violations and will pay $964.4 million ($764.4 million forfeiture plus a $200 million penalty, with $200 million already paid in 2025 credited) under a three-year deferred prosecution agreement. DOJ cited weak controls over Cash App bitcoin activity, including an internal estimate that about 47% of bitcoin peer-to-peer volume from January 2022 to February 2023 (about $424 million) was tied to suspended or closed accounts.",
+  "detected_at": "2026-12-17T22:24-05:00",
+  "active_since": "2026-12-17T22:24-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.9,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-17T16:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+   "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+   "https://news.bgov.com/white-collar-and-criminal-law/block-agrees-to-964-million-penalty-on-money-laundering-lapses"
+  ],
+  "source_names": [
+   "U.S. Department of Justice",
+   "CoinDesk",
+   "Bloomberg Government"
+  ],
+  "sources": [
+   {
+    "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+    "name": "U.S. Department of Justice",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bgov.com/white-collar-and-criminal-law/block-agrees-to-964-million-penalty-on-money-laundering-lapses",
+    "name": "Bloomberg Government",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+    "name": "U.S. Department of Justice",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bgov.com/white-collar-and-criminal-law/block-agrees-to-964-million-penalty-on-money-laundering-lapses",
+    "name": "Bloomberg Government",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": true,
+   "score": 1.0,
+   "reason": "2 independent credible sources confirm it (incl. a primary source)",
+   "sources_checked": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/white-collar-and-criminal-law/block-agrees-to-964-million-penalty-on-money-laundering-lapses",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Final DOJ criminal resolution with a major bitcoin-focused fintech; primary DOJ release plus CoinDesk and Bloomberg Government."
+  ],
+  "market_significance": "One of the largest AML resolutions involving a company with a big bitcoin business; directly cites Cash App bitcoin flows.",
+  "trigger": "DOJ press release Dec 17",
+  "content_created": false,
+  "publication_status": "DEMOTED_TO_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_3007be",
+  "headline": "Coinbase's Base forms a 33-member group with Aave, Uniswap and others to ready wallets for quantum threats",
+  "summary": "Base enlisted 33 projects including Aave and Uniswap in a group to prepare wallets for quantum computing threats.",
+  "detected_at": "2026-12-17T22:24-05:00",
+  "active_since": "2026-12-17T22:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Coordination group, nothing live."
+  ],
+  "market_significance": "Part of the industry-wide post-quantum push.",
+  "trigger": "CoinDesk report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_1343b8",
+  "headline": "Sherrod Brown picked to lead Democrats on the Senate Agriculture Committee, which oversees the CFTC, from January",
+  "summary": "Senate Democrats chose Sherrod Brown over Michael Bennet for the Agriculture Committee, which oversees the CFTC, and named Elizabeth Warren to the Banking Committee.",
+  "detected_at": "2026-12-17T22:24-05:00",
+  "active_since": "2026-12-17T22:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
+   "https://crypto.news/sherrod-brown-senate-agriculture-crypto-bill/"
+  ],
+  "source_names": [
+   "Bitcoin Magazine",
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/sherrod-brown-senate-agriculture-crypto-bill/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/sherrod-brown-senate-agriculture-crypto-bill/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/sherrod-brown-senate-agriculture-crypto-bill/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Committee leadership pick."
+  ],
+  "market_significance": "Shapes the crypto market-structure bill debate next year.",
+  "trigger": "Senate Democratic caucus",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261217_049a59",
+  "headline": "Binance custodian Nest files a claim contesting U.S. forfeiture of about 1.17 billion frozen USDC, saying $342 million was never stolen",
+  "summary": "Nest Clearing and Custody filed a claim in federal court in Washington contesting the U.S. forfeiture of about 1.167 billion USDC frozen after the Oct. 29 theft, arguing about $342 million was never stolen.",
+  "detected_at": "2026-12-17T22:24-05:00",
+  "active_since": "2026-12-17T22:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "USDC"
+  ],
+  "event_type": "legal",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://storage.courtlistener.com/recap/gov.uscourts.dcd.299123/gov.uscourts.dcd.299123.10.0_2.pdf",
+   "https://crypto.news/binance-custody-firm-seeks-return-of-1-17b-in-frozen-usdc/"
+  ],
+  "source_names": [
+   "Court filing",
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.299123/gov.uscourts.dcd.299123.10.0_2.pdf",
+    "name": "Court filing",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/binance-custody-firm-seeks-return-of-1-17b-in-frozen-usdc/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.299123/gov.uscourts.dcd.299123.10.0_2.pdf",
+    "name": "Court filing",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/binance-custody-firm-seeks-return-of-1-17b-in-frozen-usdc/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Court filing",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.299123/gov.uscourts.dcd.299123.10.0_2.pdf",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/binance-custody-firm-seeks-return-of-1-17b-in-frozen-usdc/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Court filing in an ongoing case."
+  ],
+  "market_significance": "Could decide how much of the frozen USDC returns.",
+  "trigger": "Court filing",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
