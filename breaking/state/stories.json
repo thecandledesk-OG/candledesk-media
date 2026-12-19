@@ -121716,5 +121716,311 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261218_782a7d",
+  "headline": "SEC staff issues no-action letter letting Equiniti and Bullish convert shares between traditional and tokenized form",
+  "summary": "The SEC's Division of Corporation Finance said it would not recommend enforcement over a proposed Equiniti and Bullish program letting eligible securities switch between traditional and tokenized formats. It is staff relief, not a rule.",
+  "detected_at": "2026-12-18T19:17-05:00",
+  "active_since": "2026-12-18T19:17-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-18T17:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+   "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization"
+  ],
+  "source_names": [
+   "The Block",
+   "Cointelegraph"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Company-specific staff no-action relief; follows similar letters this week (WisdomTree)."
+  ],
+  "market_significance": "Another step toward tokenized stocks in the US.",
+  "trigger": "The Block 5:09 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261218_5fcfe0",
+  "headline": "Gala Games pauses its Ethereum bridge after a suspected exploit of about $5.4 million",
+  "summary": "Onchain monitors flagged GALA being minted from the null address into the bridge and about 1.8 million dollars of tokens moved out; the bridge was paused minutes later. Exact cause unconfirmed.",
+  "detected_at": "2026-12-18T19:17-05:00",
+  "active_since": "2026-12-18T19:17-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-18T15:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 5400000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://u.today/gala-exploit-alert-uniswap-aave-and-curve-tokens-reportedly-stolen"
+  ],
+  "source_names": [
+   "U.Today"
+  ],
+  "sources": [
+   {
+    "url": "https://u.today/gala-exploit-alert-uniswap-aave-and-curve-tokens-reportedly-stolen",
+    "name": "U.Today",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://u.today/gala-exploit-alert-uniswap-aave-and-curve-tokens-reportedly-stolen",
+    "name": "U.Today",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "U.Today",
+     "url": "https://u.today/gala-exploit-alert-uniswap-aave-and-curve-tokens-reportedly-stolen",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Suspected loss about $5.4M, below the $10M hack threshold; cause unconfirmed.",
+   "hack rule: about $5M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Bridge security remains a weak spot.",
+  "trigger": "U.Today / onchain monitor",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261218_023fcc",
+  "headline": "Bybit Card customer names, emails and addresses exposed in a breach at payment processor Thredd",
+  "summary": "A breach at card processor Thredd exposed some current and former Bybit Card customers' personal details. Bybit says its exchange systems were not affected and no card numbers or funds are confirmed taken.",
+  "detected_at": "2026-12-18T19:17-05:00",
+  "active_since": "2026-12-18T19:17-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.55,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://pakobserver.net/bybit-crypto-data-breach-customer-information-exposed-crypto/"
+  ],
+  "source_names": [
+   "Pakistan Observer"
+  ],
+  "sources": [
+   {
+    "url": "https://pakobserver.net/bybit-crypto-data-breach-customer-information-exposed-crypto/",
+    "name": "Pakistan Observer",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://pakobserver.net/bybit-crypto-data-breach-customer-information-exposed-crypto/",
+    "name": "Pakistan Observer",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Pakistan Observer",
+     "url": "https://pakobserver.net/bybit-crypto-data-breach-customer-information-exposed-crypto/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Third-party data exposure, no funds lost; single lower-tier source."
+  ],
+  "market_significance": "Third in a run of vendor data leaks at crypto firms this week.",
+  "trigger": "Pakistan Observer",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261218_11e942",
+  "headline": "Binance adds USDC-settled perpetual futures for chip stocks, gold and silver",
+  "summary": "Binance is listing USDC-settled perpetual contracts tracking semiconductor stocks and precious metals.",
+  "detected_at": "2026-12-18T19:17-05:00",
+  "active_since": "2026-12-18T19:17-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BNB"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-18T16:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine product listing."
+  ],
+  "market_significance": "Exchanges keep expanding into traditional-asset derivatives.",
+  "trigger": "The Block 4:16 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
