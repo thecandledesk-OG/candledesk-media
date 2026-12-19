@@ -117701,13 +117701,19 @@
    "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
    "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026",
    "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
-   "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin"
+   "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+   "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026/",
+   "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-19",
+   "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/"
   ],
   "source_names": [
    "CoinDesk",
    "CoinMarketCap",
    "The Motley Fool",
-   "Decrypt"
+   "Decrypt",
+   "TechBullion",
+   "MarketAlleys",
+   "The Crypto Basic"
   ],
   "sources": [
    {
@@ -117736,6 +117742,27 @@
     "name": "Decrypt",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026/",
+    "name": "TechBullion",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-19",
+    "name": "MarketAlleys",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/",
+    "name": "The Crypto Basic",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -117766,6 +117793,27 @@
     "name": "Decrypt",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026/",
+    "name": "TechBullion",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-19",
+    "name": "MarketAlleys",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/",
+    "name": "The Crypto Basic",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -117804,6 +117852,27 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "TechBullion",
+     "url": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "MarketAlleys",
+     "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-19",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -117865,6 +117934,42 @@
     "at": "2026-12-18T10:12-05:00",
     "headline": "Initia hacked again: $3.5 million taken, third chain halt since October",
     "summary": "Initia got hacked again. Third chain halt since October, three and a half million gone.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-19T10:12-05:00",
+    "headline": "Ether jumps about 9% in 24 hours to near $1,558",
+    "summary": "Here's what moved the chain today. Ether jumped nine percent overnight.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-19T10:12-05:00",
+    "headline": "Bitcoin climbs about 5% to near $46,935 as SEC staff clears tokenized shares",
+    "summary": "Green candles only! Bitcoin climbed five percent, and SEC staff cleared tokenized shares!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-19T10:12-05:00",
+    "headline": "SEC staff no-action relief is not a rule; Fear & Greed index at 12 (extreme fear)",
+    "summary": "Check the yields first. That's staff relief, not a rule, and fear sits at twelve.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-19T10:12-05:00",
+    "headline": "Spot bitcoin ETFs take in $12.6 million on Dec 18, ending six straight days of outflows totaling $1.15 billion",
+    "summary": "Psst... bitcoin ETFs took in twelve million dollars, ending six straight days of outflows.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
@@ -118868,7 +118973,8 @@
    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
    "https://coingecko.com/en/coins/ethereum",
    "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
-   "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/"
+   "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/",
+   "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
   ],
   "source_names": [
    "CoinDesk",
@@ -118886,7 +118992,8 @@
    "Yahoo Finance (Investing.com)",
    "CoinGecko",
    "Bitcoin.com News",
-   "CryptoTicker"
+   "CryptoTicker",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -119001,6 +119108,13 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -119079,6 +119193,13 @@
     "url": "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/",
     "name": "CryptoTicker",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "name": "CoinDesk",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -119167,6 +119288,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -119243,6 +119371,15 @@
     "new_development": true,
     "level": "IMPORTANT",
     "sources_added": 4,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-19T10:14-05:00",
+    "headline": "Bitcoin tops $47,000 in a 6% jump as the rally wipes out $313 million in BTC and ETH shorts; ether up about 8.5%",
+    "summary": "Bitcoin rose more than 6% in 24 hours to above $47,000 and ether gained about 8.5% to near $1,565, with SOL up more than 9%. CoinGlass data show $171.6M of BTC shorts and $141.8M of ETH shorts liquidated. Spot BTC ETFs took in $12.6M, ending a six-session $1.15B outflow streak; spot ETH ETFs took in $43M.",
+    "new_development": false,
+    "level": "IMPORTANT",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -122386,6 +122523,359 @@
   ],
   "market_significance": "Exchanges keep expanding into traditional-asset derivatives.",
   "trigger": "The Block 4:16 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261219_d71fdd",
+  "headline": "Gala bridge exploit: hacker mints 3.5 billion GALA, sends 2,974 ETH to Tornado Cash; GALA falls 22%",
+  "summary": "And a hacker minted three point five billion Gala tokens. The price sank twenty-two percent.",
+  "detected_at": "2026-12-19T10:12-05:00",
+  "active_since": "2026-12-19T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "GALA"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/"
+  ],
+  "source_names": [
+   "Bitcoin.com News"
+  ],
+  "sources": [
+   {
+    "url": "https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261219_ce8e7b",
+  "headline": "Auditor downgraded the pricing flaw five months before it cost Hylo depositors $9.9 million on Solana",
+  "summary": "CoinDesk reports Accretion Labs rated a Hylo pricing flaw low risk, then informational after Hylo left it unfixed. On Dec 11 an attacker exploited it with flash loans, draining about $9.9M (78% of Earn Pool deposits) in 12 seconds; hyUSD briefly lost its peg.",
+  "detected_at": "2026-12-19T10:14-05:00",
+  "active_since": "2026-12-19T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-11T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 9900000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Loss below $10M and the exploit happened on Dec 11; this is a follow-up postmortem.",
+   "hack rule: about $10M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Audit severity ratings under scrutiny.",
+  "trigger": "CoinDesk latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261219_4720ee",
+  "headline": "Tether says it can put more money behind USDT as bitcoin and gold losses revive reserve scrutiny",
+  "summary": "Tether told CoinDesk its excess reserves stay above $6 billion and it keeps a nearly $20 billion separate portfolio. CoinDesk estimates falling bitcoin and gold could have erased more than $6 billion of that cushion; USDT market cap is below $172 billion, its lowest since September 2025.",
+  "detected_at": "2026-12-19T10:14-05:00",
+  "active_since": "2026-12-19T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "USDT"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-19T08:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Commentary and scrutiny, no confirmed change to reserves or peg."
+  ],
+  "market_significance": "Largest stablecoin's capital cushion questioned.",
+  "trigger": "CoinDesk latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261219_631e49",
+  "headline": "Coinbase taps former Deribit CEO Luuk Strijers to lead its exchange business in a reorganization",
+  "summary": "Coinbase named former Deribit CEO Luuk Strijers to lead its exchange business as part of a reorganization.",
+  "detected_at": "2026-12-19T10:14-05:00",
+  "active_since": "2026-12-19T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-18T14:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Executive appointment."
+  ],
+  "market_significance": "Leadership change at the largest U.S. exchange.",
+  "trigger": "CoinDesk latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261219_55cf84",
+  "headline": "Army sergeant who won $400,000 on a Polymarket Maduro trade is convicted of wire fraud",
+  "summary": "A U.S. Army sergeant who won about $400,000 on a Polymarket bet tied to Maduro was convicted of wire fraud.",
+  "detected_at": "2026-12-19T10:14-05:00",
+  "active_since": "2026-12-19T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-18T19:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Individual legal case."
+  ],
+  "market_significance": "Insider-trading enforcement reaches prediction markets.",
+  "trigger": "CoinDesk latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
