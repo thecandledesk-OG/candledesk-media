@@ -114761,13 +114761,19 @@
    "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
    "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
    "https://crypto.news/ethereum-price-prediction-high-leverage-1300-support",
-   "https://www.fxleaders.com/news/2026/12/15/bitcoin-slips-back-below-45000-as-macro-jitters-trigger-wave-of-liquidations/"
+   "https://www.fxleaders.com/news/2026/12/15/bitcoin-slips-back-below-45000-as-macro-jitters-trigger-wave-of-liquidations/",
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-18-2026",
+   "https://tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion",
+   "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-december-18-2026/"
   ],
   "source_names": [
    "Cointelegraph",
    "The Block",
    "crypto.news",
-   "FX Leaders"
+   "FX Leaders",
+   "CoinMarketCap Academy",
+   "Tom's Hardware (TRM Labs data)",
+   "Rio Times"
   ],
   "sources": [
    {
@@ -114797,6 +114803,30 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-18-2026",
+    "name": "CoinMarketCap Academy",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-18T17:35Z"
+   },
+   {
+    "url": "https://tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion",
+    "name": "Tom's Hardware (TRM Labs data)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false,
+    "published": "2026-12-18T11:00Z"
+   },
+   {
+    "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-december-18-2026/",
+    "name": "Rio Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-19T01:03Z"
    }
   ],
   "gate_sources": [
@@ -114827,6 +114857,30 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-18-2026",
+    "name": "CoinMarketCap Academy",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-18T17:35Z"
+   },
+   {
+    "url": "https://tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion",
+    "name": "Tom's Hardware (TRM Labs data)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false,
+    "published": "2026-12-18T11:00Z"
+   },
+   {
+    "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-december-18-2026/",
+    "name": "Rio Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-19T01:03Z"
    }
   ],
   "verification_status": "VERIFIED",
@@ -114864,6 +114918,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinMarketCap Academy",
+     "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-18-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Tom's Hardware (TRM Labs data)",
+     "url": "https://tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-december-18-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -114883,6 +114958,33 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-18T22:19-05:00",
+    "headline": "Chainalysis counts a record of about $10 billion in crypto stolen in 2026, with North Korea-linked attackers behind nearly $8 billion",
+    "summary": "Chainalysis' year-end report (dated Dec. 17) counts about $10 billion stolen from January to early December, more than double 2025's $4.34 billion. North Korea-linked groups took nearly $8 billion across 41 attacks; the $6.4 billion Binance hack on Oct. 29 was about 65% of losses. TRM Labs separately puts 2026 hack losses near $9 billion, 83% tied to North Korea.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-18T22:19-05:00",
+    "headline": "U.S. Bank completes its first USDC subscription into Victory Park Capital's tokenized feeder fund",
+    "summary": "U.S. Bank completed its first subscription paid in USDC into Victory Park Capital's tokenized feeder fund, announced Dec. 17; the stablecoin was converted to dollars.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-18T22:19-05:00",
+    "headline": "Bitcoin slips 0.7% to about $44,450 as stocks rally, heading for a tenth weekly decline in eleven",
+    "summary": "Bitcoin closed Friday down about 0.7% near $44,447 and 6.6% over five sessions while the S&P 500 rose about 1.5%; ether fell about 1.1% to about $1,419. Analysts point to 10-year Treasury yields near 5% and a firmer dollar. Fear and Greed sits in extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -119202,10 +119304,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887"
+   "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-18-2026"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "CoinMarketCap Academy"
   ],
   "sources": [
    {
@@ -119214,6 +119318,14 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-18-2026",
+    "name": "CoinMarketCap Academy",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-18T17:35Z"
    }
   ],
   "gate_sources": [
@@ -119223,6 +119335,14 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-18-2026",
+    "name": "CoinMarketCap Academy",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-18T17:35Z"
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -119239,6 +119359,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinMarketCap Academy",
+     "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-18-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -119250,7 +119377,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-18T22:19-05:00",
+    "headline": "Solana Foundation says core developers moved the post-quantum mainnet target up to February 2027",
+    "summary": "The Solana Foundation said Thursday that core developers moved the mainnet target for post-quantum protections to February 2027, ahead of the earlier March 31 goal.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -121830,10 +121967,14 @@
   },
   "emergency": false,
   "source_urls": [
-   "https://u.today/gala-exploit-alert-uniswap-aave-and-curve-tokens-reportedly-stolen"
+   "https://u.today/gala-exploit-alert-uniswap-aave-and-curve-tokens-reportedly-stolen",
+   "https://www.kucoin.com/news/flash/gala-games-bridge-suspected-of-being-hacked-1-8788-billion-gala-stolen-2-975-eth-moved-to-tornado-cash",
+   "https://crypto.news/gala-price-plunges-22-percent-bridge-exploit/"
   ],
   "source_names": [
-   "U.Today"
+   "U.Today",
+   "KuCoin News (MarsBit/Lookonchain)",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -121842,6 +121983,22 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/gala-games-bridge-suspected-of-being-hacked-1-8788-billion-gala-stolen-2-975-eth-moved-to-tornado-cash",
+    "name": "KuCoin News (MarsBit/Lookonchain)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-19T02:49Z"
+   },
+   {
+    "url": "https://crypto.news/gala-price-plunges-22-percent-bridge-exploit/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false,
+    "published": "2026-12-18T19:45Z"
    }
   ],
   "gate_sources": [
@@ -121851,6 +122008,22 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/gala-games-bridge-suspected-of-being-hacked-1-8788-billion-gala-stolen-2-975-eth-moved-to-tornado-cash",
+    "name": "KuCoin News (MarsBit/Lookonchain)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-19T02:49Z"
+   },
+   {
+    "url": "https://crypto.news/gala-price-plunges-22-percent-bridge-exploit/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false,
+    "published": "2026-12-18T19:45Z"
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -121867,6 +122040,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin News (MarsBit/Lookonchain)",
+     "url": "https://www.kucoin.com/news/flash/gala-games-bridge-suspected-of-being-hacked-1-8788-billion-gala-stolen-2-975-eth-moved-to-tornado-cash",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/gala-price-plunges-22-percent-bridge-exploit/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -121879,7 +122066,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-18T22:19-05:00",
+    "headline": "Gala bridge exploit update: on-chain trackers say the attacker moved 2,975 ETH (about $4.6 million) to Tornado Cash",
+    "summary": "On-chain monitors (Lookonchain, via MarsBit/KuCoin) report the suspected Gala Ethereum bridge attacker moved 2,975 ETH, about $4.6 million, to Tornado Cash. GALA fell about 22%. Gala has not confirmed the cause or total losses; total stays below $10 million on available figures.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
