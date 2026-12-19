@@ -118975,7 +118975,11 @@
    "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
    "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/",
    "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-   "https://www.coindesk.com/price"
+   "https://www.coindesk.com/price",
+   "https://newstodayworld.org/entertainment-news/2026/12/19/daily-crypto-news-december-19-2026/",
+   "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december",
+   "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+   "https://news.bitcoin.com/finance/solana-firm-forward-548m-loss-refinances-debt-avert-forced-sol-sales/"
   ],
   "source_names": [
    "CoinDesk",
@@ -118995,7 +118999,11 @@
    "Bitcoin.com News",
    "CryptoTicker",
    "CoinDesk",
-   "CoinDesk prices"
+   "CoinDesk prices",
+   "News Today World",
+   "The Crypto Desk",
+   "Cointelegraph",
+   "Bitcoin.com News"
   ],
   "sources": [
    {
@@ -119124,6 +119132,34 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://newstodayworld.org/entertainment-news/2026/12/19/daily-crypto-news-december-19-2026/",
+    "name": "News Today World",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december",
+    "name": "The Crypto Desk",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/finance/solana-firm-forward-548m-loss-refinances-debt-avert-forced-sol-sales/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -119217,6 +119253,34 @@
     "name": "CoinDesk prices",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://newstodayworld.org/entertainment-news/2026/12/19/daily-crypto-news-december-19-2026/",
+    "name": "News Today World",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december",
+    "name": "The Crypto Desk",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/finance/solana-firm-forward-548m-loss-refinances-debt-avert-forced-sol-sales/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -119318,6 +119382,34 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "News Today World",
+     "url": "https://newstodayworld.org/entertainment-news/2026/12/19/daily-crypto-news-december-19-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Desk",
+     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/finance/solana-firm-forward-548m-loss-refinances-debt-avert-forced-sol-sales/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -119409,6 +119501,33 @@
     "at": "2026-12-19T13:19-05:00",
     "headline": "Bitcoin tops $47,000 in a 6% jump as a rally wipes out $313 million in BTC and ETH shorts; ether up 8.5%, solana up 9%",
     "summary": "Bitcoin rose more than 6% in 24 hours to above $47,000, ether gained 8.5% to about $1,565 and solana more than 9%, as about $313 million of short bets on BTC and ETH were liquidated (CoinGlass). Spot bitcoin ETFs saw a small net inflow Friday, ending a six-session outflow streak.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-19T16:19-05:00",
+    "headline": "Crypto rebounds: bitcoin back above $47,000, ether up about 7%, solana up about 9% as shorts get squeezed",
+    "summary": "Bitcoin rose about 5.5% in 24 hours to roughly $47,300, ether about 6.6% to $1,563, XRP about 5% and solana about 8.9%, per CoinGecko data cited by News Today World. Over $313 million of BTC and ETH shorts were liquidated; spot bitcoin ETFs logged their first inflow day since Dec 9 ($12.6M on Dec 18).",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-19T16:19-05:00",
+    "headline": "Aave contributor proposes up to 39,639 ETH from the treasury to clear bad debt from April's Kelp bridge exploit",
+    "summary": "TokenLogic proposed the Aave DAO contribute up to 39,639 ETH to the DeFi United recovery effort to settle 52,964 WETH of bad debt; it seeks feedback before a formal vote.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-19T16:19-05:00",
+    "headline": "Solana treasury firm Forward Industries reports a $548 million preliminary loss and refinances debt to avoid forced SOL sales",
+    "summary": "Forward Industries reported a preliminary $548M loss for the year to Sept 30 and refinanced $177.5M of borrowing to reduce the risk of forced SOL sales.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -120336,16 +120455,25 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://cryptobriefing.com/coinbase-exchange-december-19-system-upgrade"
+   "https://cryptobriefing.com/coinbase-exchange-december-19-system-upgrade",
+   "https://globaleye24.com/news/coinbase-restores-trading-after-scheduled-maintenance-6137"
   ],
   "source_names": [
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "GlobalEye24"
   ],
   "sources": [
    {
     "url": "https://cryptobriefing.com/coinbase-exchange-december-19-system-upgrade",
     "name": "Crypto Briefing",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://globaleye24.com/news/coinbase-restores-trading-after-scheduled-maintenance-6137",
+    "name": "GlobalEye24",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -120355,6 +120483,13 @@
     "url": "https://cryptobriefing.com/coinbase-exchange-december-19-system-upgrade",
     "name": "Crypto Briefing",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://globaleye24.com/news/coinbase-restores-trading-after-scheduled-maintenance-6137",
+    "name": "GlobalEye24",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -120373,6 +120508,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "GlobalEye24",
+     "url": "https://globaleye24.com/news/coinbase-restores-trading-after-scheduled-maintenance-6137",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -120384,7 +120526,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-19T16:19-05:00",
+    "headline": "Coinbase restores trading after its planned four-hour Saturday upgrade",
+    "summary": "Coinbase said all systems were re-enabled and trading restored after the scheduled Dec 19 upgrade (7-11 AM PT) that paused trading, transfers and API access; no problems reported.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -121308,11 +121460,15 @@
   "emergency": false,
   "source_urls": [
    "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html"
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+   "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december",
+   "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/"
   ],
   "source_names": [
    "The Block",
-   "Yahoo Finance (Investing.com)"
+   "Yahoo Finance (Investing.com)",
+   "The Crypto Desk",
+   "Bitcoin.com News"
   ],
   "sources": [
    {
@@ -121329,6 +121485,20 @@
     "checked": true,
     "confirms": true,
     "origin": "Investing.com"
+   },
+   {
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december",
+    "name": "The Crypto Desk",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -121346,6 +121516,20 @@
     "checked": true,
     "confirms": true,
     "origin": "Investing.com"
+   },
+   {
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december",
+    "name": "The Crypto Desk",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
@@ -121369,6 +121553,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Crypto Desk",
+     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -121388,6 +121586,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-19T16:19-05:00",
+    "headline": "Twenty early bitcoin addresses move 7,522 BTC, about $344 million, in 45 hours; ten are named in New York's 'Noah Doe' abandoned-property suit",
+    "summary": "Bitcoin.com News reports 20 addresses created 2011-2017 moved 7,522.59 BTC over roughly 45 hours; ten of them, holding about $328.6 million, are among 39,069 addresses in a New York lawsuit seeking to treat them as abandoned property.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -123067,6 +123274,176 @@
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261219_11bbe1",
+  "headline": "TON lending protocol EVAA suspends all pools after a roughly $1.2 million exploit",
+  "summary": "EVAA confirmed an attacker borrowed about 796,299 USDT, 494,071 TON and smaller assets, about $1.21 million in total; it suspended lending pools and says its admin keys are secure.",
+  "detected_at": "2026-12-19T16:19-05:00",
+  "active_since": "2026-12-19T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 1210000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://thecryptobasic.com/2026/12/19/tcb-daily-edition-what-happened-in-crypto-on-december-19-2026/",
+   "https://en.coinotag.com/evaa-protocol-exploit-drains-1-17m-usdt-ton",
+   "https://cryptonews.net/news/security/33923834/",
+   "https://paragraph.com/@bscnalpha/bscn-debrief-two-crypto-bridges-just-got-drained"
+  ],
+  "source_names": [
+   "The Crypto Basic",
+   "Coinotag",
+   "Cryptonews.net",
+   "BSCN"
+  ],
+  "sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/19/tcb-daily-edition-what-happened-in-crypto-on-december-19-2026/",
+    "name": "The Crypto Basic",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.coinotag.com/evaa-protocol-exploit-drains-1-17m-usdt-ton",
+    "name": "Coinotag",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/security/33923834/",
+    "name": "Cryptonews.net",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://paragraph.com/@bscnalpha/bscn-debrief-two-crypto-bridges-just-got-drained",
+    "name": "BSCN",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/19/tcb-daily-edition-what-happened-in-crypto-on-december-19-2026/",
+    "name": "The Crypto Basic",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.coinotag.com/evaa-protocol-exploit-drains-1-17m-usdt-ton",
+    "name": "Coinotag",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/security/33923834/",
+    "name": "Cryptonews.net",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://paragraph.com/@bscnalpha/bscn-debrief-two-crypto-bridges-just-got-drained",
+    "name": "BSCN",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/19/tcb-daily-edition-what-happened-in-crypto-on-december-19-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Coinotag",
+     "url": "https://en.coinotag.com/evaa-protocol-exploit-drains-1-17m-usdt-ton",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://cryptonews.net/news/security/33923834/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "BSCN",
+     "url": "https://paragraph.com/@bscnalpha/bscn-debrief-two-crypto-bridges-just-got-drained",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Loss far below $10M threshold",
+   "hack rule: about $1M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Another DeFi exploit in a record year for thefts",
+  "trigger": "Newsletter roundup",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-19T16:19-05:00",
+    "headline": "Velo suspends a bridge partner after 829 million VELO were drained from its Stellar account",
+    "summary": "Velo Labs says about 829.2 million VELO were moved without authorization from a third-party bridge partner's Stellar account on Dec 17 and sold for roughly 3.06 million XLM (about $372,000); it suspended that bridge and is reconciling reserves.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-19T16:19-05:00",
+    "headline": "Spot ether ETFs end an 11-week outflow streak with $47.7 million of weekly inflows; bitcoin ETFs lose $902 million on the week",
+    "summary": "Farside data cited by The Crypto Basic: US spot ether ETFs took in $47.7M net in the week to Dec 18, ending about $3.4B of outflows over 11 weeks; bitcoin ETFs had $902.4M of weekly net outflows.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-19T16:19-05:00",
+    "headline": "Canton Network turns on quantum-resistant transaction signing on mainnet",
+    "summary": "Canton Network says quantum-resistant signing is live on mainnet, 11 days after it accelerated its security roadmap, with more signing and encryption features planned for the first half of 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
