@@ -118974,7 +118974,8 @@
    "https://coingecko.com/en/coins/ethereum",
    "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
    "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/",
-   "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+   "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+   "https://www.coindesk.com/price"
   ],
   "source_names": [
    "CoinDesk",
@@ -118993,7 +118994,8 @@
    "CoinGecko",
    "Bitcoin.com News",
    "CryptoTicker",
-   "CoinDesk"
+   "CoinDesk",
+   "CoinDesk prices"
   ],
   "sources": [
    {
@@ -119115,6 +119117,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price",
+    "name": "CoinDesk prices",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -119199,6 +119208,13 @@
    {
     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
     "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price",
+    "name": "CoinDesk prices",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -119295,6 +119311,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk prices",
+     "url": "https://www.coindesk.com/price",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -119379,6 +119402,15 @@
     "summary": "Bitcoin rose more than 6% in 24 hours to above $47,000 and ether gained about 8.5% to near $1,565, with SOL up more than 9%. CoinGlass data show $171.6M of BTC shorts and $141.8M of ETH shorts liquidated. Spot BTC ETFs took in $12.6M, ending a six-session $1.15B outflow streak; spot ETH ETFs took in $43M.",
     "new_development": false,
     "level": "IMPORTANT",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-19T13:19-05:00",
+    "headline": "Bitcoin tops $47,000 in a 6% jump as a rally wipes out $313 million in BTC and ETH shorts; ether up 8.5%, solana up 9%",
+    "summary": "Bitcoin rose more than 6% in 24 hours to above $47,000, ether gained 8.5% to about $1,565 and solana more than 9%, as about $313 million of short bets on BTC and ETH were liquidated (CoinGlass). Spot bitcoin ETFs saw a small net inflow Friday, ending a six-session outflow streak.",
+    "new_development": false,
+    "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
    }
@@ -121098,11 +121130,17 @@
   "emergency": false,
   "source_urls": [
    "https://www.ic3.gov/PSA/2026/PSA261217",
-   "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080"
+   "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+   "https://www.cryptotimes.io/2026/12/19/binance-founder-cz-points-to-north-koreas-cita-lab-behind-6-3b-hack/",
+   "https://news.sbs.co.kr/english/article.do?news_id=N1008900634",
+   "https://en.cryptonomist.ch/2026/12/19/binance-6b-hack/"
   ],
   "source_names": [
    "FBI IC3",
-   "The Block"
+   "The Block",
+   "The Crypto Times",
+   "SBS News",
+   "The Cryptonomist"
   ],
   "sources": [
    {
@@ -121118,6 +121156,30 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/19/binance-founder-cz-points-to-north-koreas-cita-lab-behind-6-3b-hack/",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900634",
+    "name": "SBS News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://en.cryptonomist.ch/2026/12/19/binance-6b-hack/",
+    "name": "The Cryptonomist",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
    }
   ],
   "gate_sources": [
@@ -121134,6 +121196,30 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/19/binance-founder-cz-points-to-north-koreas-cita-lab-behind-6-3b-hack/",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900634",
+    "name": "SBS News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://en.cryptonomist.ch/2026/12/19/binance-6b-hack/",
+    "name": "The Cryptonomist",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
    }
   ],
   "verification_status": "VERIFIED",
@@ -121157,6 +121243,27 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/19/binance-founder-cz-points-to-north-koreas-cita-lab-behind-6-3b-hack/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900634",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Cryptonomist",
+     "url": "https://en.cryptonomist.ch/2026/12/19/binance-6b-hack/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -121168,7 +121275,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-19T13:19-05:00",
+    "headline": "Binance says the $6.3 billion October hack began with a fake job interview from North Korea's 'CITA Lab' front",
+    "summary": "Bloomberg reported, with a Binance spokesperson confirming, that the fake firm CITA Lab approached a Binance engineer through Maimai with a job interview and coding task in September, weeks before the October 29 theft of about $6.3 billion. The FBI this week named CITA Lab as a TraderTraitor front. CZ said the hackers hire real headhunting firms.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -122876,6 +122993,76 @@
   ],
   "market_significance": "Insider-trading enforcement reaches prediction markets.",
   "trigger": "CoinDesk latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261219_66e7fd",
+  "headline": "Crypto thefts topped a record $10 billion in 2026, with North Korea behind most of it",
+  "summary": "Decrypt reports that crypto thefts reached a record of more than $10 billion in 2026, with North Korean groups responsible for most of the losses, led by the Binance hack in October.",
+  "detected_at": "2026-12-19T13:19-05:00",
+  "active_since": "2026-12-19T13:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-18T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
+  ],
+  "source_names": [
+   "Decrypt"
+  ],
+  "sources": [
+   {
+    "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Year-end tally, not a new incident."
+  ],
+  "market_significance": "Context for security stories.",
+  "trigger": "annual report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
