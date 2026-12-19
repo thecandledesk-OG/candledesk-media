@@ -118864,7 +118864,11 @@
    "https://paragraph.com/@bscnalpha/ether-rebounds-past-tether-to-reclaim-second-largest-spot",
    "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
    "https://www.cryptotimes.io/2026/12/17/crypto-market-gains-4-2-as-bitcoin-climbs-5-and-ethereum-jumps-10/",
-   "https://fortune.com/article/price-of-bitcoin-12-17-2026/"
+   "https://fortune.com/article/price-of-bitcoin-12-17-2026/",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+   "https://coingecko.com/en/coins/ethereum",
+   "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
+   "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/"
   ],
   "source_names": [
    "CoinDesk",
@@ -118878,7 +118882,11 @@
    "BSC News",
    "The Motley Fool",
    "The Crypto Times",
-   "Fortune"
+   "Fortune",
+   "Yahoo Finance (Investing.com)",
+   "CoinGecko",
+   "Bitcoin.com News",
+   "CryptoTicker"
   ],
   "sources": [
    {
@@ -118964,6 +118972,35 @@
     "kind": "secondary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+    "name": "Yahoo Finance (Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Investing.com"
+   },
+   {
+    "url": "https://coingecko.com/en/coins/ethereum",
+    "name": "CoinGecko",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -119015,15 +119052,44 @@
     "kind": "secondary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+    "name": "Yahoo Finance (Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Investing.com"
+   },
+   {
+    "url": "https://coingecko.com/en/coins/ethereum",
+    "name": "CoinGecko",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -119073,6 +119139,34 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; opened but does not confirm the claim"
+    },
+    {
+     "name": "Yahoo Finance (Investing.com)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinGecko",
+     "url": "https://coingecko.com/en/coins/ethereum",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -119140,6 +119234,15 @@
     "new_development": true,
     "level": "IMPORTANT",
     "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-19T07:21-05:00",
+    "headline": "Ether jumps about 10% in 24 hours as a short squeeze lifts bitcoin back above $47,000",
+    "summary": "Ether rose roughly 10% over 24 hours to about $1,570 (CoinGecko: +10.1%, range $1,420-$1,577), bitcoin gained about 5-6% to around $47,000, solana about 8-9% and XRP about 4-5%. The move began Friday evening ET as bitcoin cleared $46,400 and roughly $400-500 million of short positions were liquidated; the Crypto Fear & Greed Index rose to 10, ending a record 14-day run in single digits. No single trigger has been confirmed.",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 4,
     "verification": "VERIFIED"
    }
   ],
@@ -119797,14 +119900,16 @@
    "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
    "https://unchainedcrypto.com/kucoin-vows-eu-court-fight-over-transaction-ban-asks-eu-users-to-pull-funds-before-jan-7/",
    "https://cryptobriefing.com/kucoin-global-challenge-eu-transaction-ban/",
-   "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+   "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html"
   ],
   "source_names": [
    "KuCoin (official statement)",
    "CoinDesk",
    "Unchained",
    "Crypto Briefing",
-   "Council of the EU press release"
+   "Council of the EU press release",
+   "Yahoo Finance (Investing.com)"
   ],
   "sources": [
    {
@@ -119841,6 +119946,14 @@
     "kind": "primary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+    "name": "Yahoo Finance (Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Investing.com"
    }
   ],
   "gate_sources": [
@@ -119878,15 +119991,23 @@
     "kind": "primary",
     "checked": true,
     "confirms": false
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+    "name": "Yahoo Finance (Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Investing.com"
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 3,
+   "independent_sources": 4,
    "has_primary": true,
    "score": 1.0,
-   "reason": "3 independent credible sources confirm it (incl. a primary source)",
+   "reason": "4 independent credible sources confirm it (incl. a primary source)",
    "sources_checked": [
     {
      "name": "KuCoin (official statement)",
@@ -119922,6 +120043,13 @@
      "category": "primary",
      "counts": false,
      "note": "primary (claimed official source; domain not on the known list); opened but does not confirm the claim"
+    },
+    {
+     "name": "Yahoo Finance (Investing.com)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -119933,7 +120061,17 @@
   "content_created": true,
   "publication_status": "DRAFTED",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-19T07:21-05:00",
+    "headline": "Binance restricts transfers with KuCoin Global's operator and other providers after the EU's 22nd Russia sanctions package",
+    "summary": "Binance restricted transfers involving 16 providers, including KuCoin Global's operator, following the EU's latest Russia sanctions package; affected customers have until January 7 to wind down.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [
    "6b242b30b5fafaab5ff3a081",
    "6b242b31390dd77b15fb4c31",
@@ -120915,10 +121053,12 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093"
+   "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "Yahoo Finance (Investing.com)"
   ],
   "sources": [
    {
@@ -120927,6 +121067,14 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+    "name": "Yahoo Finance (Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Investing.com"
    }
   ],
   "gate_sources": [
@@ -120936,19 +121084,34 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
+    "name": "Yahoo Finance (Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Investing.com"
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
      "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance (Investing.com)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
@@ -120963,7 +121126,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-19T07:21-05:00",
+    "headline": "About 7,522 BTC moves from long-dormant addresses, most tied to a New York ownership lawsuit",
+    "summary": "Roughly 7,522 BTC (about $344 million) moved across 24 transactions from long-dormant addresses, with ten addresses named in a New York lawsuit over allegedly abandoned bitcoin accounting for most of it. Owners and motives are unknown.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
