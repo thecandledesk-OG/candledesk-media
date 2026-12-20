@@ -123501,5 +123501,78 @@
   ],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261219_b18e03",
+  "headline": "Ethereum options protocol Panoptic pauses V2 markets after a flash-loan exploit drains about 351,000 USDC",
+  "summary": "An attacker used a Balancer flash loan to drain 351,024 USDC from Panoptic V2 markets at 6:26 p.m. ET Friday. Panoptic paused V2 at 7:18 p.m. and disabled its app; about 231 ETH went to Tornado Cash. Cause and total losses not yet disclosed.",
+  "detected_at": "2026-12-19T22:18-05:00",
+  "active_since": "2026-12-19T22:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-18T18:26-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 351024
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small DeFi exploit, far below the $10M threshold.",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Another audited DeFi protocol exploited; limited market impact.",
+  "trigger": "WebSearch: crypto exploit Dec 19",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
