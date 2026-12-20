@@ -124107,5 +124107,98 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261220_645d81",
+  "headline": "Canton Network activates ML-DSA post-quantum signatures on mainnet, 11 days after fast-tracking the rollout",
+  "summary": "Canton Network turned on ML-DSA-65 post-quantum signing for production use on mainnet on Dec 19 after super validators voted 13-0. Holders must move assets to compatible wallets; operators can switch keys in Q1 2027, with full rollout targeted by July 2027.",
+  "detected_at": "2026-12-20T10:29-05:00",
+  "active_since": "2026-12-20T10:29-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "CC"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-19T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+   "https://x.com/CantonNetwork/status/2134298457510936603"
+  ],
+  "source_names": [
+   "The Block",
+   "Canton Network on X"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/CantonNetwork/status/2134298457510936603",
+    "name": "Canton Network on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/CantonNetwork/status/2134298457510936603",
+    "name": "Canton Network on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Canton Network on X",
+     "url": "https://x.com/CantonNetwork/status/2134298457510936603",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Smaller-network upgrade in the ongoing post-quantum trend."
+  ],
+  "market_significance": "Daily-show item for the post-quantum thread.",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
