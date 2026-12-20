@@ -124078,14 +124078,16 @@
    "https://www.tokenpost.com/news/regulation/79147",
    "https://gazewire.com/economy/fintech-and-crypto/senate-confirms-four-sec-and-cftc-commissioners-as-crypto-agenda-advances",
    "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-   "https://www.gambling.com/news/senate-confirms-two-cftc-commissioners-in-103-nominee-package"
+   "https://www.gambling.com/news/senate-confirms-two-cftc-commissioners-in-103-nominee-package",
+   "https://investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873"
   ],
   "source_names": [
    "The Block",
    "TokenPost",
    "GazeWire",
    "CoinDesk (Dec 7, procedural vote)",
-   "Gambling.com"
+   "Gambling.com",
+   "Investing.com (Reuters)"
   ],
   "sources": [
    {
@@ -124122,6 +124124,15 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+    "name": "Investing.com (Reuters)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters",
+    "published": "2026-12-20T01:31-05:00"
    }
   ],
   "gate_sources": [
@@ -124159,6 +124170,15 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+    "name": "Investing.com (Reuters)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters",
+    "published": "2026-12-20T01:31-05:00"
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -124203,6 +124223,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Investing.com (Reuters)",
+     "url": "https://investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -124219,6 +124246,15 @@
     "at": "2026-12-20T13:19-05:00",
     "headline": "Senate CFTC and SEC commissioner confirmations date to a Dec. 7 en bloc vote, not a new vote this weekend",
     "summary": "Re-check of the weekend report: the Senate confirmed CFTC commissioners Nathan Anonick and Matthew Rowland, plus two SEC commissioners, in a 103-nominee en bloc package (S.Res.979, 51-43) on Dec. 7. No newer vote was found.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-20T16:13-05:00",
+    "headline": "Senate gives final confirmation to two SEC and two CFTC commissioners, one Democrat each, ending the CFTC's one-member run",
+    "summary": "Reuters (Dec 20, 1:31 AM ET) reports the Senate voted 50-47 on a bloc of Trump nominees that included Steven Levine and Kristin Johnson for the SEC and Nathan Anonick and Matthew Rowland for the CFTC.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -124433,6 +124469,78 @@
   ],
   "market_significance": "Traders watch for any BlackRock move beyond BTC and ETH funds.",
   "trigger": "TokenPost and Yahoo Finance (24/7 Wall St.) recaps Dec 19-20",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261220_8c28f2",
+  "headline": "Bitcoin developer James O'Beirne proposes 'Hashstone' as a rival to the Waystone post-quantum plan; Pieter Wuille warns of 'systemic risk'",
+  "summary": "Hashstone would let holders keep signing with current secp256k1 keys while adding a quantum-resistant SHRINCS backup under a new bc1z address format. Waystone co-author Pieter Wuille says relying on existing cryptography at scale creates systemic risk.",
+  "detected_at": "2026-12-20T16:13-05:00",
+  "active_since": "2026-12-20T16:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-19T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-20T13:12-05:00"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-20T13:12-05:00"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: A proposal and developer debate, nothing activated."
+  ],
+  "market_significance": "Shapes how Bitcoin may handle quantum risk.",
+  "trigger": "The Block latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
