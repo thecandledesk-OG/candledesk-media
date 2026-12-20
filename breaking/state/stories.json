@@ -118218,7 +118218,10 @@
    "https://news.bitcoin.com/featured/ethereums-justin-drake-warns-much-more-devastating-cryptographic-attack/",
    "https://www.kucoin.com/news/flash/ethereum-foundation-researchers-warn-of-elliptic-curve-attack-binance-enters-bunker-mode",
    "https://x.com/TheBlockCo/status/2133551627718299892",
-   "https://www.forbes.com/sites/digital-assets/2026/12/17/bitcoin-braced-for-devastating-crypto-attack-as-extreme-fear-fuels-price-panic/"
+   "https://www.forbes.com/sites/digital-assets/2026/12/17/bitcoin-braced-for-devastating-crypto-attack-as-extreme-fear-fuels-price-panic/",
+   "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer",
+   "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/",
+   "https://liqwall.com/news/2026-12-20"
   ],
   "source_names": [
    "The Block",
@@ -118229,7 +118232,10 @@
    "Bitcoin.com News",
    "KuCoin News (BlockTempo republish)",
    "The Block on X",
-   "Forbes"
+   "Forbes",
+   "Crypto Briefing",
+   "crypto.news",
+   "Liqwall"
   ],
   "sources": [
    {
@@ -118294,6 +118300,27 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://liqwall.com/news/2026-12-20",
+    "name": "Liqwall",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -118350,6 +118377,27 @@
     "url": "https://www.forbes.com/sites/digital-assets/2026/12/17/bitcoin-braced-for-devastating-crypto-attack-as-extreme-fear-fuels-price-panic/",
     "name": "Forbes",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://liqwall.com/news/2026-12-20",
+    "name": "Liqwall",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -118417,6 +118465,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Liqwall",
+     "url": "https://liqwall.com/news/2026-12-20",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -118453,6 +118522,24 @@
     "headline": "Ethereum Foundation's Justin Drake says researchers found an unpublished, 'much more devastating' attack on elliptic-curve cryptography",
     "summary": "Drake said seven EF researchers identified an undisclosed attack on elliptic-curve cryptography, more serious than this week's theoretical advance, and urged holders of large exposed keys and Tornado Cash users to move funds. Details are not public, no funds have been lost, and he said there is no reason to panic.",
     "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-20T07:23-05:00",
+    "headline": "OpenAI posts a claimed proof of the Birch and Swinnerton-Dyer rank conjecture; crypto outlets say it does not touch bitcoin's key security",
+    "summary": "On Dec. 19 OpenAI published an 896-page manuscript with Lean proof files claiming to prove the rank part of the Birch and Swinnerton-Dyer conjecture about elliptic curves. No mathematician has confirmed it yet. Bitcoin's secp256k1 curve is over a finite field and relies on the discrete logarithm problem, which the paper does not address. Some market coverage tied a small crypto dip to renewed AI security fears.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-20T07:23-05:00",
+    "headline": "Bitcoin holds near $46,300, down about 1.6% in 24 hours; ether, XRP and solana slip 0.5-1.8%",
+    "summary": "Bitcoin traded around $46,342 on Sunday morning, down about 1.6% over 24 hours. Ether was near $1,547 (-1.3%), XRP near $0.78 (-1.8%) and solana near $59.64 (-0.6%). Total crypto market cap is about $1.72 trillion. Liquidations on Dec. 19 were about $201 million, mostly shorts.",
+    "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
