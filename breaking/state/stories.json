@@ -120456,11 +120456,15 @@
   "emergency": false,
   "source_urls": [
    "https://cryptobriefing.com/coinbase-exchange-december-19-system-upgrade",
-   "https://globaleye24.com/news/coinbase-restores-trading-after-scheduled-maintenance-6137"
+   "https://globaleye24.com/news/coinbase-restores-trading-after-scheduled-maintenance-6137",
+   "https://status.exchange.coinbase.com/",
+   "https://coinedition.com/crypto-live-news/coinbase-restores-exchange-services-as-traders-await-full/"
   ],
   "source_names": [
    "Crypto Briefing",
-   "GlobalEye24"
+   "GlobalEye24",
+   "Coinbase Exchange Status",
+   "Coin Edition"
   ],
   "sources": [
    {
@@ -120474,6 +120478,20 @@
     "url": "https://globaleye24.com/news/coinbase-restores-trading-after-scheduled-maintenance-6137",
     "name": "GlobalEye24",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://status.exchange.coinbase.com/",
+    "name": "Coinbase Exchange Status",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinedition.com/crypto-live-news/coinbase-restores-exchange-services-as-traders-await-full/",
+    "name": "Coin Edition",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -120492,15 +120510,29 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://status.exchange.coinbase.com/",
+    "name": "Coinbase Exchange Status",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinedition.com/crypto-live-news/coinbase-restores-exchange-services-as-traders-await-full/",
+    "name": "Coin Edition",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
-   "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "Crypto Briefing",
@@ -120512,6 +120544,20 @@
     {
      "name": "GlobalEye24",
      "url": "https://globaleye24.com/news/coinbase-restores-trading-after-scheduled-maintenance-6137",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Coinbase Exchange Status",
+     "url": "https://status.exchange.coinbase.com/",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "Coin Edition",
+     "url": "https://coinedition.com/crypto-live-news/coinbase-restores-exchange-services-as-traders-await-full/",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -120534,6 +120580,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-19T19:19-05:00",
+    "headline": "Coinbase completes its scheduled four-hour exchange upgrade; non-trading services back early, markets reopened in phases",
+    "summary": "Coinbase took its exchange, Coinbase.com and Prime offline from about 10 AM ET on Dec. 19 for a planned system upgrade. Non-trading services returned around 12:41 PM ET, ahead of the four-hour estimate, and markets reopened in phases through cancel-only and auction modes. Coinbase's status page shows no incidents.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
