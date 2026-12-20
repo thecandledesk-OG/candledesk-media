@@ -118221,7 +118221,8 @@
    "https://www.forbes.com/sites/digital-assets/2026/12/17/bitcoin-braced-for-devastating-crypto-attack-as-extreme-fear-fuels-price-panic/",
    "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer",
    "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/",
-   "https://liqwall.com/news/2026-12-20"
+   "https://liqwall.com/news/2026-12-20",
+   "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/"
   ],
   "source_names": [
    "The Block",
@@ -118235,7 +118236,8 @@
    "Forbes",
    "Crypto Briefing",
    "crypto.news",
-   "Liqwall"
+   "Liqwall",
+   "Sunday Guardian"
   ],
   "sources": [
    {
@@ -118321,6 +118323,13 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/",
+    "name": "Sunday Guardian",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -118399,6 +118408,13 @@
     "name": "Liqwall",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/",
+    "name": "Sunday Guardian",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -118486,6 +118502,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Sunday Guardian",
+     "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -118539,6 +118562,15 @@
     "at": "2026-12-20T07:23-05:00",
     "headline": "Bitcoin holds near $46,300, down about 1.6% in 24 hours; ether, XRP and solana slip 0.5-1.8%",
     "summary": "Bitcoin traded around $46,342 on Sunday morning, down about 1.6% over 24 hours. Ether was near $1,547 (-1.3%), XRP near $0.78 (-1.8%) and solana near $59.64 (-0.6%). Total crypto market cap is about $1.72 trillion. Liquidations on Dec. 19 were about $201 million, mostly shorts.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-20T10:18-05:00",
+    "headline": "Bitcoin slips back under $47,000 as an OpenAI elliptic-curve math paper revives quantum and AI security worries; fear index at extreme fear",
+    "summary": "Bitcoin fell about 1.6% to under $47,000, with ether down about 1.3%, XRP 1.8% and solana 0.6%; total market cap near $1.72 trillion. An OpenAI paper on the Birch and Swinnerton-Dyer conjecture about elliptic curves revived security worries, though it shows no way to recover private keys.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -123442,13 +123474,15 @@
    "https://thecryptobasic.com/2026/12/19/tcb-daily-edition-what-happened-in-crypto-on-december-19-2026/",
    "https://en.coinotag.com/evaa-protocol-exploit-drains-1-17m-usdt-ton",
    "https://cryptonews.net/news/security/33923834/",
-   "https://paragraph.com/@bscnalpha/bscn-debrief-two-crypto-bridges-just-got-drained"
+   "https://paragraph.com/@bscnalpha/bscn-debrief-two-crypto-bridges-just-got-drained",
+   "https://coinmarketcap.com/cmc-ai/evaa-protocol/latest-updates/"
   ],
   "source_names": [
    "The Crypto Basic",
    "Coinotag",
    "Cryptonews.net",
-   "BSCN"
+   "BSCN",
+   "CoinMarketCap"
   ],
   "sources": [
    {
@@ -123476,6 +123510,13 @@
     "url": "https://paragraph.com/@bscnalpha/bscn-debrief-two-crypto-bridges-just-got-drained",
     "name": "BSCN",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/cmc-ai/evaa-protocol/latest-updates/",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -123506,6 +123547,13 @@
     "url": "https://paragraph.com/@bscnalpha/bscn-debrief-two-crypto-bridges-just-got-drained",
     "name": "BSCN",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/cmc-ai/evaa-protocol/latest-updates/",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -123545,6 +123593,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/cmc-ai/evaa-protocol/latest-updates/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -123555,7 +123610,7 @@
   "market_significance": "Another DeFi exploit in a record year for thefts",
   "trigger": "Newsletter roundup",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -123583,6 +123638,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-20T10:12-05:00",
+    "headline": "EVAA exploit on TON: $90 of collateral used to borrow about $1.21 million; pools paused",
+    "summary": "Wildcard: ninety dollars of collateral just borrowed one point two million in a DeFi exploit.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -123657,6 +123721,388 @@
   "trigger": "WebSearch: crypto exploit Dec 19",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261220_060fa9",
+  "headline": "Bitcoin sits near $46,600, down 0.9%, about 63% below its all-time high",
+  "summary": "Here's what moved the chain today. Bitcoin sits near forty-six thousand six hundred dollars.",
+  "detected_at": "2026-12-20T10:12-05:00",
+  "active_since": "2026-12-20T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/",
+   "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-20-2026-295575.html"
+  ],
+  "source_names": [
+   "FinanceFeeds",
+   "Koin Bulteni"
+  ],
+  "sources": [
+   {
+    "url": "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/",
+    "name": "FinanceFeeds",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-20-2026-295575.html",
+    "name": "Koin Bulteni",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/",
+    "name": "FinanceFeeds",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-20-2026-295575.html",
+    "name": "Koin Bulteni",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Koin Bulteni",
+     "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-20-2026-295575.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-20T10:12-05:00",
+    "headline": "Ether stays under $1,600 as the Fear & Greed index sits at 13, extreme fear",
+    "summary": "Check the yields first. Ether's still under sixteen hundred dollars, and fear sits at thirteen.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261220_fe73d8",
+  "headline": "Spot ether ETFs snap an 11-week outflow streak with $92.2 million of inflows over two days",
+  "summary": "Green candles only! Ether ETFs snapped an eleven-week outflow streak, pulling in ninety-two million!",
+  "detected_at": "2026-12-20T10:12-05:00",
+  "active_since": "2026-12-20T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "etf",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://coincentral.com/bitcoin-btc-price-climbs-6-past-47000-as-spot-etfs-end-six-session-outflow-run/"
+  ],
+  "source_names": [
+   "CoinCentral"
+  ],
+  "sources": [
+   {
+    "url": "https://coincentral.com/bitcoin-btc-price-climbs-6-past-47000-as-spot-etfs-end-six-session-outflow-run/",
+    "name": "CoinCentral",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coincentral.com/bitcoin-btc-price-climbs-6-past-47000-as-spot-etfs-end-six-session-outflow-run/",
+    "name": "CoinCentral",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinCentral",
+     "url": "https://coincentral.com/bitcoin-btc-price-climbs-6-past-47000-as-spot-etfs-end-six-session-outflow-run/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261220_e039e2",
+  "headline": "Four Bitcoin addresses dormant for over ten years move about 2,038 BTC, roughly $92 million",
+  "summary": "Psst... four Bitcoin wallets asleep over ten years just moved over two thousand coins.",
+  "detected_at": "2026-12-20T10:12-05:00",
+  "active_since": "2026-12-20T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptobriefing.com/four-dormant-bitcoin-addresses-move-92-million/"
+  ],
+  "source_names": [
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptobriefing.com/four-dormant-bitcoin-addresses-move-92-million/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptobriefing.com/four-dormant-bitcoin-addresses-move-92-million/",
+    "name": "Crypto Briefing",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/four-dormant-bitcoin-addresses-move-92-million/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261220_88367d",
+  "headline": "Senate gives final confirmation to two SEC and two CFTC commissioners, one Democrat each, ending the CFTC's one-member run",
+  "summary": "The Senate on Sunday morning confirmed Kristin Johnson and Steven Levine to the SEC and Matthew Rowland and Nathan Anonick to the CFTC, as part of a large nominations package. The CFTC had been run by Chair Michael Selig alone; the new members arrive as the agencies work on tokenization rules and prediction-market oversight. A Dec. 7 51-43 vote had been procedural.",
+  "detected_at": "2026-12-20T10:18-05:00",
+  "active_since": "2026-12-20T10:18-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.6,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-20T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+   "https://www.tokenpost.com/news/regulation/79147",
+   "https://gazewire.com/economy/fintech-and-crypto/senate-confirms-four-sec-and-cftc-commissioners-as-crypto-agenda-advances",
+   "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"
+  ],
+  "source_names": [
+   "The Block",
+   "TokenPost",
+   "GazeWire",
+   "CoinDesk (Dec 7, procedural vote)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/regulation/79147",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://gazewire.com/economy/fintech-and-crypto/senate-confirms-four-sec-and-cftc-commissioners-as-crypto-agenda-advances",
+    "name": "GazeWire",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+    "name": "CoinDesk (Dec 7, procedural vote)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/regulation/79147",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://gazewire.com/economy/fintech-and-crypto/senate-confirms-four-sec-and-cftc-commissioners-as-crypto-agenda-advances",
+    "name": "GazeWire",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+    "name": "CoinDesk (Dec 7, procedural vote)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/regulation/79147",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "GazeWire",
+     "url": "https://gazewire.com/economy/fintech-and-crypto/senate-confirms-four-sec-and-cftc-commissioners-as-crypto-agenda-advances",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk (Dec 7, procedural vote)",
+     "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Restores bipartisan commissioners at both US crypto regulators; CFTC goes from one commissioner to three."
+  ],
+  "market_significance": "New votes at the SEC and CFTC on crypto rules, tokenization and prediction markets.",
+  "trigger": "The Block report, Dec 20 9:53 AM ET",
+  "content_created": false,
+  "publication_status": "BLOCKED_UNVERIFIED",
   "related_story_ids": [],
   "updates": [],
   "posts": [],
