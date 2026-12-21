@@ -125336,14 +125336,16 @@
    "https://coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
    "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
    "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-   "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
+   "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/",
+   "https://fortune.com/article/price-of-bitcoin-12-21-2026/"
   ],
   "source_names": [
    "CoinDesk",
    "CoinDesk",
    "The Block",
    "The Block",
-   "Invezz"
+   "Invezz",
+   "Fortune"
   ],
   "sources": [
    {
@@ -125380,6 +125382,13 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://fortune.com/article/price-of-bitcoin-12-21-2026/",
+    "name": "Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -125417,6 +125426,13 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://fortune.com/article/price-of-bitcoin-12-21-2026/",
+    "name": "Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
@@ -125461,6 +125477,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-21-2026/",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
     }
    ]
   },
@@ -125532,6 +125555,24 @@
     "at": "2026-12-21T13:23-05:00",
     "headline": "BitMine adds 6,548 ETH last week and reaches its goal of holding 5% of ether's supply",
     "summary": "Tom Lee's BitMine accumulated 6,548 ETH last week, which The Block says brought it to its target of owning 5% of Ethereum's total supply.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-21T16:18-05:00",
+    "headline": "Strategy buys 1,500 BTC for $68.3 million as bitcoin slips about 3% to near $45,100",
+    "summary": "Strategy disclosed in a Form 8-K that it bought 1,500 bitcoin for $68.3 million between December 14 and 20 at an average of about $45,551. Bitcoin traded near $45,100, down about 3% on the day.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-21T16:18-05:00",
+    "headline": "Strategy buys 1,500 BTC for $68.3 million as bitcoin slips about 3% to near $45,100",
+    "summary": "Strategy disclosed in a Form 8-K that it bought 1,500 bitcoin for $68.3 million between December 14 and 20 at an average of about $45,551. Bitcoin traded near $45,100, down about 3% on the day.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
@@ -125841,6 +125882,144 @@
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_ba9819",
+  "headline": "TAC's TON bridge is drained of about $4.97 million; TAC offers the attacker a 10% bounty and its token falls nearly 60%",
+  "summary": "TAC paused its TON-TAC bridge and all cross-chain routes after an exploit PeckShield put at about $4.97 million. A preliminary GoPlus read points to a consensus contract with a single authorized voter. TAC offered a 10% white-hat bounty if funds are returned by December 23.",
+  "detected_at": "2026-12-21T16:18-05:00",
+  "active_since": "2026-12-21T16:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-21T02:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 4970000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptopolitan.com/tac-offers-bounty-again-after-exploit/",
+   "https://protos.com/weekend-wipeout-12-crypto-projects-hacked-for-nearly-20m/",
+   "https://www.cryptopolitan.com/synfutures-exploit-drains-610k-in-usdc-equal-to-28-of-its-tvl/"
+  ],
+  "source_names": [
+   "Cryptopolitan",
+   "Protos",
+   "Cryptopolitan"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptopolitan.com/tac-offers-bounty-again-after-exploit/",
+    "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://protos.com/weekend-wipeout-12-crypto-projects-hacked-for-nearly-20m/",
+    "name": "Protos",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptopolitan.com/synfutures-exploit-drains-610k-in-usdc-equal-to-28-of-its-tvl/",
+    "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptopolitan.com/tac-offers-bounty-again-after-exploit/",
+    "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://protos.com/weekend-wipeout-12-crypto-projects-hacked-for-nearly-20m/",
+    "name": "Protos",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptopolitan.com/synfutures-exploit-drains-610k-in-usdc-equal-to-28-of-its-tvl/",
+    "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/tac-offers-bounty-again-after-exploit/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Protos",
+     "url": "https://protos.com/weekend-wipeout-12-crypto-projects-hacked-for-nearly-20m/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/synfutures-exploit-drains-610k-in-usdc-equal-to-28-of-its-tvl/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Loss below the $10M hack threshold; small-cap bridge",
+   "hack rule: about $5M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Part of a weekend wave of bridge exploits",
+  "trigger": "Cryptopolitan and Protos reports",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-21T16:18-05:00",
+    "headline": "SynFutures on Base hit by a flash-loan exploit draining about $610,000 in USDC, roughly 28% of its TVL",
+    "summary": "Blockaid flagged a flash-loan price-manipulation attack on a SynFutures V3 perpetual market on Base, taking about $610,000 in USDC. SynFutures has not confirmed it and the final loss is unconfirmed.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-21T16:18-05:00",
+    "headline": "SynFutures on Base hit by a flash-loan exploit draining about $610,000 in USDC, roughly 28% of its TVL",
+    "summary": "Blockaid flagged a flash-loan price-manipulation attack on a SynFutures V3 perpetual market on Base, taking about $610,000 in USDC. SynFutures has not confirmed it and the final loss is unconfirmed.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
