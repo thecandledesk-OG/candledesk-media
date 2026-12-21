@@ -121491,14 +121491,16 @@
    "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
    "https://www.cryptotimes.io/2026/12/19/binance-founder-cz-points-to-north-koreas-cita-lab-behind-6-3b-hack/",
    "https://news.sbs.co.kr/english/article.do?news_id=N1008900634",
-   "https://en.cryptonomist.ch/2026/12/19/binance-6b-hack/"
+   "https://en.cryptonomist.ch/2026/12/19/binance-6b-hack/",
+   "https://www.insurancejournal.com/news/international/2026/12/21/896612.htm"
   ],
   "source_names": [
    "FBI IC3",
    "The Block",
    "The Crypto Times",
    "SBS News",
-   "The Cryptonomist"
+   "The Cryptonomist",
+   "Insurance Journal (Bloomberg)"
   ],
   "sources": [
    {
@@ -121535,6 +121537,14 @@
     "url": "https://en.cryptonomist.ch/2026/12/19/binance-6b-hack/",
     "name": "The Cryptonomist",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://www.insurancejournal.com/news/international/2026/12/21/896612.htm",
+    "name": "Insurance Journal (Bloomberg)",
+    "kind": "other",
     "checked": true,
     "confirms": true,
     "origin": "Bloomberg"
@@ -121575,6 +121585,14 @@
     "url": "https://en.cryptonomist.ch/2026/12/19/binance-6b-hack/",
     "name": "The Cryptonomist",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://www.insurancejournal.com/news/international/2026/12/21/896612.htm",
+    "name": "Insurance Journal (Bloomberg)",
+    "kind": "other",
     "checked": true,
     "confirms": true,
     "origin": "Bloomberg"
@@ -121622,6 +121640,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Insurance Journal (Bloomberg)",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/21/896612.htm",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -121641,6 +121666,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-21T07:18-05:00",
+    "headline": "Bloomberg details how North Korea's fake firm CITA Lab got inside Binance before the record $6.3 billion October heist",
+    "summary": "A Bloomberg investigation says hackers posing as recruiters at front company CITA Lab planted malware on a Binance engineer via a coding test, then poisoned an internal AI coding tool to reach wallet-team credentials before the October 29 theft.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -124838,6 +124872,258 @@
   ],
   "market_significance": "Watched as possible sell pressure",
   "trigger": "daily roundup",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_89e0be",
+  "headline": "Kakao Pay partners with Coinbase to explore a won-denominated stablecoin and its global reach",
+  "summary": "Kakao Pay says it will work with Coinbase on strategic initiatives for a Korean won stablecoin, using Coinbase infrastructure to widen global market access. Exploratory partnership; no launch date.",
+  "detected_at": "2026-12-21T07:18-05:00",
+  "active_since": "2026-12-21T07:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-21T01:59-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Exploratory partnership, no product launch or timeline"
+  ],
+  "market_significance": "Adds to South Korea's won-stablecoin push under the draft Digital Asset Basic Act",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_690649",
+  "headline": "Ethereum ICO wallet dormant since 2020 moves about 100,000 ETH, roughly $152 million, to 20 new addresses",
+  "summary": "A wallet that bought about 102,000 ETH in the 2014 ICO for $31,600 moved about 100,000 ETH to 20 new addresses on Sunday after six years untouched, per Lookonchain and Arkham data. No sale seen.",
+  "detected_at": "2026-12-21T07:18-05:00",
+  "active_since": "2026-12-21T07:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-20T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+   "https://www.trendingtopics.eu/bitcoin-below-46000-dollars/"
+  ],
+  "source_names": [
+   "The Block",
+   "Trending Topics"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.trendingtopics.eu/bitcoin-below-46000-dollars/",
+    "name": "Trending Topics",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.trendingtopics.eu/bitcoin-below-46000-dollars/",
+    "name": "Trending Topics",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/bitcoin-below-46000-dollars/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Onchain wallet movement, no sale or market impact confirmed"
+  ],
+  "market_significance": "Follows dormant BTC moves; linked by analysts to quantum-security concerns",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-21T07:18-05:00",
+    "headline": "Bitcoin slips back near $45,000 as the weekend bounce fades; ether, XRP and solana down about 3-4%",
+    "summary": "Bitcoin traded around $45,200 Monday morning, down about 2.7% in 24 hours. Ether fell about 3.7% to near $1,490, XRP about 3.1% to $0.76 and solana about 3.2% to $58.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-21T07:18-05:00",
+    "headline": "Bitcoin slips back near $45,000 as the weekend bounce fades; ether, XRP and solana down about 3-4%",
+    "summary": "Bitcoin traded around $45,200 Monday morning, down about 2.7% in 24 hours. Ether fell about 3.7% to near $1,490, XRP about 3.1% to $0.76 and solana about 3.2% to $58.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_60f1d2",
+  "headline": "NEAR validators report slower block production during a suspected peer-to-peer flood; nearcore ships two emergency patches",
+  "summary": "A NEAR validator operator reported a flood of validator peer-to-peer ports over the weekend that slowed block production. NEAR One released CODE_RED nearcore updates 2.15.2 and 2.15.3. The network did not halt; NEAR has not called it an attack.",
+  "detected_at": "2026-12-21T07:18-05:00",
+  "active_since": "2026-12-21T07:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "NEAR"
+  ],
+  "event_type": "outage",
+  "event_time": "2026-12-19T22:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/"
+  ],
+  "source_names": [
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Slowdown, no halt; attack claim rests on one community report"
+  ],
+  "market_significance": "Watch for an official post-incident report",
+  "trigger": "web search",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
