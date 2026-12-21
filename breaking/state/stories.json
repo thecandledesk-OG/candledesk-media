@@ -123813,13 +123813,17 @@
    "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/",
    "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-20-2026-295575.html",
    "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/",
-   "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20"
+   "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20",
+   "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-21-2026-295626.html",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
   ],
   "source_names": [
    "FinanceFeeds",
    "Koin Bulteni",
    "crypto.news",
-   "MarketAlleys (CoinGecko data)"
+   "MarketAlleys (CoinGecko data)",
+   "Koin Bulteni",
+   "KuCoin"
   ],
   "sources": [
    {
@@ -123847,6 +123851,20 @@
     "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20",
     "name": "MarketAlleys (CoinGecko data)",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-21-2026-295626.html",
+    "name": "Koin Bulteni",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -123877,6 +123895,20 @@
     "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20",
     "name": "MarketAlleys (CoinGecko data)",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-21-2026-295626.html",
+    "name": "Koin Bulteni",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -123916,6 +123948,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Koin Bulteni",
+     "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-21-2026-295626.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -123941,6 +123987,15 @@
     "at": "2026-12-20T13:19-05:00",
     "headline": "Bitcoin slips about 1.6% to near $46,300; ether, XRP and solana down about 0.5-2%",
     "summary": "BTC near $46,342 (-1.6%), ETH $1,547 (-1.3%), XRP $0.78 (-1.8%), SOL $59.64 (-0.6%) on Sunday, with weekly spot bitcoin ETF outflows of about $902 million and about $131 million in liquidations.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-21T10:12-05:00",
+    "headline": "Bitcoin slides back under $46,000 as the fear and greed index sits at 14",
+    "summary": "Here's what moved the chain today. Bitcoin slid back under forty-six thousand dollars.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
@@ -124803,9 +124858,19 @@
   "market_significance": "Another bridge-signing failure; Dogecoin itself unaffected.",
   "trigger": "The Block latest news, Dec 20 4:13 PM ET",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-21T10:12-05:00",
+    "headline": "Attacker mints two septillion fake DOGE on the doge.gay bridge and takes about $4.9 million",
+    "summary": "A hacker minted two septillion fake Doge, walking off with nearly five million dollars.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -124873,9 +124938,19 @@
   "market_significance": "Watched as possible sell pressure",
   "trigger": "daily roundup",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-21T10:12-05:00",
+    "headline": "23 Bitcoin addresses dormant since 2018 move about 23,000 BTC, roughly $1.07 billion",
+    "summary": "Psst... twenty-three wallets asleep since twenty eighteen moved over one billion dollars in Bitcoin.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -125124,6 +125199,417 @@
   ],
   "market_significance": "Watch for an official post-incident report",
   "trigger": "web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_37b879",
+  "headline": "ICE Futures US accepts Circle's USDC as crypto futures margin from Dec 21",
+  "summary": "Green candles only! Wall Street's ICE now takes USDC as futures margin, starting today.",
+  "detected_at": "2026-12-21T10:12-05:00",
+  "active_since": "2026-12-21T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "USDC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://startupfortune.com/ice-futures-us-lets-brokers-take-circles-usdc-as-crypto-futures-margin-today",
+   "https://www.cftc.gov/filings/orgrules/rules12062665031.pdf"
+  ],
+  "source_names": [
+   "Startup Fortune",
+   "CFTC"
+  ],
+  "sources": [
+   {
+    "url": "https://startupfortune.com/ice-futures-us-lets-brokers-take-circles-usdc-as-crypto-futures-margin-today",
+    "name": "Startup Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cftc.gov/filings/orgrules/rules12062665031.pdf",
+    "name": "CFTC",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://startupfortune.com/ice-futures-us-lets-brokers-take-circles-usdc-as-crypto-futures-margin-today",
+    "name": "Startup Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cftc.gov/filings/orgrules/rules12062665031.pdf",
+    "name": "CFTC",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Startup Fortune",
+     "url": "https://startupfortune.com/ice-futures-us-lets-brokers-take-circles-usdc-as-crypto-futures-margin-today",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CFTC",
+     "url": "https://www.cftc.gov/filings/orgrules/rules12062665031.pdf",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-21T10:12-05:00",
+    "headline": "ICE USDC margin comes with a 2% haircut at the broker level",
+    "summary": "Check the yields first. Brokers only credit ninety-eight cents per USDC, a two percent haircut.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_ccf379",
+  "headline": "Bitcoin heads for its first-ever back-to-back annual loss; BTC near $45,300 as ETH, XRP and SOL fall 3-4%",
+  "summary": "Bitcoin is down nearly 50% since last December and on track for a second straight yearly loss. BTC about $45,257 (-2.4%), ETH $1,483 (-3.3%), XRP $0.75 (-3.9%), SOL $57.72 (-3.8%) while the Nasdaq 100 posted its best week since April.",
+  "detected_at": "2026-12-21T10:19-05:00",
+  "active_since": "2026-12-21T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-21T05:02-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -2.42
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+   "https://coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+   "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "CoinDesk",
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine moves well below thresholds",
+   "price rule: BTC moved 2.4% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Context for the daily show: crypto lagging the stock rally",
+  "trigger": "CoinDesk live updates",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-21T10:19-05:00",
+    "headline": "Tom Lee's Bitmine reaches its goal of holding 5% of all ether, with about 6.116 million ETH",
+    "summary": "Bitmine bought about $10 million of ETH last week, bringing holdings to roughly 6.116 million ETH and hitting its 5% of supply goal after 17 months; it may have made its final purchase.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-21T10:19-05:00",
+    "headline": "Strategy buys 1,500 BTC for $68.3 million, bringing holdings to 855,000 BTC; Strive adds 40 BTC",
+    "summary": "Strategy bought 1,500 BTC last week funded by $629.5 million of common stock sales and kept buying back STRC preferred stock. Strive bought 40 BTC, holding 44,350.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-21T10:19-05:00",
+    "headline": "U.S. spot bitcoin ETFs post $902 million of net outflows last week, reversing the prior week's inflow",
+    "summary": "Spot bitcoin ETFs saw about $902 million in net outflows last week after $502 million of inflows the week before; November set a record $6.38 billion monthly outflow.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-21T10:19-05:00",
+    "headline": "Bitget receives an Austrian MiCA license to serve the EEA and plans a Vienna headquarters",
+    "summary": "Bitget got a MiCA license from Austria letting it operate across the European Economic Area, and plans a Vienna headquarters.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-21T10:19-05:00",
+    "headline": "Coinbase CEO Brian Armstrong says most crypto tokens are 'noise and speculation' and the speculative phase is over",
+    "summary": "Armstrong said on Sunday that most tokens are noise and speculation and that crypto's speculative phase is over.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_1a855d",
+  "headline": "MoonPay to roll out stablecoin-linked Visa debit cards in January and hires former Kulipa executives",
+  "summary": "MoonPay plans stablecoin-linked Visa debit cards starting in January and has hired former Kulipa executives.",
+  "detected_at": "2026-12-21T10:19-05:00",
+  "active_since": "2026-12-21T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "USDC"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-21T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small product announcement"
+  ],
+  "market_significance": "Stablecoin spending products keep growing",
+  "trigger": "The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_6fd233",
+  "headline": "Michael Saylor says cracking Bitcoin keys would take 4 quadrillion years and opposes mandatory post-quantum upgrades",
+  "summary": "Saylor argued quantum risk to Bitcoin keys is remote and opposed mandatory post-quantum upgrades, as developers debate Waystone and Hashstone.",
+  "detected_at": "2026-12-21T10:19-05:00",
+  "active_since": "2026-12-21T10:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-21T08:01-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Opinion in an ongoing debate"
+  ],
+  "market_significance": "Adds a major voice to the quantum-upgrade debate",
+  "trigger": "The Block",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
