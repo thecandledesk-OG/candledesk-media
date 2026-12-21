@@ -124079,7 +124079,9 @@
    "https://gazewire.com/economy/fintech-and-crypto/senate-confirms-four-sec-and-cftc-commissioners-as-crypto-agenda-advances",
    "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
    "https://www.gambling.com/news/senate-confirms-two-cftc-commissioners-in-103-nominee-package",
-   "https://investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873"
+   "https://investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+   "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+   "https://finance.yahoo.com/economy/policy/articles/senate-confirms-trumps-cfpb-choice-063138265.html"
   ],
   "source_names": [
    "The Block",
@@ -124087,7 +124089,9 @@
    "GazeWire",
    "CoinDesk (Dec 7, procedural vote)",
    "Gambling.com",
-   "Investing.com (Reuters)"
+   "Investing.com (Reuters)",
+   "CoinDesk",
+   "Yahoo Finance (Reuters)"
   ],
   "sources": [
    {
@@ -124133,6 +124137,21 @@
     "confirms": true,
     "origin": "Reuters",
     "published": "2026-12-20T01:31-05:00"
+   },
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/economy/policy/articles/senate-confirms-trumps-cfpb-choice-063138265.html",
+    "name": "Yahoo Finance (Reuters)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
    }
   ],
   "gate_sources": [
@@ -124179,15 +124198,30 @@
     "confirms": true,
     "origin": "Reuters",
     "published": "2026-12-20T01:31-05:00"
+   },
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/economy/policy/articles/senate-confirms-trumps-cfpb-choice-063138265.html",
+    "name": "Yahoo Finance (Reuters)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 3,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
@@ -124230,6 +124264,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/senate-confirms-trumps-cfpb-choice-063138265.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -124239,7 +124287,7 @@
   "market_significance": "New votes at the SEC and CFTC on crypto rules, tokenization and prediction markets.",
   "trigger": "The Block report, Dec 20 9:53 AM ET",
   "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "publication_status": "DEMOTED_TO_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -124259,6 +124307,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-20T19:14-05:00",
+    "headline": "Senate gives final confirmation to two SEC and two CFTC commissioners, one Democrat each, ending the CFTC's one-member run",
+    "summary": "Re-check: CoinDesk (Dec 20, 5:21 PM ET) and Reuters (Dec 20, via Yahoo Finance) both report the Senate voted 50-47 early Sunday on a 103-nominee bloc that confirmed Kristin Johnson and Steven Levine to the SEC and Nathan Anonick and Matthew Rowland to the CFTC, before adjourning until 2027. The new commissioners still have to be sworn in.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -124541,6 +124598,176 @@
   ],
   "market_significance": "Shapes how Bitcoin may handle quantum risk.",
   "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261220_b1e88d",
+  "headline": "ONDO falls about 14% after a Delaware court rules the late founder's mother validly took control of Ondo Finance",
+  "summary": "A Delaware Court of Chancery ruling issued Friday found Kathleen Allman, mother of late Ondo founder Nathan Allman, validly appointed herself CEO and formed the board, and declared Ian De Bode removed. De Bode stays acting CEO under a September status-quo order; trial on fiduciary claims is set for late January. ONDO fell nearly 14% in 24 hours to about $0.19 as of Sunday afternoon, per The Block, citing the Wall Street Journal.",
+  "detected_at": "2026-12-20T19:14-05:00",
+  "active_since": "2026-12-20T19:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.6,
+  "assets": [
+   "ONDO"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-18T17:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -14
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+   "https://www.kucoin.com/news/flash/delaware-court-rules-kathleen-allman-validly-became-ondo-ceo-wsj-reports"
+  ],
+  "source_names": [
+   "The Block",
+   "KuCoin News"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/delaware-court-rules-kathleen-allman-validly-became-ondo-ceo-wsj-reports",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/delaware-court-rules-kathleen-allman-validly-became-ondo-ceo-wsj-reports",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/delaware-court-rules-kathleen-allman-validly-became-ondo-ceo-wsj-reports",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Court ruling on control of a major tokenization firm, with a token move above the 12% default threshold.",
+   "first reported 2026-12-18T17:00-05:00, older than 12h -> NORMAL (daily show)",
+   "final level NORMAL (changed from AI's IMPORTANT)"
+  ],
+  "market_significance": "Leadership uncertainty at one of the largest real-world-asset tokenization firms.",
+  "trigger": "The Block latest news, Dec 20 4:48 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261220_4ba90c",
+  "headline": "Attacker mints unbacked DOGE on the third-party doge.gay bridge and walks off with about $5 million",
+  "summary": "The doge.gay bridge for wrapped Dogecoin on Ethereum and BNB Chain was exploited Sunday morning: validly signed mints of unbacked tokens were sold for about $2.9 million, and the bridge paid out 40 million real DOGE worth about $2 million. The Dogecoin network itself was not reported compromised.",
+  "detected_at": "2026-12-20T19:14-05:00",
+  "active_since": "2026-12-20T19:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "DOGE"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-20T09:50-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 4900000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Third-party bridge loss of about $5 million, below the $10 million hack threshold.",
+   "hack rule: about $5M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Another bridge-signing failure; Dogecoin itself unaffected.",
+  "trigger": "The Block latest news, Dec 20 4:13 PM ET",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
