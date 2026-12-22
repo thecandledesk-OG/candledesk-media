@@ -124715,11 +124715,17 @@
   "emergency": false,
   "source_urls": [
    "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-   "https://www.kucoin.com/news/flash/delaware-court-rules-kathleen-allman-validly-became-ondo-ceo-wsj-reports"
+   "https://www.kucoin.com/news/flash/delaware-court-rules-kathleen-allman-validly-became-ondo-ceo-wsj-reports",
+   "https://finance.yahoo.com/markets/crypto/articles/crypto-token-sinks-25-court-230000023.html",
+   "https://news.bitcoin.com/featured/ondo-price-crashes-battle-over-late-founders-1-1-billion-estate-intensifies/",
+   "https://thecryptobasic.com/2026/12/22/crypto-price-analysis-eth-xrp-ondo-sol-and-hbar-dec-22-xrp-falls-as-buyers-fail-to-hold-76-cents-solana-slips-to-57-9-ondo-falls-22-as-ethereum-regains-1500/"
   ],
   "source_names": [
    "The Block",
-   "KuCoin News"
+   "KuCoin News",
+   "TheStreet via Yahoo Finance",
+   "Bitcoin.com News",
+   "The Crypto Basic"
   ],
   "sources": [
    {
@@ -124735,6 +124741,28 @@
     "kind": "other",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-token-sinks-25-court-230000023.html",
+    "name": "TheStreet via Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "TheStreet"
+   },
+   {
+    "url": "https://news.bitcoin.com/featured/ondo-price-crashes-battle-over-late-founders-1-1-billion-estate-intensifies/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/22/crypto-price-analysis-eth-xrp-ondo-sol-and-hbar-dec-22-xrp-falls-as-buyers-fail-to-hold-76-cents-solana-slips-to-57-9-ondo-falls-22-as-ethereum-regains-1500/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -124751,15 +124779,37 @@
     "kind": "other",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-token-sinks-25-court-230000023.html",
+    "name": "TheStreet via Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "TheStreet"
+   },
+   {
+    "url": "https://news.bitcoin.com/featured/ondo-price-crashes-battle-over-late-founders-1-1-billion-estate-intensifies/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/22/crypto-price-analysis-eth-xrp-ondo-sol-and-hbar-dec-22-xrp-falls-as-buyers-fail-to-hold-76-cents-solana-slips-to-57-9-ondo-falls-22-as-ethereum-regains-1500/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
@@ -124771,6 +124821,27 @@
     {
      "name": "KuCoin News",
      "url": "https://www.kucoin.com/news/flash/delaware-court-rules-kathleen-allman-validly-became-ondo-ceo-wsj-reports",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TheStreet via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-token-sinks-25-court-230000023.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/featured/ondo-price-crashes-battle-over-late-founders-1-1-billion-estate-intensifies/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/22/crypto-price-analysis-eth-xrp-ondo-sol-and-hbar-dec-22-xrp-falls-as-buyers-fail-to-hold-76-cents-solana-slips-to-57-9-ondo-falls-22-as-ethereum-regains-1500/",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -124787,7 +124858,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-22T07:24-05:00",
+    "headline": "ONDO extends its slide after the Delaware control ruling, down about 20-25% on Monday to a 2026 low",
+    "summary": "ONDO fell roughly 20 to 25 percent in 24 hours on Monday to around 15 cents, its second straight double-digit drop after the Delaware ruling that the late founder's mother validly took control of Ondo Finance. Ondo called the ruling a step toward ending the litigation; other claims go to trial in January.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -126503,6 +126584,198 @@
   ],
   "market_significance": "Another small DeFi exploit in a heavy month",
   "trigger": "Bitcoin Sistemi live blog",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_1eb716",
+  "headline": "Delaware court orders Galaxy Digital to pay BitGo $100 million over the failed $1.2 billion merger",
+  "summary": "Delaware Chancellor Kathaleen McCormick ruled Monday that Galaxy Digital wrongfully repudiated its 2022 merger deal with BitGo and owes the $100 million termination fee plus interest; BitGo's bigger synergy claim was rejected. BitGo shares rose about 8% after hours; Galaxy fell. An appeal is possible.",
+  "detected_at": "2026-12-22T07:24-05:00",
+  "active_since": "2026-12-22T07:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.9,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-21T17:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+   "https://news.bitcoin.com/featured/galaxy-digital-bitgo-100-million-ruling-failed-merger"
+  ],
+  "source_names": [
+   "The Block",
+   "Bitcoin.com News"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/featured/galaxy-digital-bitgo-100-million-ruling-failed-merger",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.bitcoin.com/featured/galaxy-digital-bitgo-100-million-ruling-failed-merger",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/featured/galaxy-digital-bitgo-100-million-ruling-failed-merger",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Court ruling between two crypto firms; company-specific, no market-wide impact."
+  ],
+  "market_significance": "Closes a four-year dispute over a failed crypto merger; affects BTGO and GLXY shares, not token prices.",
+  "trigger": "The Block latest news feed",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_bae1fb",
+  "headline": "Bitcoin stalls near $45,500 as Asian chip stocks slide; ETH, XRP and SOL slip about 1%",
+  "summary": "Bitcoin barely moved overnight, up under 1% near $45,500, as an Asian chip-stock gauge fell 3% on new US limits on China's AI-chip access. Ether, XRP and solana were down about 1%. Spot bitcoin ETFs saw about $902 million of outflows last week; about $10 billion of BTC options expire Dec. 25 and PCE inflation data is due Wednesday.",
+  "detected_at": "2026-12-22T07:24-05:00",
+  "active_since": "2026-12-22T07:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-22T00:21-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 0.7
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+   "https://cryptonews.com/news/ether-falls-bitmine-ends-eth-buying"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "Cryptonews"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.com/news/ether-falls-bitmine-ends-eth-buying",
+    "name": "Cryptonews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.com/news/ether-falls-bitmine-ends-eth-buying",
+    "name": "Cryptonews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cryptonews",
+     "url": "https://cryptonews.com/news/ether-falls-bitmine-ends-eth-buying",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine sub-2% moves across majors.",
+   "price rule: BTC moved 0.7% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Quiet tape ahead of Christmas options expiry and PCE data.",
+  "trigger": "CoinDesk markets",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
