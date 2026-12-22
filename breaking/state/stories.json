@@ -123815,7 +123815,10 @@
    "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/",
    "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20",
    "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-21-2026-295626.html",
-   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026",
+   "https://www.trendingtopics.eu/bitcoin-below-45000-dollars-etf-outflows/",
+   "https://coincodex.com/article/97322/daily-market-update-for-december-22-2026/",
+   "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/"
   ],
   "source_names": [
    "FinanceFeeds",
@@ -123823,7 +123826,10 @@
    "crypto.news",
    "MarketAlleys (CoinGecko data)",
    "Koin Bulteni",
-   "KuCoin"
+   "KuCoin",
+   "Trending Topics",
+   "CoinCodex",
+   "FinanceFeeds"
   ],
   "sources": [
    {
@@ -123864,6 +123870,27 @@
    {
     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026",
     "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.trendingtopics.eu/bitcoin-below-45000-dollars-etf-outflows/",
+    "name": "Trending Topics",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coincodex.com/article/97322/daily-market-update-for-december-22-2026/",
+    "name": "CoinCodex",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
+    "name": "FinanceFeeds",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -123908,6 +123935,27 @@
    {
     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026",
     "name": "KuCoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.trendingtopics.eu/bitcoin-below-45000-dollars-etf-outflows/",
+    "name": "Trending Topics",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coincodex.com/article/97322/daily-market-update-for-december-22-2026/",
+    "name": "CoinCodex",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
+    "name": "FinanceFeeds",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -123962,6 +124010,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/bitcoin-below-45000-dollars-etf-outflows/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinCodex",
+     "url": "https://coincodex.com/article/97322/daily-market-update-for-december-22-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -123999,6 +124068,33 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-22T10:12-05:00",
+    "headline": "Crypto Fear and Greed index hits 12, extreme fear",
+    "summary": "Here's what moved the chain today. Fear and greed just hit twelve. Extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-22T10:12-05:00",
+    "headline": "Strategy paid about $45,551 per bitcoin; BTC now near $44,750",
+    "summary": "They paid about forty-five thousand five hundred each. Bitcoin's lower now. Check the yields first.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-22T10:12-05:00",
+    "headline": "Bitcoin ETFs see over $100 million of outflows Monday; December outflows top $1.8 billion",
+    "summary": "Psst... Bitcoin ETFs leaked over a hundred million dollars on Monday.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -126029,12 +126125,14 @@
   "source_urls": [
    "https://www.cryptopolitan.com/tac-offers-bounty-again-after-exploit/",
    "https://protos.com/weekend-wipeout-12-crypto-projects-hacked-for-nearly-20m/",
-   "https://www.cryptopolitan.com/synfutures-exploit-drains-610k-in-usdc-equal-to-28-of-its-tvl/"
+   "https://www.cryptopolitan.com/synfutures-exploit-drains-610k-in-usdc-equal-to-28-of-its-tvl/",
+   "https://cryptonews.net/news/security/33931237/"
   ],
   "source_names": [
    "Cryptopolitan",
    "Protos",
-   "Cryptopolitan"
+   "Cryptopolitan",
+   "Cryptonews.net"
   ],
   "sources": [
    {
@@ -126054,6 +126152,13 @@
    {
     "url": "https://www.cryptopolitan.com/synfutures-exploit-drains-610k-in-usdc-equal-to-28-of-its-tvl/",
     "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/security/33931237/",
+    "name": "Cryptonews.net",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -126077,6 +126182,13 @@
    {
     "url": "https://www.cryptopolitan.com/synfutures-exploit-drains-610k-in-usdc-equal-to-28-of-its-tvl/",
     "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/security/33931237/",
+    "name": "Cryptonews.net",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -126110,6 +126222,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://cryptonews.net/news/security/33931237/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -126139,6 +126258,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-22T10:14-05:00",
+    "headline": "Twelve crypto projects hacked for over $19 million in one weekend",
+    "summary": "A roundup counts 12 exploits from Friday to Monday totalling over $19M, led by the Gala bridge (~$5.8M) and TAC's TON bridge (~$5M), plus DexFi, a Doge bridge, Velo, EVAA, Kai Finance and others.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -126776,6 +126904,369 @@
   ],
   "market_significance": "Quiet tape ahead of Christmas options expiry and PCE data.",
   "trigger": "CoinDesk markets",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_8f9256",
+  "headline": "Strategy buys 1,500 more bitcoin, now holds about 855,000 BTC",
+  "summary": "Strategy grabbed fifteen hundred more Bitcoin last week! Green candles only!",
+  "detected_at": "2026-12-22T10:12-05:00",
+  "active_since": "2026-12-22T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/"
+  ],
+  "source_names": [
+   "FinanceFeeds"
+  ],
+  "sources": [
+   {
+    "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
+    "name": "FinanceFeeds",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
+    "name": "FinanceFeeds",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_fa4fe9",
+  "headline": "Michael Saylor says a data center would need about 4 quadrillion years to crack one Bitcoin key",
+  "summary": "Saylor says one data center would need four quadrillion years to crack a Bitcoin key.",
+  "detected_at": "2026-12-22T10:12-05:00",
+  "active_since": "2026-12-22T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://news.bitcoin.com/featured/michael-saylor-warns-a-panicked-post-quantum-upgrade-could-endanger-bitcoin/"
+  ],
+  "source_names": [
+   "Bitcoin.com News"
+  ],
+  "sources": [
+   {
+    "url": "https://news.bitcoin.com/featured/michael-saylor-warns-a-panicked-post-quantum-upgrade-could-endanger-bitcoin/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://news.bitcoin.com/featured/michael-saylor-warns-a-panicked-post-quantum-upgrade-could-endanger-bitcoin/",
+    "name": "Bitcoin.com News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/featured/michael-saylor-warns-a-panicked-post-quantum-upgrade-could-endanger-bitcoin/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_753299",
+  "headline": "Spot bitcoin ETFs lose $216.6 million on Monday while spot ether ETFs log a third straight day of inflows",
+  "summary": "US spot bitcoin ETFs saw $216.6M of net outflows on Dec 21, outflows on 7 of the past 8 trading days and about $1.9B out in December. Spot ether ETFs took in $26.6M Monday, $118.9M over three days, though still $181.2M negative for December.",
+  "detected_at": "2026-12-22T10:14-05:00",
+  "active_since": "2026-12-22T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "etf",
+  "event_time": "2026-12-21T16:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://coinalertnews.com/news/2026/12/22/bitcoin-etfs-outflows-ethereum-inflows",
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
+   "https://www.kucoin.com/news/flash/russia-s-state-duma-approves-criminal-penalties-for-illegal-crypto-mining"
+  ],
+  "source_names": [
+   "CoinAlertNews",
+   "The Company Chronicle",
+   "KuCoin News"
+  ],
+  "sources": [
+   {
+    "url": "https://coinalertnews.com/news/2026/12/22/bitcoin-etfs-outflows-ethereum-inflows",
+    "name": "CoinAlertNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/russia-s-state-duma-approves-criminal-penalties-for-illegal-crypto-mining",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coinalertnews.com/news/2026/12/22/bitcoin-etfs-outflows-ethereum-inflows",
+    "name": "CoinAlertNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/russia-s-state-duma-approves-criminal-penalties-for-illegal-crypto-mining",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinAlertNews",
+     "url": "https://coinalertnews.com/news/2026/12/22/bitcoin-etfs-outflows-ethereum-inflows",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/russia-s-state-duma-approves-criminal-penalties-for-illegal-crypto-mining",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine daily ETF flow data; continues trend already covered"
+  ],
+  "market_significance": "Shows divergence between BTC and ETH fund demand",
+  "trigger": "Daily ETF flow reports",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-22T10:14-05:00",
+    "headline": "Russia's State Duma passes a bill adding criminal penalties for illegal crypto mining",
+    "summary": "The State Duma passed a bill adding criminal liability for illegal crypto mining; it still needs Federation Council and presidential approval.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_3e8bf4",
+  "headline": "DexFi yield vaults drained of about $1.2 million through malicious upgrades signed by its 2-of-3 multisig",
+  "summary": "On Dec 20 an attacker pushed admin upgrades through DexFi's Safe multisig on Robinhood Chain, Base and Arbitrum, draining about $1.2M per Blockaid. Not a contract bug; how two signatures were obtained is unknown.",
+  "detected_at": "2026-12-22T10:14-05:00",
+  "active_since": "2026-12-22T10:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-20T15:43-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 1200000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://fbalance.substack.com/p/openais-watchdog-and-dexfis-multisig",
+   "https://cryptonews.net/news/security/33931237/"
+  ],
+  "source_names": [
+   "FBalance (Substack)",
+   "Cryptonews.net"
+  ],
+  "sources": [
+   {
+    "url": "https://fbalance.substack.com/p/openais-watchdog-and-dexfis-multisig",
+    "name": "FBalance (Substack)",
+    "kind": "social",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/security/33931237/",
+    "name": "Cryptonews.net",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://fbalance.substack.com/p/openais-watchdog-and-dexfis-multisig",
+    "name": "FBalance (Substack)",
+    "kind": "social",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.net/news/security/33931237/",
+    "name": "Cryptonews.net",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "FBalance (Substack)",
+     "url": "https://fbalance.substack.com/p/openais-watchdog-and-dexfis-multisig",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://cryptonews.net/news/security/33931237/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Below $10M hack threshold; older than 12 hours",
+   "hack rule: about $1M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Shows multisig key-compromise risk",
+  "trigger": "Security alerts",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
