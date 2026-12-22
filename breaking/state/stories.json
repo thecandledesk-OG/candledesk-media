@@ -127273,5 +127273,357 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261222_485427",
+  "headline": "Circle commits $300 million to Variational as its Omni derivatives platform moves to Circle's Arc blockchain",
+  "summary": "Circle committed $300 million to a partnership with Variational Research, including a $100 million Series B investment. Omni, which settles all trades in USDC, becomes Arc's flagship retail trading venue; over $200 million in USDC liquidity is expected to move to Arc, with new accounts settling there in the coming weeks.",
+  "detected_at": "2026-12-22T13:19-05:00",
+  "active_since": "2026-12-22T13:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "USDC"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-22T10:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+   "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "https://unchainedcrypto.com/circle-backs-crypto-stock-and-commodity-derivatives-on-arc-with-300-million-commitment/"
+  ],
+  "source_names": [
+   "The Block",
+   "BusinessWire (joint press release)",
+   "Unchained"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+    "name": "BusinessWire (joint press release)",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/circle-backs-crypto-stock-and-commodity-derivatives-on-arc-with-300-million-commitment/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+    "name": "BusinessWire (joint press release)",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/circle-backs-crypto-stock-and-commodity-derivatives-on-arc-with-300-million-commitment/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "BusinessWire (joint press release)",
+     "url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/circle-backs-crypto-stock-and-commodity-derivatives-on-arc-with-300-million-commitment/",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Company deal with no market move; notable for USDC/Arc but not market-moving."
+  ],
+  "market_significance": "Brings an active USDC-settled derivatives venue to Circle's own chain.",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_3cae26",
+  "headline": "CFTC sues California and AG Rob Bonta to stop the state's crackdown on Kalshi sports contracts",
+  "summary": "The CFTC filed suit in the Eastern District of California against the state, Attorney General Rob Bonta and the state gambling commission, arguing it has exclusive jurisdiction over event contracts and warning a state crackdown could spark a liquidity crisis. California is the 13th state the CFTC has sued over prediction markets.",
+  "detected_at": "2026-12-22T13:19-05:00",
+  "active_since": "2026-12-22T13:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-21T17:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Continuation of the federal-vs-state prediction market fight (13th such suit); not crypto-asset specific."
+  ],
+  "market_significance": "Federal regulator escalates its fight with states over prediction markets.",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_14f83a",
+  "headline": "Korean bitcoin treasury firm Bitmax plans to sell all 551.5 BTC; its shares jump about 30%",
+  "summary": "Bitmax plans to sell its entire 551.5 BTC holding in installments between December 21 and 31 for about 25.8 million USDT, citing limiting further losses as bitcoin is down about 52% this year. Its stock rose nearly 30% alongside a share placement that would change control of the company.",
+  "detected_at": "2026-12-22T13:19-05:00",
+  "active_since": "2026-12-22T13:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-22T02:55-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small treasury firm unwinding a modest position; no market impact."
+  ],
+  "market_significance": "A sign of bitcoin treasury companies retreating in the downturn.",
+  "trigger": "CoinDesk markets",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_a7733f",
+  "headline": "Sui lender Kai Finance halts operations after a $448,000 exploit across five vaults",
+  "summary": "Kai Finance on Sui halted operations after an exploit took about $448,000 from five vaults, roughly 58% of its remaining deposits.",
+  "detected_at": "2026-12-22T13:19-05:00",
+  "active_since": "2026-12-22T13:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 448000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://news.bitcoin.com/security/kai-finance-halts-operations-after-448-000-exploit-hits-five-sui-vaults/",
+   "https://www.cryptopolitan.com/sui-lender-kai-finance-loses-deposits/"
+  ],
+  "source_names": [
+   "Bitcoin.com News",
+   "Cryptopolitan"
+  ],
+  "sources": [
+   {
+    "url": "https://news.bitcoin.com/security/kai-finance-halts-operations-after-448-000-exploit-hits-five-sui-vaults/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptopolitan.com/sui-lender-kai-finance-loses-deposits/",
+    "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://news.bitcoin.com/security/kai-finance-halts-operations-after-448-000-exploit-hits-five-sui-vaults/",
+    "name": "Bitcoin.com News",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptopolitan.com/sui-lender-kai-finance-loses-deposits/",
+    "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/security/kai-finance-halts-operations-after-448-000-exploit-hits-five-sui-vaults/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/sui-lender-kai-finance-loses-deposits/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Loss well below the $10M hack threshold.",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Another small DeFi exploit in a busy week for attacks.",
+  "trigger": "Web search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
