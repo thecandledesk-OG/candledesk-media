@@ -125337,7 +125337,8 @@
    "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
    "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
    "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/",
-   "https://fortune.com/article/price-of-bitcoin-12-21-2026/"
+   "https://fortune.com/article/price-of-bitcoin-12-21-2026/",
+   "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026080533/asst-20261221.htm"
   ],
   "source_names": [
    "CoinDesk",
@@ -125345,7 +125346,8 @@
    "The Block",
    "The Block",
    "Invezz",
-   "Fortune"
+   "Fortune",
+   "Strive SEC filing"
   ],
   "sources": [
    {
@@ -125388,6 +125390,13 @@
     "name": "Fortune",
     "kind": "secondary",
     "checked": true,
+    "confirms": false
+   },
+   {
+    "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026080533/asst-20261221.htm",
+    "name": "Strive SEC filing",
+    "kind": "primary",
+    "checked": false,
     "confirms": false
    }
   ],
@@ -125432,6 +125441,13 @@
     "name": "Fortune",
     "kind": "secondary",
     "checked": true,
+    "confirms": false
+   },
+   {
+    "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026080533/asst-20261221.htm",
+    "name": "Strive SEC filing",
+    "kind": "primary",
+    "checked": false,
     "confirms": false
    }
   ],
@@ -125484,6 +125500,13 @@
      "category": "secondary",
      "counts": false,
      "note": "credible news organization; opened but does not confirm the claim"
+    },
+    {
+     "name": "Strive SEC filing",
+     "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026080533/asst-20261221.htm",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
     }
    ]
   },
@@ -125573,6 +125596,24 @@
     "at": "2026-12-21T16:18-05:00",
     "headline": "Strategy buys 1,500 BTC for $68.3 million as bitcoin slips about 3% to near $45,100",
     "summary": "Strategy disclosed in a Form 8-K that it bought 1,500 bitcoin for $68.3 million between December 14 and 20 at an average of about $45,551. Bitcoin traded near $45,100, down about 3% on the day.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-21T19:13-05:00",
+    "headline": "Strategy buys 1,500 BTC at about $45,551, lifting holdings to 855,000 BTC; Strive adds 40",
+    "summary": "Strategy bought 1,500 bitcoin for about $68.3 million last week at an average near $45,551, bringing its total to 855,000 BTC bought at an average near $75,340. Strive added 40 BTC to reach 44,350.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-21T19:13-05:00",
+    "headline": "Tom Lee's Bitmine reaches 5% of ether's supply after adding 6,548 ETH",
+    "summary": "Bitmine bought 6,548 ETH last week, taking its holdings to 5% of Ethereum's total supply after 17 months of buying.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
@@ -126020,6 +126061,146 @@
     "verification": "UNVERIFIED"
    }
   ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_1d3c6f",
+  "headline": "House passes the DEATH BETS Act banning prediction-market contracts on war, terrorism, assassination and death, sending it to Trump",
+  "summary": "The House passed the Senate-approved DEATH BETS Act on December 21. It bars CFTC-registered platforms from listing contracts on terrorism, assassination, war, U.S. military operations or a person's death. Kalshi already bans such bets. The bill now goes to President Trump.",
+  "detected_at": "2026-12-21T19:13-05:00",
+  "active_since": "2026-12-21T19:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-21T15:33-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Congress passed a prediction-market bill; affects event contracts, not crypto prices directly"
+  ],
+  "market_significance": "First federal prediction-market restriction heads to the President; touches the CFTC-versus-states fight",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261221_0b6a85",
+  "headline": "DOJ shuts down 48 websites tied to the alleged 'PO Wealth Sharing' crypto Ponzi-style scheme",
+  "summary": "The Justice Department said it took down 48 websites linked to PO Wealth Sharing, which allegedly steered victims to Vantapeak accounts to trade on fake 'signals'. No loss figure was given.",
+  "detected_at": "2026-12-21T19:13-05:00",
+  "active_since": "2026-12-21T19:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.65,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-21T16:46-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine enforcement action, no dollar figure"
+  ],
+  "market_significance": "Scam awareness for viewers",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
   "posts": [],
   "needs_followup": false
  }
