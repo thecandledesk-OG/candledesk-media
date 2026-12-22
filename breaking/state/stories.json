@@ -127625,5 +127625,196 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261222_95a35e",
+  "headline": "Bitmine forms a nine-member Post-Quantum Institutional Alliance with Coinbase, Kraken, BNY and others to prepare Ethereum custody for quantum threats",
+  "summary": "Bitmine Immersion announced a Post-Quantum Institutional Alliance with Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks and Kraken to prepare Ethereum institutional infrastructure for quantum computing and AI threats. No technical timeline given.",
+  "detected_at": "2026-12-22T16:18-05:00",
+  "active_since": "2026-12-22T16:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-22T08:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://thecryptobasic.com/2026/12/22/bitmine-coinbase-kraken-and-bny-join-five-other-organizations-to-protect-ethereum-against-quantum-and-ai-threats/",
+   "https://primexbt.com/news/bitmine-forms-post-quantum-alliance-with-coinbase-bny-and-kraken-for-ethereum-cu/"
+  ],
+  "source_names": [
+   "The Crypto Basic",
+   "PrimeXBT News"
+  ],
+  "sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/22/bitmine-coinbase-kraken-and-bny-join-five-other-organizations-to-protect-ethereum-against-quantum-and-ai-threats/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://primexbt.com/news/bitmine-forms-post-quantum-alliance-with-coinbase-bny-and-kraken-for-ethereum-cu/",
+    "name": "PrimeXBT News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/22/bitmine-coinbase-kraken-and-bny-join-five-other-organizations-to-protect-ethereum-against-quantum-and-ai-threats/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://primexbt.com/news/bitmine-forms-post-quantum-alliance-with-coinbase-bny-and-kraken-for-ethereum-cu/",
+    "name": "PrimeXBT News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/22/bitmine-coinbase-kraken-and-bny-join-five-other-organizations-to-protect-ethereum-against-quantum-and-ai-threats/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "PrimeXBT News",
+     "url": "https://primexbt.com/news/bitmine-forms-post-quantum-alliance-with-coinbase-bny-and-kraken-for-ethereum-cu/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Industry working group announcement; no protocol change, no primary release URL found, only low-tier outlets so far."
+  ],
+  "market_significance": "Adds to the week's post-quantum debate across Bitcoin and Ethereum.",
+  "trigger": "WebSearch: Coinbase/Kraken announcements Dec 22",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_8621ff",
+  "headline": "Japan's Daiwa Securities plans institutional crypto trading in 2027 ahead of expected spot crypto ETF approval",
+  "summary": "Daiwa Securities, Japan's second-largest brokerage, told Reuters it plans to offer institutional crypto trading in 2027, join the JVCEA in January 2027 and seek registration around mid fiscal 2027, ahead of expected spot crypto ETF approval in Japan in 2028.",
+  "detected_at": "2026-12-22T16:18-05:00",
+  "active_since": "2026-12-22T16:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-21T20:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/daiwa-institutional-crypto-trading-japan-2027/",
+   "https://www.cryptotimes.io/2026/12/22/daiwa-plans-2027-crypto-trading-launch-as-japan-eyes-spot-etfs/"
+  ],
+  "source_names": [
+   "crypto.news",
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/daiwa-institutional-crypto-trading-japan-2027/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/22/daiwa-plans-2027-crypto-trading-launch-as-japan-eyes-spot-etfs/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": false,
+    "origin": "Reuters"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/daiwa-institutional-crypto-trading-japan-2027/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/22/daiwa-plans-2027-crypto-trading-launch-as-japan-eyes-spot-etfs/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": false,
+    "confirms": false,
+    "origin": "Reuters"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/daiwa-institutional-crypto-trading-japan-2027/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/22/daiwa-plans-2027-crypto-trading-launch-as-japan-eyes-spot-etfs/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Plan for 2027, not a launch; first reported by Reuters on Dec 21."
+  ],
+  "market_significance": "A major Japanese broker moving into crypto ahead of Japan's ETF opening.",
+  "trigger": "WebSearch: crypto ETF news Dec 22",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
