@@ -127816,5 +127816,245 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261222_b0888b",
+  "headline": "Bitcoin jumps above $48,000 and Zcash surges over 20% after Anthropic publishes Claude's post-quantum cryptography notes",
+  "summary": "Anthropic published a public GitHub repository of Claude-written cryptography research notes on Dec 22. One note reviews Antoine Poinsot's proposed post-quantum Bitcoin output and flags gaps; another tests post-quantum designs for Zcash and calls its cryptography 'perhaps the most sophisticated ever deployed'. BTC rose from about $45,500 at 3:24 PM ET to a $48,337 peak at 5:05 PM ET (about 6% on the day); ZEC rose 20-25%; ETH, SOL, XRP up 3-4%. The notes change neither protocol and Anthropic calls them rough working ideas, not a product or formal position.",
+  "detected_at": "2026-12-22T19:19-05:00",
+  "active_since": "2026-12-22T19:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ZEC",
+   "ETH",
+   "SOL",
+   "XRP"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-22T16:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 6.1
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://github.com/anthropics/crypto-notes",
+   "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+   "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+   "https://fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research"
+  ],
+  "source_names": [
+   "Anthropic GitHub",
+   "CoinDesk",
+   "The Block",
+   "Bitcoin Magazine",
+   "Motley Fool"
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/anthropics/crypto-notes",
+    "name": "Anthropic GitHub",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+    "name": "Bitcoin Magazine",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research",
+    "name": "Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://github.com/anthropics/crypto-notes",
+    "name": "Anthropic GitHub",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+    "name": "Bitcoin Magazine",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research",
+    "name": "Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "Anthropic GitHub",
+     "url": "https://github.com/anthropics/crypto-notes",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Motley Fool",
+     "url": "https://fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Unexpected, sharp intraday move tied to a specific identifiable trigger; BTC 24h about +6% (below the 7% threshold), ZEC +20-25%.",
+   "price rule: BTC moved 6.1% in 24h (thresholds 7%/12%) -> NORMAL",
+   "final level NORMAL (changed from AI's IMPORTANT)"
+  ],
+  "market_significance": "Quantum risk has been a major overhang on BTC this month; a third-party review of the leading Bitcoin post-quantum proposal moved prices.",
+  "trigger": "Anthropic crypto-notes repository published Dec 22 afternoon ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261222_6db319",
+  "headline": "SOL Strategies sells about 70,000 SOL for roughly $4 million to pay down debt",
+  "summary": "Solana treasury firm SOL Strategies sold about 70,000 SOL for around $4 million to reduce debt; its stock fell 2.7% to $0.63.",
+  "detected_at": "2026-12-22T19:19-05:00",
+  "active_since": "2026-12-22T19:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small treasury sale"
+  ],
+  "market_significance": "Another crypto treasury company selling into weakness",
+  "trigger": "CoinDesk live update 12:29 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
