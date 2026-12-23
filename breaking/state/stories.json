@@ -127850,7 +127850,8 @@
    "https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally",
    "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
    "https://www.forbes.com/sites/digital-assets/2026/12/22/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
-   "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally"
+   "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
+   "https://www.coindesk.com/price/bitcoin"
   ],
   "source_names": [
    "Anthropic GitHub",
@@ -127862,7 +127863,8 @@
    "The Defiant",
    "Yahoo Finance",
    "Forbes",
-   "Coinpaper"
+   "Coinpaper",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -127932,6 +127934,13 @@
     "url": "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
     "name": "Coinpaper",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -128004,6 +128013,13 @@
     "url": "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
     "name": "Coinpaper",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -128085,6 +128101,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/price/bitcoin",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -128106,6 +128129,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 5,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-23T07:13-05:00",
+    "headline": "Bitcoin trades near $47,300, up about 4.6% in 24 hours, as Zcash extends its rally; ETH, XRP and SOL edge higher",
+    "summary": "CoinDesk's bitcoin page shows BTC at about $47,287, up 4.62% over 24 hours as of 7:12 AM ET. Zcash is up about 16% on the day after Monday's surge. Ether, XRP and solana posted smaller gains, under 4%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -128175,6 +128207,170 @@
   ],
   "market_significance": "Another crypto treasury company selling into weakness",
   "trigger": "CoinDesk live update 12:29 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_b4a4fe",
+  "headline": "House Financial Services and Intelligence committee leaders urge 48 financial and crypto groups to adopt post-quantum cryptography",
+  "summary": "Chairs and ranking members French Hill, Maxine Waters, Rick Crawford and Jim Himes sent a December 22 letter to 48 industry groups, including the Blockchain Association, Crypto Council for Innovation and American Bankers Association, urging them to urgently embrace post-quantum cryptography. No deadline was set.",
+  "detected_at": "2026-12-23T07:13-05:00",
+  "active_since": "2026-12-23T07:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.9,
+  "assets": [
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-22T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285",
+   "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
+  ],
+  "source_names": [
+   "House Financial Services Committee",
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285",
+    "name": "House Financial Services Committee",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285",
+    "name": "House Financial Services Committee",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "House Financial Services Committee",
+     "url": "https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Congressional letter, no binding action or deadline"
+  ],
+  "market_significance": "Adds political pressure to the post-quantum theme driving recent crypto news",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_63bfca",
+  "headline": "About $10.6 billion in bitcoin and ether options expire on Deribit on Christmas Day as traders keep hedges down to $35,000",
+  "summary": "Deribit's quarterly expiry on December 25 covers about $9.26 billion in BTC options and $1.26 billion in ETH options, 44% of open interest. Bitcoin puts are stacked at $45,000, $40,000 and $35,000; max pain is $60,000 for BTC and $1,770 for ETH.",
+  "detected_at": "2026-12-23T07:13-05:00",
+  "active_since": "2026-12-23T07:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-25T03:00-05:00",
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Scheduled routine quarterly expiry"
+  ],
+  "market_significance": "Large expiry can add short-term volatility",
+  "trigger": "CoinDesk latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
