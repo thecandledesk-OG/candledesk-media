@@ -123818,7 +123818,8 @@
    "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026",
    "https://www.trendingtopics.eu/bitcoin-below-45000-dollars-etf-outflows/",
    "https://coincodex.com/article/97322/daily-market-update-for-december-22-2026/",
-   "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/"
+   "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
+   "https://www.analyticsinsight.net/price-analysis/crypto-price-today-bitcoin-surges-above-us48000-as-anthropics-ai-research-sparks-quantum-security-debate"
   ],
   "source_names": [
    "FinanceFeeds",
@@ -123829,7 +123830,8 @@
    "KuCoin",
    "Trending Topics",
    "CoinCodex",
-   "FinanceFeeds"
+   "FinanceFeeds",
+   "Analytics Insight"
   ],
   "sources": [
    {
@@ -123891,6 +123893,13 @@
    {
     "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
     "name": "FinanceFeeds",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-price-today-bitcoin-surges-above-us48000-as-anthropics-ai-research-sparks-quantum-security-debate",
+    "name": "Analytics Insight",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -123956,6 +123965,13 @@
    {
     "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
     "name": "FinanceFeeds",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-price-today-bitcoin-surges-above-us48000-as-anthropics-ai-research-sparks-quantum-security-debate",
+    "name": "Analytics Insight",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -124031,6 +124047,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Analytics Insight",
+     "url": "https://www.analyticsinsight.net/price-analysis/crypto-price-today-bitcoin-surges-above-us48000-as-anthropics-ai-research-sparks-quantum-security-debate",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -124095,6 +124118,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-23T10:12-05:00",
+    "headline": "Bitcoin jumps about six percent, back near $48,000",
+    "summary": "Here's what moved the chain today. Bitcoin jumped about six percent, back near forty-eight thousand dollars.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -127162,7 +127194,7 @@
   "market_significance": "Shows divergence between BTC and ETH fund demand",
   "trigger": "Daily ETF flow reports",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -127172,6 +127204,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-23T10:12-05:00",
+    "headline": "Spot bitcoin ETFs lose $217 million Monday while ether funds take inflows",
+    "summary": "Psst... Bitcoin ETFs bled two hundred seventeen million dollars Monday. Ether funds took cash.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -128375,6 +128416,363 @@
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_66a4a5",
+  "headline": "Anthropic posts Claude's quantum-safe crypto notes and shorts get squeezed, $612M liquidations",
+  "summary": "Green candles only! Anthropic posted Claude's quantum-safe crypto notes, and shorts got squeezed!",
+  "detected_at": "2026-12-23T10:12-05:00",
+  "active_since": "2026-12-23T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://captainaltcoin.com/why-is-the-crypto-market-up-today-december-23/",
+   "https://startupfortune.com/bitcoin-jumps-about-6-after-anthropic-posts-claudes-post-quantum-crypto-notes/"
+  ],
+  "source_names": [
+   "CaptainAltcoin",
+   "Startup Fortune"
+  ],
+  "sources": [
+   {
+    "url": "https://captainaltcoin.com/why-is-the-crypto-market-up-today-december-23/",
+    "name": "CaptainAltcoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://startupfortune.com/bitcoin-jumps-about-6-after-anthropic-posts-claudes-post-quantum-crypto-notes/",
+    "name": "Startup Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://captainaltcoin.com/why-is-the-crypto-market-up-today-december-23/",
+    "name": "CaptainAltcoin",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://startupfortune.com/bitcoin-jumps-about-6-after-anthropic-posts-claudes-post-quantum-crypto-notes/",
+    "name": "Startup Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CaptainAltcoin",
+     "url": "https://captainaltcoin.com/why-is-the-crypto-market-up-today-december-23/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Startup Fortune",
+     "url": "https://startupfortune.com/bitcoin-jumps-about-6-after-anthropic-posts-claudes-post-quantum-crypto-notes/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-23T10:12-05:00",
+    "headline": "Fear and Greed index sits at 10 and nothing changed on Bitcoin's network",
+    "summary": "Check the yields first. The fear index sits at ten, and nothing changed on Bitcoin's network.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_79d9bd",
+  "headline": "Zcash jumps about 18% after a Claude research note praised its cryptography",
+  "summary": "Zcash jumped about eighteen percent after a Claude research note praised its cryptography.",
+  "detected_at": "2026-12-23T10:12-05:00",
+  "active_since": "2026-12-23T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "ZEC"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/zcash-price-rally-anthropic-quantum-research/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/zcash-price-rally-anthropic-quantum-research/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/zcash-price-rally-anthropic-quantum-research/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/zcash-price-rally-anthropic-quantum-research/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_f5a8bb",
+  "headline": "Ethereum Foundation launches EthBench, testing 17 AI models on 195 custom protocol changes across five clients",
+  "summary": "The Ethereum Foundation released EthBench, a benchmark grading how well AI coding agents implement custom protocol changes in Geth, Reth, Nethermind, Prysm and Lighthouse, with 51,612 hidden checks.",
+  "detected_at": "2026-12-23T10:18-05:00",
+  "active_since": "2026-12-23T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-23T09:55-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+   "https://crypto.news/ethereum-foundation-launches-ethbench-ai-model-testing/"
+  ],
+  "source_names": [
+   "The Block",
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/ethereum-foundation-launches-ethbench-ai-model-testing/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/ethereum-foundation-launches-ethbench-ai-model-testing/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/ethereum-foundation-launches-ethbench-ai-model-testing/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Research tool release, no market or network impact."
+  ],
+  "market_significance": "low",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_d9f3d8",
+  "headline": "Robinhood plans post-quantum upgrades across its platform in 2027, starting with BTC and ETH",
+  "summary": "A KuCoin daily market report says Robinhood plans post-quantum security upgrades in 2027, beginning with bitcoin and ether. Not yet confirmed by Robinhood or a second outlet.",
+  "detected_at": "2026-12-23T10:18-05:00",
+  "active_since": "2026-12-23T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "exchange",
+  "event_time": null,
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
+  ],
+  "source_names": [
+   "KuCoin"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026",
+    "name": "KuCoin",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Plan for 2027, single aggregator source."
+  ],
+  "market_significance": "low",
+  "trigger": "KuCoin daily report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-23T10:18-05:00",
+    "headline": "Ethereum core developers pick the PQ-Orbit proposal for the Izar upgrade",
+    "summary": "A KuCoin daily report says Ethereum core developers chose PQ-Orbit, the fast path to post-quantum consensus, for the Izar upgrade. Not yet confirmed by a second outlet.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-23T10:18-05:00",
+    "headline": "South Korea plans to bring stablecoins under oversight in a second phase of its Digital Asset Act in 2027",
+    "summary": "South Korea plans to regulate stablecoins in phase two of its Digital Asset Act in 2027, including a legal framework for stablecoin cross-border settlements.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
