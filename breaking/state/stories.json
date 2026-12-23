@@ -127892,7 +127892,9 @@
    "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
    "https://www.forbes.com/sites/digital-assets/2026/12/22/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
    "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
-   "https://www.coindesk.com/price/bitcoin"
+   "https://www.coindesk.com/price/bitcoin",
+   "https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html",
+   "https://www.thecoinrepublic.com/2026/12/23/crypto-market-stays-cautious-as-us-pce-inflation-soars-to-38-in-november/"
   ],
   "source_names": [
    "Anthropic GitHub",
@@ -127905,7 +127907,9 @@
    "Yahoo Finance",
    "Forbes",
    "Coinpaper",
-   "CoinDesk"
+   "CoinDesk",
+   "Yahoo Finance (BeInCrypto)",
+   "The Coin Republic"
   ],
   "sources": [
    {
@@ -127983,6 +127987,21 @@
     "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html",
+    "name": "Yahoo Finance (BeInCrypto)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "BeInCrypto"
+   },
+   {
+    "url": "https://www.thecoinrepublic.com/2026/12/23/crypto-market-stays-cautious-as-us-pce-inflation-soars-to-38-in-november/",
+    "name": "The Coin Republic",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -128063,15 +128082,30 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html",
+    "name": "Yahoo Finance (BeInCrypto)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "BeInCrypto"
+   },
+   {
+    "url": "https://www.thecoinrepublic.com/2026/12/23/crypto-market-stays-cautious-as-us-pce-inflation-soars-to-38-in-november/",
+    "name": "The Coin Republic",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 4,
+   "independent_sources": 5,
    "has_primary": false,
    "score": 0.8,
-   "reason": "4 independent credible sources confirm it (no primary source yet)",
+   "reason": "5 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "Anthropic GitHub",
@@ -128149,6 +128183,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance (BeInCrypto)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Coin Republic",
+     "url": "https://www.thecoinrepublic.com/2026/12/23/crypto-market-stays-cautious-as-us-pce-inflation-soars-to-38-in-november/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -128179,6 +128227,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-23T13:14-05:00",
+    "headline": "US November PCE inflation runs hotter than expected at 3.8%; bitcoin slips back toward $46,000 after nearing $50,000",
+    "summary": "The BEA's November PCE index rose 3.8% year on year versus 3.7% expected, core PCE was 3.4% as forecast, and Q3 GDP was confirmed at 4.3%. Bitcoin, which briefly neared $50,000 after the Anthropic post-quantum notes, fell back toward $46,000 after the release; it is still up about 3% on the day near $46,800.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -128773,6 +128830,152 @@
     "verification": "UNVERIFIED"
    }
   ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_5fe499",
+  "headline": "Turkish exchange Paribu loses about $13.6 million from hot wallets and pledges to cover all customer losses",
+  "summary": "Attackers withdrew about $13.6 million from Paribu's hot wallets in 39 transactions over 12 minutes late on Dec 22 ET before its custody system blocked further requests. CEO Yasin Oral says Paribu will cover the loss in full; about $9.9 million sits unmoved in 17 Ethereum wallets. Withdrawals began reopening Dec 23.",
+  "detected_at": "2026-12-23T13:14-05:00",
+  "active_since": "2026-12-23T13:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-22T16:24-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 13600000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://status.paribu.com/incidents/z51x7f2h1w52",
+   "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+   "https://www.kucoin.com/news/flash/turkish-crypto-exchange-paribu-hot-wallet-hacked-13-6m-stolen",
+   "https://x.com/yasinoral/status/2135683948722160051"
+  ],
+  "source_names": [
+   "Paribu status page",
+   "Cointelegraph",
+   "KuCoin News (ChainCatcher)",
+   "Yasin Oral on X"
+  ],
+  "sources": [
+   {
+    "url": "https://status.paribu.com/incidents/z51x7f2h1w52",
+    "name": "Paribu status page",
+    "kind": "primary",
+    "checked": true,
+    "confirms": false
+   },
+   {
+    "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/turkish-crypto-exchange-paribu-hot-wallet-hacked-13-6m-stolen",
+    "name": "KuCoin News (ChainCatcher)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "ChainCatcher"
+   },
+   {
+    "url": "https://x.com/yasinoral/status/2135683948722160051",
+    "name": "Yasin Oral on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://status.paribu.com/incidents/z51x7f2h1w52",
+    "name": "Paribu status page",
+    "kind": "primary",
+    "checked": true,
+    "confirms": false
+   },
+   {
+    "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/turkish-crypto-exchange-paribu-hot-wallet-hacked-13-6m-stolen",
+    "name": "KuCoin News (ChainCatcher)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "ChainCatcher"
+   },
+   {
+    "url": "https://x.com/yasinoral/status/2135683948722160051",
+    "name": "Yasin Oral on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Paribu status page",
+     "url": "https://status.paribu.com/incidents/z51x7f2h1w52",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); opened but does not confirm the claim"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "KuCoin News (ChainCatcher)",
+     "url": "https://www.kucoin.com/news/flash/turkish-crypto-exchange-paribu-hot-wallet-hacked-13-6m-stolen",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Yasin Oral on X",
+     "url": "https://x.com/yasinoral/status/2135683948722160051",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Exchange hot-wallet hack above the $10M IMPORTANT threshold, confirmed by the exchange status page and Cointelegraph.",
+   "hack rule: about $14M lost (thresholds $10M/$100M) -> IMPORTANT",
+   "first reported 2026-12-22T16:24-05:00, older than 12h -> NORMAL (daily show)",
+   "final level NORMAL (changed from AI's IMPORTANT)"
+  ],
+  "market_significance": "Mid-size centralized exchange hack; customers made whole; no market-wide impact.",
+  "trigger": "thecompanychronicle.com crypto prices roundup mentioned the Paribu hack",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
   "posts": [],
   "needs_followup": false
  }
