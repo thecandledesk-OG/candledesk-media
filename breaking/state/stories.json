@@ -128978,5 +128978,524 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261223_53cd25",
+  "headline": "Bitcoin slips back toward $47,000 after hot PCE inflation data lifts January rate-hike odds; ETH, XRP and SOL down 2-4%",
+  "summary": "Bitcoin fell about 2% to near $46,900 after core PCE inflation came in at 3.4% year over year and markets priced roughly 85% odds of a late-January Fed hike. ETH fell about 2%, XRP about 2% and SOL nearly 4%, giving back part of Tuesday's rally.",
+  "detected_at": "2026-12-23T16:19-05:00",
+  "active_since": "2026-12-23T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-23T15:04-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -2.23
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+   "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "UkrMedia"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/",
+    "name": "UkrMedia",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/",
+    "name": "UkrMedia",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "UkrMedia",
+     "url": "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine daily moves well below thresholds",
+   "price rule: BTC moved 2.2% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Macro pressure on crypto after Tuesday's quantum-notes rally",
+  "trigger": "PCE inflation release",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_ab9643",
+  "headline": "tastytrade restores crypto, stock and options trading after a roughly 10-hour platform outage",
+  "summary": "Brokerage tastytrade was down from 11:52 PM ET Tuesday to 9:54 AM ET Wednesday, blocking crypto, stock, options and futures trading. Some users were asked to reset passwords; the cause has not been explained.",
+  "detected_at": "2026-12-23T16:19-05:00",
+  "active_since": "2026-12-23T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "outage",
+  "event_time": "2026-12-23T09:54-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.financemagnates.com/forex/brokers/tastytrade-restores-service-after-10-hour-outage-as-users-report-password-resets/",
+   "https://www.tokenpost.com/news/technology/81522"
+  ],
+  "source_names": [
+   "Finance Magnates",
+   "TokenPost"
+  ],
+  "sources": [
+   {
+    "url": "https://www.financemagnates.com/forex/brokers/tastytrade-restores-service-after-10-hour-outage-as-users-report-password-resets/",
+    "name": "Finance Magnates",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/technology/81522",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.financemagnates.com/forex/brokers/tastytrade-restores-service-after-10-hour-outage-as-users-report-password-resets/",
+    "name": "Finance Magnates",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/technology/81522",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Finance Magnates",
+     "url": "https://www.financemagnates.com/forex/brokers/tastytrade-restores-service-after-10-hour-outage-as-users-report-password-resets/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/81522",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Multi-asset retail broker outage, already resolved, not a crypto exchange or network"
+  ],
+  "market_significance": "Access risk for retail crypto traders on brokerages",
+  "trigger": "Platform outage",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_183c74",
+  "headline": "Binance says some P2P functions are down and a fix is in progress",
+  "summary": "Binance acknowledged at 15:35 UTC that some peer-to-peer trading functions were down, without naming them or giving a timeline. Spot trading was not reported affected.",
+  "detected_at": "2026-12-23T16:19-05:00",
+  "active_since": "2026-12-23T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BNB"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-23T10:35-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptonews.net/news/market/33940833/"
+  ],
+  "source_names": [
+   "Cryptonews.net"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptonews.net/news/market/33940833/",
+    "name": "Cryptonews.net",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptonews.net/news/market/33940833/",
+    "name": "Cryptonews.net",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cryptonews.net",
+     "url": "https://cryptonews.net/news/market/33940833/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Partial outage of a side feature, no timeline"
+  ],
+  "market_significance": "Minor exchange disruption",
+  "trigger": "Binance status post",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_77db7b",
+  "headline": "Ripple and XRPL Foundation target a full move to quantum-resistant signatures in 2027, with a validator vote by end of Q1",
+  "summary": "Ripple and the XRPL Foundation say they have tested quantum-resistant signatures and aim to complete the network security transition next year, with a validator vote planned to start by the end of the first quarter of 2027.",
+  "detected_at": "2026-12-23T16:19-05:00",
+  "active_since": "2026-12-23T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "XRP"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-23T12:19-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://en.bloomingbit.io/feed/news/127224",
+   "https://tokenpost.com/news/technology/81420"
+  ],
+  "source_names": [
+   "Bloomingbit",
+   "TokenPost"
+  ],
+  "sources": [
+   {
+    "url": "https://en.bloomingbit.io/feed/news/127224",
+    "name": "Bloomingbit",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://tokenpost.com/news/technology/81420",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://en.bloomingbit.io/feed/news/127224",
+    "name": "Bloomingbit",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://tokenpost.com/news/technology/81420",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bloomingbit",
+     "url": "https://en.bloomingbit.io/feed/news/127224",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://tokenpost.com/news/technology/81420",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Plan, not a live upgrade"
+  ],
+  "market_significance": "Part of the industry-wide post-quantum push",
+  "trigger": "Ripple/XRPL Foundation update",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_6e74e3",
+  "headline": "TRM Labs: crypto inflows to sanctioned entities fell 32% to about $60 billion in 2026 as sanctions hit a record 73",
+  "summary": "TRM Labs says inflows to sanctioned entities fell 32% to $59.9 billion in 2026, or rose 3% excluding Russia's A7A5 stablecoin. The US, UK and EU issued a record 73 crypto-linked sanctions, and stablecoins made up nearly 90% of inflows.",
+  "detected_at": "2026-12-23T16:19-05:00",
+  "active_since": "2026-12-23T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "USDT",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-23T16:12-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Annual research report"
+  ],
+  "market_significance": "Stablecoins dominate sanctions evasion flows",
+  "trigger": "TRM Labs report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_7b1d0a",
+  "headline": "Onchain wallet tracker Cielo shuts down, with a January 20 deadline to withdraw funds",
+  "summary": "Cielo, a wallet-tracking and trading platform across 23 chains, is winding down services through December 31; users have until January 20, 2027 to withdraw funds and export data.",
+  "detected_at": "2026-12-23T16:19-05:00",
+  "active_since": "2026-12-23T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "protocol_shutdown",
+  "event_time": "2026-12-23T11:39-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/cielo-shutdown-withdrawal-deadline/",
+   "https://x.com/CieloFinance/status/2135753455922741272"
+  ],
+  "source_names": [
+   "crypto.news",
+   "Cielo on X"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/cielo-shutdown-withdrawal-deadline/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/CieloFinance/status/2135753455922741272",
+    "name": "Cielo on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/cielo-shutdown-withdrawal-deadline/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/CieloFinance/status/2135753455922741272",
+    "name": "Cielo on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/cielo-shutdown-withdrawal-deadline/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cielo on X",
+     "url": "https://x.com/CieloFinance/status/2135753455922741272",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small tool shutdown"
+  ],
+  "market_significance": "Users must withdraw by the deadline",
+  "trigger": "Cielo announcement",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
