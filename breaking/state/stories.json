@@ -127845,14 +127845,24 @@
    "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
    "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
    "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
-   "https://fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research"
+   "https://fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research",
+   "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+   "https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally",
+   "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
+   "https://www.forbes.com/sites/digital-assets/2026/12/22/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
+   "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally"
   ],
   "source_names": [
    "Anthropic GitHub",
    "CoinDesk",
    "The Block",
    "Bitcoin Magazine",
-   "Motley Fool"
+   "Motley Fool",
+   "Investing.com",
+   "The Defiant",
+   "Yahoo Finance",
+   "Forbes",
+   "Coinpaper"
   ],
   "sources": [
    {
@@ -127886,6 +127896,41 @@
    {
     "url": "https://fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research",
     "name": "Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+    "name": "Investing.com",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally",
+    "name": "The Defiant",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
+    "name": "Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.forbes.com/sites/digital-assets/2026/12/22/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
+    "name": "Forbes",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
+    "name": "Coinpaper",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -127926,15 +127971,50 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+    "name": "Investing.com",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally",
+    "name": "The Defiant",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
+    "name": "Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.forbes.com/sites/digital-assets/2026/12/22/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
+    "name": "Forbes",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
+    "name": "Coinpaper",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 4,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "4 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "Anthropic GitHub",
@@ -127970,6 +128050,41 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/digital-assets/2026/12/22/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Coinpaper",
+     "url": "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -127983,7 +128098,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-22T22:19-05:00",
+    "headline": "Bitcoin briefly tops $49,000 after Anthropic's post-quantum notes, then eases to about $47,700, up about 6% on the day",
+    "summary": "Follow-up on the Anthropic rally. BTC peaked near $49,500 on Coinbase at 5:23 PM ET (about 7.65% above the prior UTC close at 5:46 PM ET per The Defiant) and short liquidations topped about $88 million in an hour. By 7:21 PM ET Investing.com had BTC at $47,736, up 6%; ETH +3.6% ($1,539), XRP +3.0% ($0.775), SOL +3.9% ($60.09), ZEC up roughly 17-30%. The 24h move has fallen back under the 7% IMPORTANT line; same event as the 7:19 PM story, no new facts beyond the price path.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 5,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },

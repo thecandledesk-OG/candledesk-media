@@ -8159,3 +8159,4 @@
 {"ts": "2026-12-22T19:19-05:00", "run": "run_20261222_1919", "story": "st_20261222_6db319", "step": "verification", "detail": "UNVERIFIED: only 1 independent credible source(s) confirm it; need 2"}
 {"ts": "2026-12-22T19:19-05:00", "run": "run_20261222_1919", "story": "st_20261222_6db319", "step": "classification", "detail": "NORMAL (confidence 0.70)", "data": {"reasons": ["AI proposed NORMAL: Small treasury sale"]}}
 {"ts": "2026-12-22T19:19-05:00", "run": "run_20261222_1919", "story": "st_20261222_6db319", "step": "duplicate_check", "detail": "new event — no matching event in the last 96h"}
+{"ts": "2026-12-22T22:19-05:00", "run": "run_20261222_2219", "story": "st_20261222_b0888b", "step": "duplicate_check", "detail": "merged into existing event — explicitly linked to st_20261222_b0888b; 5 new source(s)", "data": {"headline": "Bitcoin briefly tops $49,000 after Anthropic's post-quantum notes, then eases to about $47,700, up about 6% on the day"}}
