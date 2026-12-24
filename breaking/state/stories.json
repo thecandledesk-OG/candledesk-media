@@ -129764,7 +129764,10 @@
    "https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs/",
    "https://finwire.io/news/crypto-news/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour",
    "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-rally-broadly-on-christmas-eve-morning/",
-   "https://coincentral.com/solana-sol-price-climbs-above-60-as-christmas-rally-prospects-grow/"
+   "https://coincentral.com/solana-sol-price-climbs-above-60-as-christmas-rally-prospects-grow/",
+   "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
+   "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129772,7 +129775,10 @@
    "FinanceFeeds",
    "Finwire (CryptoPotato)",
    "Business Upturn",
-   "CoinCentral"
+   "CoinCentral",
+   "CoinDesk",
+   "CoinMarketCap",
+   "CryptoPotato"
   ],
   "sources": [
    {
@@ -129815,6 +129821,27 @@
     "url": "https://coincentral.com/solana-sol-price-climbs-above-60-as-christmas-rally-prospects-grow/",
     "name": "CoinCentral",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
+    "name": "CryptoPotato",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -129862,15 +129889,36 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
+    "name": "CryptoPotato",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CryptoTicker",
@@ -129913,6 +129961,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoPotato",
+     "url": "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -129943,6 +130012,15 @@
     "level": "NORMAL",
     "sources_added": 4,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-24T16:22-05:00",
+    "headline": "Bitcoin rallies toward $50,000 on Christmas Eve, peaking near $49,800 before easing; ETH, XRP and SOL also rise",
+    "summary": "BTC climbed about 3-6% in 24 hours, touching roughly $49,800 before slipping back near $48,500-$49,300. ETH rose to about $1,550-$1,600, XRP to about $0.80, SOL to about $60. Roughly $300 million in liquidations, mostly shorts. Spot bitcoin ETFs took in $19.8 million Wednesday.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -130585,6 +130663,431 @@
   ],
   "market_significance": "Context for 2026 recap.",
   "trigger": "The Block review",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_9b6197",
+  "headline": "Sberbank, Russia's largest bank, opens bitcoin and ether trading for rubles inside its Sberbank Online app",
+  "summary": "Sberbank customers can now buy and sell BTC and ETH for rubles in Sberbank Online (Android and web; iOS after an app update). Minimum 500 rubles; non-qualified investors capped at 300,000 rubles a year. More than 40,000 wallet applications since Dec 1. USDT trading and external wallet transfers planned for early 2027.",
+  "detected_at": "2026-12-24T16:22-05:00",
+  "active_since": "2026-12-24T16:22-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-24T07:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+   "https://coinmarketcap.com/academy/article/sberbank-online-bitcoin-ethereum-trading-launch",
+   "https://www.cryptotimes.io/2026/12/24/russias-sberbank-opens-bitcoin-ether-trading-to-all-clients/"
+  ],
+  "source_names": [
+   "Cointelegraph",
+   "CoinMarketCap",
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/sberbank-online-bitcoin-ethereum-trading-launch",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/24/russias-sberbank-opens-bitcoin-ether-trading-to-all-clients/",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coinmarketcap.com/academy/article/sberbank-online-bitcoin-ethereum-trading-launch",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/24/russias-sberbank-opens-bitcoin-ether-trading-to-all-clients/",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/academy/article/sberbank-online-bitcoin-ethereum-trading-launch",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/24/russias-sberbank-opens-bitcoin-ether-trading-to-all-clients/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Russia's largest bank adds retail BTC/ETH trading to its main banking app"
+  ],
+  "market_significance": "Institutional adoption: a systemically important bank offering crypto to its retail base under Russia's new regulated framework",
+  "trigger": "Cointelegraph report, confirmed by RBC, CoinMarketCap and The Crypto Times",
+  "content_created": false,
+  "publication_status": "BLOCKED_UNVERIFIED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_eb3367",
+  "headline": "Scroll DAO approves turning the Scroll layer-2 into a permissioned AI network; users told to move assets to Ethereum before January 1",
+  "summary": "Scroll DAO voted 8.18 million SCR for, none against, to convert the public Ethereum layer-2 into a privacy-focused, permissioned network for AI, with the upgrade planned for early January 2027 (reported Jan 6). DeFi apps lose support; users should close positions and move assets to Ethereum before Jan 1. Bridging for ETH, USDC and USDT continues. The pivot was first proposed Dec 17; the vote closed Dec 24.",
+  "detected_at": "2026-12-24T16:22-05:00",
+  "active_since": "2026-12-24T16:22-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.7,
+  "assets": [
+   "ETH",
+   "OTHER"
+  ],
+  "event_type": "protocol_shutdown",
+  "event_time": "2026-12-24T04:48-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://gov.scroll.io/proposals/90097104780413001128752993492709906833045081283593428807507400957199009605274",
+   "https://www.cryptotimes.io/2026/12/25/scroll-dao-approves-shift-to-a-private-permissioned-network-for-ai/"
+  ],
+  "source_names": [
+   "Scroll governance",
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://gov.scroll.io/proposals/90097104780413001128752993492709906833045081283593428807507400957199009605274",
+    "name": "Scroll governance",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/25/scroll-dao-approves-shift-to-a-private-permissioned-network-for-ai/",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://gov.scroll.io/proposals/90097104780413001128752993492709906833045081283593428807507400957199009605274",
+    "name": "Scroll governance",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/25/scroll-dao-approves-shift-to-a-private-permissioned-network-for-ai/",
+    "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Scroll governance",
+     "url": "https://gov.scroll.io/proposals/90097104780413001128752993492709906833045081283593428807507400957199009605274",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (claimed official source; domain not on the known list)"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/25/scroll-dao-approves-shift-to-a-private-permissioned-network-for-ai/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: A public Ethereum layer-2 ends open access and DeFi support with a one-week user deadline"
+  ],
+  "market_significance": "Users with funds on Scroll must act before Jan 1",
+  "trigger": "Scroll governance vote closed Dec 24 09:48 UTC",
+  "content_created": false,
+  "publication_status": "BLOCKED_UNVERIFIED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_e02216",
+  "headline": "Treasury finalizes GENIUS Act rule giving existing state-licensed stablecoin issuers a 12-month safe harbor from January 18, 2027",
+  "summary": "Treasury's final rule sets principles for judging whether state stablecoin regimes are substantially similar to federal rules and lets state issuers active before Dec 1, 2026 keep issuing for up to 12 months from Jan 18, 2027, with new issuance capped at 200% of the prior year's.",
+  "detected_at": "2026-12-24T16:22-05:00",
+  "active_since": "2026-12-24T16:22-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "USDC",
+   "USDT"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-23T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://coinmarketcap.com/academy/article/treasury-genius-act-state-stablecoin-safe-harbor"
+  ],
+  "source_names": [
+   "CoinMarketCap"
+  ],
+  "sources": [
+   {
+    "url": "https://coinmarketcap.com/academy/article/treasury-genius-act-state-stablecoin-safe-harbor",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coinmarketcap.com/academy/article/treasury-genius-act-state-stablecoin-safe-harbor",
+    "name": "CoinMarketCap",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/academy/article/treasury-genius-act-state-stablecoin-safe-harbor",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Technical implementing rule, published Dec 23"
+  ],
+  "market_significance": "Stablecoin regulation context",
+  "trigger": "Treasury release",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_85f711",
+  "headline": "Onyx halts its bridge after an exploit involving over 6 billion XCN; it says 99.85% was stopped and about $29,000 reached Ethereum",
+  "summary": "Onyx halted its cross-chain bridge after an incident involving more than 6 billion XCN. It says 99.85% was prevented from leaving; about 9.975 million XCN and 4,987 USDC, roughly $29,200, reached Ethereum. Onyx pledged to reimburse confirmed losses.",
+  "detected_at": "2026-12-24T16:22-05:00",
+  "active_since": "2026-12-24T16:22-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 29200
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.tokenpost.com/news/technology/81988"
+  ],
+  "source_names": [
+   "TokenPost"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tokenpost.com/news/technology/81988",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.tokenpost.com/news/technology/81988",
+    "name": "TokenPost",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/81988",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small loss",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Minor exploit",
+  "trigger": "Project statement",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_97cce7",
+  "headline": "Five linked bitcoin transfers move about $1.94 billion in under two hours, starting with 40,457 BTC",
+  "summary": "A chain of five connected transactions moved roughly 40,457 BTC, shedding about 410 BTC per hop, with 38,407 BTC landing at the final address. Owner and purpose unknown.",
+  "detected_at": "2026-12-24T16:22-05:00",
+  "active_since": "2026-12-24T16:22-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://thecryptobasic.com/2026/12/24/tcb-daily-edition-what-happened-in-crypto-on-december-24-2026/"
+  ],
+  "source_names": [
+   "The Crypto Basic"
+  ],
+  "sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/24/tcb-daily-edition-what-happened-in-crypto-on-december-24-2026/",
+    "name": "The Crypto Basic",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/24/tcb-daily-edition-what-happened-in-crypto-on-december-24-2026/",
+    "name": "The Crypto Basic",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/24/tcb-daily-edition-what-happened-in-crypto-on-december-24-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Onchain curiosity, owner unknown"
+  ],
+  "market_significance": "Whale watching",
+  "trigger": "Onchain data report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
