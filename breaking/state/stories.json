@@ -129622,5 +129622,76 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261223_0b5b3b",
+  "headline": "21Shares plans to close and liquidate six small US-listed crypto ETFs, including leveraged HYPE, Sui and Dogecoin funds",
+  "summary": "21Shares says six US-listed funds (TXXH, TXXS, TXXD, TXBC, TTOP, TCAN) will stop trading after the January 4 close and be liquidated on January 8, 2027, after a routine review of its lineup.",
+  "detected_at": "2026-12-23T22:18-05:00",
+  "active_since": "2026-12-23T22:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER",
+   "DOGE"
+  ],
+  "event_type": "etf",
+  "event_time": "2026-12-23T16:32-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://tokenpost.com/news/investing/81539"
+  ],
+  "source_names": [
+   "TokenPost"
+  ],
+  "sources": [
+   {
+    "url": "https://tokenpost.com/news/investing/81539",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://tokenpost.com/news/investing/81539",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TokenPost",
+     "url": "https://tokenpost.com/news/investing/81539",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small niche funds closing; one report so far, issuer filing not yet found"
+  ],
+  "market_significance": "Shows thinning demand for niche crypto ETFs in a weak market",
+  "trigger": "TokenPost report Dec 23 4:32 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
