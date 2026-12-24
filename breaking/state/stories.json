@@ -129058,11 +129058,13 @@
   "emergency": false,
   "source_urls": [
    "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-   "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/"
+   "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
   ],
   "source_names": [
    "CoinDesk",
-   "UkrMedia"
+   "UkrMedia",
+   "KuCoin"
   ],
   "sources": [
    {
@@ -129076,6 +129078,13 @@
     "url": "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/",
     "name": "UkrMedia",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -129092,6 +129101,13 @@
     "url": "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/",
     "name": "UkrMedia",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026",
+    "name": "KuCoin",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -129117,6 +129133,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -129127,9 +129150,28 @@
   "market_significance": "Macro pressure on crypto after Tuesday's quantum-notes rally",
   "trigger": "PCE inflation release",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-24T10:12-05:00",
+    "headline": "January Fed rate-hike odds jump to 85% from 63% after hot inflation data",
+    "summary": "Here's what moved the chain today. January Fed hike odds just hit eighty-five percent.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-24T10:12-05:00",
+    "headline": "Core PCE inflation hits 3.4% year over year; crypto Fear & Greed index at 13",
+    "summary": "Check the yields first. Core inflation hit three point four percent. Fear sits at thirteen.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -129939,6 +129981,290 @@
   ],
   "market_significance": "Network shutdown and token relaunch",
   "trigger": "hack search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_ab59de",
+  "headline": "Bitcoin holds near $47,000 despite hot inflation data",
+  "summary": "Green candles only! Hot inflation hit, and Bitcoin still holds forty-seven thousand dollars!",
+  "detected_at": "2026-12-24T10:12-05:00",
+  "active_since": "2026-12-24T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention"
+  ],
+  "source_names": [
+   "Analytics Insight"
+  ],
+  "sources": [
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention",
+    "name": "Analytics Insight",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention",
+    "name": "Analytics Insight",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Analytics Insight",
+     "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_585b70",
+  "headline": "$9.6 billion in Deribit bitcoin options expire on Christmas Day",
+  "summary": "Psst... nine point six billion dollars in Bitcoin options expire on Christmas Day.",
+  "detected_at": "2026-12-24T10:12-05:00",
+  "active_since": "2026-12-24T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://primexbt.com/news/bitcoin-faces-9-6-billion-options-expiry-on-christmas-as-puts-cluster-at-40k/"
+  ],
+  "source_names": [
+   "AMBCrypto via PrimeXBT"
+  ],
+  "sources": [
+   {
+    "url": "https://primexbt.com/news/bitcoin-faces-9-6-billion-options-expiry-on-christmas-as-puts-cluster-at-40k/",
+    "name": "AMBCrypto via PrimeXBT",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://primexbt.com/news/bitcoin-faces-9-6-billion-options-expiry-on-christmas-as-puts-cluster-at-40k/",
+    "name": "AMBCrypto via PrimeXBT",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "AMBCrypto via PrimeXBT",
+     "url": "https://primexbt.com/news/bitcoin-faces-9-6-billion-options-expiry-on-christmas-as-puts-cluster-at-40k/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_1eed39",
+  "headline": "Turkish exchange Paribu hot wallets drained; it pledges customers lose nothing",
+  "summary": "Turkish exchange Paribu got its hot wallets drained, and promises customers lose nothing.",
+  "detected_at": "2026-12-24T10:12-05:00",
+  "active_since": "2026-12-24T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
+  ],
+  "source_names": [
+   "Cointelegraph"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_c575c0",
+  "headline": "Ondo Finance signs MOU with a Mizuho affiliate to explore tokenizing Japanese ETFs",
+  "summary": "Ondo Finance and a Mizuho affiliate signed a memorandum of understanding to explore bringing Japanese ETFs onchain as tokenized products. Exploratory only; no launch date reported.",
+  "detected_at": "2026-12-24T10:18-05:00",
+  "active_since": "2026-12-24T10:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ONDO"
+  ],
+  "event_type": "partnership",
+  "event_time": "2026-12-24T03:25-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Exploratory MOU, no product or timeline; seen only on The Block's latest-news listing (article fetch not approved in time)."
+  ],
+  "market_significance": "Another Japanese financial group testing tokenization, alongside the earlier SBI-Ondo deal.",
+  "trigger": "The Block latest-news listing, Dec 24 3:25 AM ET",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
