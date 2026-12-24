@@ -129693,5 +129693,257 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261224_3fdc7d",
+  "headline": "Bitcoin edges up about 1% to near $47,500 on Christmas Eve as spot bitcoin ETFs log their first net inflow since Dec 18",
+  "summary": "BTC about $47,500, up roughly 1% in 24 hours; ETH up about 1.3%, XRP about 2.6%, SOL about 1.8%. US spot bitcoin ETFs took in a net $19.8 million on Dec 23 after two days of outflows, led by IBIT, while GBTC lost $39.2 million.",
+  "detected_at": "2026-12-24T07:23-05:00",
+  "active_since": "2026-12-24T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 1.0
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/",
+   "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+  ],
+  "source_names": [
+   "CryptoTicker",
+   "Cointelegraph"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine small moves, far below thresholds",
+   "price rule: BTC moved 1.0% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Holiday-thin trading ahead of the Christmas Day options expiry",
+  "trigger": "price check",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-24T07:23-05:00",
+    "headline": "US and China extend their trade truce by six months to July 10, 2027, lifting Asian stocks and bitcoin",
+    "summary": "Treasury Secretary Scott Bessent announced a six-month extension of the US-China trade truce to July 10, 2027. Asian stocks rose and bitcoin gained about 1%, while traders still price about an 85% chance of a January Fed rate hike.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_3f114b",
+  "headline": "Binance adds a monitoring tag to eight altcoins including MANTRA, Saga and Tensor; all eight slip within minutes",
+  "summary": "On Dec 24 Binance tagged BounceBit, JOE, MANTRA, Ravencoin, Saga, Xertra, Tensor and WAX as higher-risk tokens that could later be delisted. BounceBit fell about 8% in ten minutes; the tag is a warning, not a delisting.",
+  "detected_at": "2026-12-24T07:23-05:00",
+  "active_since": "2026-12-24T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "exchange",
+  "event_time": "2026-12-24T04:00Z",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://beincrypto.com/binance-monitoring-tag-eight-altcoins-delisting/"
+  ],
+  "source_names": [
+   "BeInCrypto"
+  ],
+  "sources": [
+   {
+    "url": "https://beincrypto.com/binance-monitoring-tag-eight-altcoins-delisting/",
+    "name": "BeInCrypto",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://beincrypto.com/binance-monitoring-tag-eight-altcoins-delisting/",
+    "name": "BeInCrypto",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "BeInCrypto",
+     "url": "https://beincrypto.com/binance-monitoring-tag-eight-altcoins-delisting/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small-cap exchange risk flag, not a delisting"
+  ],
+  "market_significance": "Watch for later delisting notices",
+  "trigger": "exchange announcement",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_d683af",
+  "headline": "Evernode will shut down and relaunch its network after attackers drain host accounts and its registry hook pays out 2.68 million EVR",
+  "summary": "Attackers stole host server keys and drained 2,049 host accounts, and the registry hook wrongly paid out about 2.68 million EVR on Dec 23. Evernode says it will close the network and relaunch with a new token from a pre-attack snapshot; official losses are small, about $38,000 to $48,000 for host accounts.",
+  "detected_at": "2026-12-24T07:23-05:00",
+  "active_since": "2026-12-24T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-23T21:55Z",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 241000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://blockchainreporter.net/evernode-shutdown-registry-hook-evr-drain/"
+  ],
+  "source_names": [
+   "Blockchain Reporter"
+  ],
+  "sources": [
+   {
+    "url": "https://blockchainreporter.net/evernode-shutdown-registry-hook-evr-drain/",
+    "name": "Blockchain Reporter",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://blockchainreporter.net/evernode-shutdown-registry-hook-evr-drain/",
+    "name": "Blockchain Reporter",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Blockchain Reporter",
+     "url": "https://blockchainreporter.net/evernode-shutdown-registry-hook-evr-drain/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small loss, niche project",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Network shutdown and token relaunch",
+  "trigger": "hack search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
