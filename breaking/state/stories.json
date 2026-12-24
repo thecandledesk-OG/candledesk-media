@@ -129760,11 +129760,19 @@
   "emergency": false,
   "source_urls": [
    "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/",
-   "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+   "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+   "https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs/",
+   "https://finwire.io/news/crypto-news/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour",
+   "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-rally-broadly-on-christmas-eve-morning/",
+   "https://coincentral.com/solana-sol-price-climbs-above-60-as-christmas-rally-prospects-grow/"
   ],
   "source_names": [
    "CryptoTicker",
-   "Cointelegraph"
+   "Cointelegraph",
+   "FinanceFeeds",
+   "Finwire (CryptoPotato)",
+   "Business Upturn",
+   "CoinCentral"
   ],
   "sources": [
    {
@@ -129778,6 +129786,35 @@
     "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
     "name": "Cointelegraph",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs/",
+    "name": "FinanceFeeds",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finwire.io/news/crypto-news/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour",
+    "name": "Finwire (CryptoPotato)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CryptoPotato"
+   },
+   {
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-rally-broadly-on-christmas-eve-morning/",
+    "name": "Business Upturn",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coincentral.com/solana-sol-price-climbs-above-60-as-christmas-rally-prospects-grow/",
+    "name": "CoinCentral",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -129794,6 +129831,35 @@
     "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
     "name": "Cointelegraph",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs/",
+    "name": "FinanceFeeds",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finwire.io/news/crypto-news/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour",
+    "name": "Finwire (CryptoPotato)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "CryptoPotato"
+   },
+   {
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-rally-broadly-on-christmas-eve-morning/",
+    "name": "Business Upturn",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coincentral.com/solana-sol-price-climbs-above-60-as-christmas-rally-prospects-grow/",
+    "name": "CoinCentral",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -129819,6 +129885,34 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Finwire (CryptoPotato)",
+     "url": "https://finwire.io/news/crypto-news/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-rally-broadly-on-christmas-eve-morning/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinCentral",
+     "url": "https://coincentral.com/solana-sol-price-climbs-above-60-as-christmas-rally-prospects-grow/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -129839,6 +129933,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-24T13:18-05:00",
+    "headline": "Bitcoin climbs to about $49,000 on Christmas Eve, up about 5% in 24 hours; ETH up about 6% and XRP about 8% as short liquidations pile up",
+    "summary": "Bitcoin touched about $49,800, a two-week high, and traded near $49,000, up about 5.4% in 24 hours. Ether rose about 6% to near $1,600, XRP about 8% to near $0.82 and SOL about 2% to near $60. Roughly $300 million in liquidations in a day, mostly shorts. Spot bitcoin ETFs took in a net $19.8 million on Wednesday.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 4,
     "verification": "UNVERIFIED"
    }
   ],
@@ -130265,6 +130368,223 @@
   ],
   "market_significance": "Another Japanese financial group testing tokenization, alongside the earlier SBI-Ondo deal.",
   "trigger": "The Block latest-news listing, Dec 24 3:25 AM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_222684",
+  "headline": "Butter Network's legacy Router V3 is exploited through old token approvals, draining about $2.8 million from about 179 wallets across five chains",
+  "summary": "Security firm Blockaid flagged an attack on Butter Network's legacy Router V3 at 10:37 UTC on Dec 24. The attacker used approvals users had already granted, taking about $2.8 million across Ethereum, BNB Chain, Arbitrum, Base and Tron; one on-chain estimate puts it above $4 million. No official Butter statement yet. Users are urged to revoke approvals.",
+  "detected_at": "2026-12-24T13:18-05:00",
+  "active_since": "2026-12-24T13:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-24T05:37-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 2800000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptotimes.io/2026/12/24/butter-network-router-exploit-drains-2-8m-from-179-wallets-hits-tron/"
+  ],
+  "source_names": [
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/24/butter-network-router-exploit-drains-2-8m-from-179-wallets-hits-tron/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/24/butter-network-router-exploit-drains-2-8m-from-179-wallets-hits-tron/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/24/butter-network-router-exploit-drains-2-8m-from-179-wallets-hits-tron/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Loss well under the $10M IMPORTANT threshold; no official statement.",
+   "hack rule: about $3M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Reminder to revoke old token approvals.",
+  "trigger": "Blockaid alert",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_16cd76",
+  "headline": "Hylo details its Dec 11 hyUSD exploit: about $5.19 million attacker profit, FBI investigation opened, auditor admits it misjudged the flaw",
+  "summary": "Solana protocol Hylo published an update on its Dec 11 exploit, in which an attacker manipulated hyloSOL exchange-rate valuations to drain 9.86 million hyUSD from its Earn Pool, netting about $5.19 million. Hylo has opened an FBI investigation; auditor Accretion Labs says it rated the flaw low risk in July and was wrong.",
+  "detected_at": "2026-12-24T13:18-05:00",
+  "active_since": "2026-12-24T13:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-11T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 5190000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://crypto-economy.com/solana-protocol-hylo-launches-fbi-investigation-into-hyusd-exploit/"
+  ],
+  "source_names": [
+   "Crypto Economy"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto-economy.com/solana-protocol-hylo-launches-fbi-investigation-into-hyusd-exploit/",
+    "name": "Crypto Economy",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto-economy.com/solana-protocol-hylo-launches-fbi-investigation-into-hyusd-exploit/",
+    "name": "Crypto Economy",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Crypto Economy",
+     "url": "https://crypto-economy.com/solana-protocol-hylo-launches-fbi-investigation-into-hyusd-exploit/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Under $10M; the exploit itself is two weeks old.",
+   "hack rule: about $5M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Audit accountability.",
+  "trigger": "Hylo post-mortem",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261224_ca3512",
+  "headline": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC and HYPE emerge as new contenders",
+  "summary": "The Block's year-end review finds XRP and Solana products took most altcoin ETF inflows in 2026, with Zcash and Hyperliquid funds gaining ground.",
+  "detected_at": "2026-12-24T13:18-05:00",
+  "active_since": "2026-12-24T13:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "XRP",
+   "SOL"
+  ],
+  "event_type": "etf",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Year-in-review analysis, not a new event."
+  ],
+  "market_significance": "Context for 2026 recap.",
+  "trigger": "The Block review",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
