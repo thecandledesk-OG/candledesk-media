@@ -127104,12 +127104,16 @@
   "source_urls": [
    "https://coinalertnews.com/news/2026/12/22/bitcoin-etfs-outflows-ethereum-inflows",
    "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
-   "https://www.kucoin.com/news/flash/russia-s-state-duma-approves-criminal-penalties-for-illegal-crypto-mining"
+   "https://www.kucoin.com/news/flash/russia-s-state-duma-approves-criminal-penalties-for-illegal-crypto-mining",
+   "https://thecryptobasic.com/2026/12/23/bitcoin-and-ethereum-etfs-lose-109-8-million-as-ethereums-three-day-inflow-streak-ends/",
+   "https://www.tokenpost.com/news/investing/81147"
   ],
   "source_names": [
    "CoinAlertNews",
    "The Company Chronicle",
-   "KuCoin News"
+   "KuCoin News",
+   "The Crypto Basic",
+   "TokenPost"
   ],
   "sources": [
    {
@@ -127129,6 +127133,20 @@
    {
     "url": "https://www.kucoin.com/news/flash/russia-s-state-duma-approves-criminal-penalties-for-illegal-crypto-mining",
     "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/23/bitcoin-and-ethereum-etfs-lose-109-8-million-as-ethereums-three-day-inflow-streak-ends/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/81147",
+    "name": "TokenPost",
     "kind": "other",
     "checked": false,
     "confirms": false
@@ -127152,6 +127170,20 @@
    {
     "url": "https://www.kucoin.com/news/flash/russia-s-state-duma-approves-criminal-penalties-for-illegal-crypto-mining",
     "name": "KuCoin News",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/23/bitcoin-and-ethereum-etfs-lose-109-8-million-as-ethereums-three-day-inflow-streak-ends/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/81147",
+    "name": "TokenPost",
     "kind": "other",
     "checked": false,
     "confirms": false
@@ -127185,6 +127217,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/23/bitcoin-and-ethereum-etfs-lose-109-8-million-as-ethereums-three-day-inflow-streak-ends/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/81147",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -127213,6 +127259,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-23T19:18-05:00",
+    "headline": "Spot bitcoin ETFs lose $77.4 million on Tuesday and spot ether ETFs end a three-day inflow streak with $32.5 million of outflows",
+    "summary": "US spot bitcoin ETFs saw net outflows of about $77.4 million on December 22 and spot ether ETFs about $32.5 million, ending ether's three-day inflow run, with BTC holding near $47,000.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -129491,6 +129546,76 @@
   ],
   "market_significance": "Users must withdraw by the deadline",
   "trigger": "Cielo announcement",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261223_be9ca0",
+  "headline": "Galaxy Digital-led group buys about 3.2 billion SKY tokens, roughly 14% of supply, for about $103 million",
+  "summary": "A group led by Galaxy Digital bought about 3.227 billion SKY, around 14% of supply, for roughly $103 million, according to a newsletter roundup; not yet confirmed by a primary source.",
+  "detected_at": "2026-12-23T19:18-05:00",
+  "active_since": "2026-12-23T19:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://thecryptodesk.substack.com/p/the-crypto-desk-wednesday-23-december"
+  ],
+  "source_names": [
+   "The Crypto Desk (Substack)"
+  ],
+  "sources": [
+   {
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-wednesday-23-december",
+    "name": "The Crypto Desk (Substack)",
+    "kind": "social",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-wednesday-23-december",
+    "name": "The Crypto Desk (Substack)",
+    "kind": "social",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Desk (Substack)",
+     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-wednesday-23-december",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Single newsletter mention, unverified"
+  ],
+  "market_significance": "Large institutional token purchase in DeFi",
+  "trigger": "Newsletter roundup",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
