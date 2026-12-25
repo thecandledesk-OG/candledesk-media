@@ -129767,7 +129767,9 @@
    "https://coincentral.com/solana-sol-price-climbs-above-60-as-christmas-rally-prospects-grow/",
    "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
    "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
-   "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/"
+   "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
+   "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html",
+   "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129778,7 +129780,9 @@
    "CoinCentral",
    "CoinDesk",
    "CoinMarketCap",
-   "CryptoPotato"
+   "CryptoPotato",
+   "Yahoo Finance (Motley Fool)",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -129842,6 +129846,20 @@
     "url": "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
     "name": "CryptoPotato",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html",
+    "name": "Yahoo Finance (Motley Fool)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/",
+    "name": "crypto.news",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -129910,15 +129928,29 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html",
+    "name": "Yahoo Finance (Motley Fool)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CryptoTicker",
@@ -129982,6 +130014,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Yahoo Finance (Motley Fool)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -130020,6 +130066,24 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-24T22:18-05:00",
+    "headline": "Bitcoin comes within about $250 of $50,000 on Christmas Eve, up about 3-6% in 24 hours; ETH and XRP gain 2-5%",
+    "summary": "Bitcoin peaked near $49,750 on Dec 24 before settling around $48,500-$49,150, up roughly 3-6% on the day as spot bitcoin ETFs logged a $19.8M inflow and a US-China trade truce extension lifted risk assets. ETH rose to about $1,545-$1,575, XRP about 4-5% to near $0.80, SOL about 2% to near $60. Total market cap about $1.79T. About $10B in Deribit options expire Dec 25.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-24T22:18-05:00",
+    "headline": "Ukraine's Zelensky signs law taxing crypto profits at 23%, with most rules taking effect July 1, 2027",
+    "summary": "Ukraine enacted a crypto law taxing profits at 23% and requiring exchanges to be authorized; most provisions take effect July 1, 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "VERIFIED"
    }
   ],
@@ -131111,7 +131175,26 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-24T22:18-05:00",
+    "headline": "DTCC says more than 100 securities are now eligible for its tokenization service, up from 34 at the October launch",
+    "summary": "The Depository Trust & Clearing Corporation's tokenization service now covers 100+ eligible securities, including selected Russell 1000 stocks, ETFs and US Treasuries, with around-the-clock transfers between registered wallets.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-24T22:18-05:00",
+    "headline": "Israel orders seizure of 53 crypto wallets holding over $6 million it ties to IRGC, Hamas and Hezbollah financing",
+    "summary": "Israel's Defense Ministry authorized sanctions and seizure orders against 53 crypto wallets holding more than $6 million, alleging they financed networks linked to Iran's IRGC, Hamas and Hezbollah.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
