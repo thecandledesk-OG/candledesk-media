@@ -129775,7 +129775,8 @@
    "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally/",
    "https://financefeeds.com/crypto-fear-and-greed-index-remains-at-15-as-bitcoin-climbs-nearly-5-toward-50000/",
    "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/",
-   "https://investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071"
+   "https://investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+   "https://www.kraken.com/prices"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129794,7 +129795,8 @@
    "crypto.news",
    "FinanceFeeds",
    "CoinGape",
-   "Investing.com"
+   "Investing.com",
+   "Kraken prices"
   ],
   "sources": [
    {
@@ -129914,6 +129916,13 @@
     "url": "https://investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
     "name": "Investing.com",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kraken.com/prices",
+    "name": "Kraken prices",
+    "kind": "primary",
     "checked": true,
     "confirms": true
    }
@@ -130038,15 +130047,22 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.kraken.com/prices",
+    "name": "Kraken prices",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 3,
-   "has_primary": false,
-   "score": 0.8,
-   "reason": "3 independent credible sources confirm it (no primary source yet)",
+   "independent_sources": 4,
+   "has_primary": true,
+   "score": 1.0,
+   "reason": "4 independent credible sources confirm it (incl. a primary source)",
    "sources_checked": [
     {
      "name": "CryptoTicker",
@@ -130166,6 +130182,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Kraken prices",
+     "url": "https://www.kraken.com/prices",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
     }
    ]
   },
@@ -130282,6 +130305,15 @@
     "at": "2026-12-25T13:23-05:00",
     "headline": "Bitcoin climbs back above $50,000 in thin Christmas trading, up about 4-5%; XRP and SOL up about 3-4%, ETH up 1.5-3%",
     "summary": "Bitcoin rose to a two-week high above $50,000 on Christmas Day as oil slid, tech stocks bounced and Iran tensions eased, in light holiday volume after the large Deribit options expiry.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-25T16:18-05:00",
+    "headline": "Bitcoin eases back near $49,300 after topping $50,000 in thin Christmas trading; ETH, XRP and SOL up about 2-3% on the day",
+    "summary": "Bitcoin climbed above $50,000 early on Christmas Day as oil fell and tech stocks bounced, then eased to about $49,300 by afternoon. Over 24 hours BTC is up about 2.3%, ETH about 2.9%, XRP about 2.6% and SOL about 1.9%, in light holiday volume.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -131925,6 +131957,99 @@
   ],
   "market_significance": "Crypto-AI crossover",
   "trigger": "CoinDesk feature",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261225_e025ce",
+  "headline": "Fuel-based exchange o2 patches a spot order-book flaw after a Christmas Eve incident; spot trading stays paused",
+  "summary": "o2, an onchain order-book exchange on Fuel Network, says it contained a vulnerability in its spot market contracts on December 24 and deployed fixes. It says losses were limited to protocol-owned liquidity and did not give an amount. Spot trading and cross-chain transfers remain paused.",
+  "detected_at": "2026-12-25T16:18-05:00",
+  "active_since": "2026-12-25T16:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-24T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/o2-exchange-fixes-security-flaw/",
+   "https://x.com/o2dotapp"
+  ],
+  "source_names": [
+   "crypto.news",
+   "o2 on X"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/o2-exchange-fixes-security-flaw/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/o2dotapp",
+    "name": "o2 on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/o2-exchange-fixes-security-flaw/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/o2dotapp",
+    "name": "o2 on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/o2-exchange-fixes-security-flaw/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "o2 on X",
+     "url": "https://x.com/o2dotapp",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small platform, undisclosed loss limited to protocol liquidity."
+  ],
+  "market_significance": "Minor security incident.",
+  "trigger": "crypto.news report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
