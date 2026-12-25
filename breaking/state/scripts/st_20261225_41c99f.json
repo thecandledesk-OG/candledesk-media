@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261225_41c99f",
+ "date_label": "DEC 25",
+ "headline": "Coinbase says a bug was exploited to take company funds",
+ "sources": [
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+  },
+  {
+   "name": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "Coinbase was exploited on Christmas morning. Attackers used a bug to take company money. Here's what changed.",
+   "chunks": [
+    "Coinbase *exploited*",
+    "On Christmas",
+    "Company funds taken"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "Coinbase says a deposit processing bug let attackers take a small amount of its corporate cash. The bug is patched. On-chain trackers counted about eighty million dollars in withdrawals.",
+   "chunks": [
+    "Deposit *bug*",
+    "Now patched",
+    "About *$80M* tracked"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "CoinDesk · Cointelegraph"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. Coinbase says no customer funds were touched and its operations kept running. It caught the bug, closed it, and is chasing the money.",
+   "chunks": [
+    "Customer funds *safe*",
+    "Operations normal",
+    "Chasing the funds"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. Coinbase hasn't confirmed the amount or explained the bug. The tracked funds were mostly USDC, already swapped into ether and another stablecoin.",
+   "chunks": [
+    "Amount *unconfirmed*",
+    "Bug unexplained",
+    "Swapped to *ETH*"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch for a full Coinbase report, whether any funds get frozen or returned, and how Coinbase stock opens on Monday.",
+   "chunks": [
+    "Full *report*",
+    "Funds recovered?",
+    "Stock on *Monday*"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
