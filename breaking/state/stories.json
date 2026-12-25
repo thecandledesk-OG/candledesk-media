@@ -129769,7 +129769,10 @@
    "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
    "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
    "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html",
-   "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
+   "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/",
+   "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+   "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+   "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally/"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129782,6 +129785,9 @@
    "CoinMarketCap",
    "CryptoPotato",
    "Yahoo Finance (Motley Fool)",
+   "crypto.news",
+   "CoinDesk",
+   "Cointelegraph",
    "crypto.news"
   ],
   "sources": [
@@ -129862,6 +129868,27 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -129938,6 +129965,27 @@
    },
    {
     "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally/",
     "name": "crypto.news",
     "kind": "other",
     "checked": true,
@@ -130028,6 +130076,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -130084,6 +130153,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-25T07:18-05:00",
+    "headline": "Bitcoin climbs back above $50,000 on Christmas Day for the first time in two weeks; ETH, XRP and SOL up about 3-4%, Zcash up about 15%",
+    "summary": "Bitcoin rose roughly 4-5% over 24 hours to a two-week high just above $50,000 in thin Christmas trading, after oil fell as US-Iran tensions eased and US tech stocks gained. US spot bitcoin ETFs took in about $281.7 million on Christmas Eve, their best day since Dec 8, and about $260 million of short positions were liquidated. ETH rose about 3%, XRP and SOL about 4%, and Zcash about 15% to over $800. A large batch of Deribit options expired at 08:00 UTC. Analysts note BTC remains well below its 200-week average near $68,700.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
     "verification": "VERIFIED"
    }
   ],
@@ -130755,12 +130833,14 @@
   "source_urls": [
    "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
    "https://coinmarketcap.com/academy/article/sberbank-online-bitcoin-ethereum-trading-launch",
-   "https://www.cryptotimes.io/2026/12/24/russias-sberbank-opens-bitcoin-ether-trading-to-all-clients/"
+   "https://www.cryptotimes.io/2026/12/24/russias-sberbank-opens-bitcoin-ether-trading-to-all-clients/",
+   "https://www.financemagnates.com/cryptocurrency/russias-largest-bank-widens-access-to-bitcoin-and-ether-trading-in-its-banking-app/"
   ],
   "source_names": [
    "Cointelegraph",
    "CoinMarketCap",
-   "The Crypto Times"
+   "The Crypto Times",
+   "Finance Magnates"
   ],
   "sources": [
    {
@@ -130782,6 +130862,13 @@
     "name": "The Crypto Times",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.financemagnates.com/cryptocurrency/russias-largest-bank-widens-access-to-bitcoin-and-ether-trading-in-its-banking-app/",
+    "name": "Finance Magnates",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -130805,6 +130892,13 @@
     "name": "The Crypto Times",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.financemagnates.com/cryptocurrency/russias-largest-bank-widens-access-to-bitcoin-and-ether-trading-in-its-banking-app/",
+    "name": "Finance Magnates",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -130836,6 +130930,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Finance Magnates",
+     "url": "https://www.financemagnates.com/cryptocurrency/russias-largest-bank-widens-access-to-bitcoin-and-ether-trading-in-its-banking-app/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -130845,7 +130946,7 @@
   "market_significance": "Institutional adoption: a systemically important bank offering crypto to its retail base under Russia's new regulated framework",
   "trigger": "Cointelegraph report, confirmed by RBC, CoinMarketCap and The Crypto Times",
   "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "publication_status": "HUMAN_REVIEW",
   "related_story_ids": [],
   "updates": [
    {
@@ -130855,6 +130956,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-25T07:18-05:00",
+    "headline": "Sberbank, Russia's largest bank, opens bitcoin and ether trading for rubles inside its Sberbank Online app",
+    "summary": "Sberbank launched bitcoin and ether trading with rubles in the Android and web versions of Sberbank Online, from 500 rubles, with a 300,000-ruble annual limit for non-qualified investors and a mandatory investor test. USDT trading and external transfers are planned for early 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -130881,11 +130991,13 @@
   "emergency": false,
   "source_urls": [
    "https://gov.scroll.io/proposals/90097104780413001128752993492709906833045081283593428807507400957199009605274",
-   "https://www.cryptotimes.io/2026/12/25/scroll-dao-approves-shift-to-a-private-permissioned-network-for-ai/"
+   "https://www.cryptotimes.io/2026/12/25/scroll-dao-approves-shift-to-a-private-permissioned-network-for-ai/",
+   "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network"
   ],
   "source_names": [
    "Scroll governance",
-   "The Crypto Times"
+   "The Crypto Times",
+   "The Defiant"
   ],
   "sources": [
    {
@@ -130898,6 +131010,13 @@
    {
     "url": "https://www.cryptotimes.io/2026/12/25/scroll-dao-approves-shift-to-a-private-permissioned-network-for-ai/",
     "name": "The Crypto Times",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+    "name": "The Defiant",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -130917,15 +131036,22 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+    "name": "The Defiant",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": true,
-   "score": 0.6,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 1.0,
+   "reason": "2 independent credible sources confirm it (incl. a primary source)",
    "sources_checked": [
     {
      "name": "Scroll governance",
@@ -130940,6 +131066,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -130949,7 +131082,7 @@
   "market_significance": "Users with funds on Scroll must act before Jan 1",
   "trigger": "Scroll governance vote closed Dec 24 09:48 UTC",
   "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "publication_status": "DEMOTED_TO_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -130960,6 +131093,15 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-25T07:18-05:00",
+    "headline": "Scroll DAO approves turning the Scroll layer-2 into a permissioned AI network; users told to move assets to Ethereum before January 1",
+    "summary": "Scroll DAO approved, with about 8.18 million SCR for and none against, a proposal to turn the Ethereum layer-2 into a permissioned network for AI, with the upgrade planned for January 6, 2027. DeFi apps will no longer be supported; users are asked to close positions and move assets to Ethereum before January 1. Bridge support for ETH, USDC, USDT and others continues after the switch.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
