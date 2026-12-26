@@ -130350,6 +130350,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-25T22:18-05:00",
+    "headline": "Bitcoin climbs back above $50,000 on Christmas Day, up about 4 to 5% in 24 hours; ETH, XRP and SOL gain 1 to 4%",
+    "summary": "Bitcoin reclaimed $50,000 for the first time in about two weeks after the Christmas Day Deribit options expiry, helped by easing oil prices after Trump said there were no immediate plans to resume attacks on Iran. CoinGecko data showed BTC +4.1%, ETH +1.4%, XRP +4.1%, SOL +2.6% over 24 hours; Zcash led majors.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -132166,6 +132175,173 @@
     "verification": "UNVERIFIED"
    }
   ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261225_bfe705",
+  "headline": "DEX aggregator Sifi exploited through unlimited token approvals, draining about $235,000 to $300,000 across Ethereum, Polygon and Optimism",
+  "summary": "Attackers abused a WarpLink function that failed to validate a caller-supplied offset, draining wallets that had given Sifi unlimited approvals. Blockaid flagged the attack as ongoing; TraceFast put losses near $300,000. Sifi had not commented.",
+  "detected_at": "2026-12-25T22:18-05:00",
+  "active_since": "2026-12-25T22:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER",
+   "ETH"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-25T11:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 300000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptotimes.io/2026/12/25/sifi-exploit-drains-235k-via-unlimited-token-approvals-on-polygon-optimism-ethereum/",
+   "https://x.com/blockaid_/status/2136470859678179475"
+  ],
+  "source_names": [
+   "The Crypto Times",
+   "Blockaid on X"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/25/sifi-exploit-drains-235k-via-unlimited-token-approvals-on-polygon-optimism-ethereum/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/blockaid_/status/2136470859678179475",
+    "name": "Blockaid on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/25/sifi-exploit-drains-235k-via-unlimited-token-approvals-on-polygon-optimism-ethereum/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/blockaid_/status/2136470859678179475",
+    "name": "Blockaid on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/25/sifi-exploit-drains-235k-via-unlimited-token-approvals-on-polygon-optimism-ethereum/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Blockaid on X",
+     "url": "https://x.com/blockaid_/status/2136470859678179475",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small exploit far below the $10M threshold",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Users should revoke approvals",
+  "trigger": "Security alert",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261225_8a643b",
+  "headline": "zkLink Nova will cease operations on January 25, 2027; users told to withdraw before then",
+  "summary": "PANews reports zkLink announced on X that its Nova network will shut down on January 25, 2027, and users should withdraw assets beforehand.",
+  "detected_at": "2026-12-25T22:18-05:00",
+  "active_since": "2026-12-25T22:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "protocol_shutdown",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997"
+  ],
+  "source_names": [
+   "PANews"
+  ],
+  "sources": [
+   {
+    "url": "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "PANews",
+     "url": "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small network, single report"
+  ],
+  "market_significance": "Withdrawal deadline for users",
+  "trigger": "Project announcement",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
   "posts": [],
   "needs_followup": false
  }
