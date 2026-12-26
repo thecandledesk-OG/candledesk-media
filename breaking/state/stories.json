@@ -129776,7 +129776,8 @@
    "https://financefeeds.com/crypto-fear-and-greed-index-remains-at-15-as-bitcoin-climbs-nearly-5-toward-50000/",
    "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/",
    "https://investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-   "https://www.kraken.com/prices"
+   "https://www.kraken.com/prices",
+   "https://cryptoticker.io/en/crypto-market-december-25-2026/"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129796,7 +129797,8 @@
    "FinanceFeeds",
    "CoinGape",
    "Investing.com",
-   "Kraken prices"
+   "Kraken prices",
+   "CryptoTicker"
   ],
   "sources": [
    {
@@ -129923,6 +129925,13 @@
     "url": "https://www.kraken.com/prices",
     "name": "Kraken prices",
     "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -130052,6 +130061,13 @@
     "url": "https://www.kraken.com/prices",
     "name": "Kraken prices",
     "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -130189,6 +130205,13 @@
      "category": "primary",
      "counts": true,
      "note": "primary (known official domain)"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -130314,6 +130337,15 @@
     "at": "2026-12-25T16:18-05:00",
     "headline": "Bitcoin eases back near $49,300 after topping $50,000 in thin Christmas trading; ETH, XRP and SOL up about 2-3% on the day",
     "summary": "Bitcoin climbed above $50,000 early on Christmas Day as oil fell and tech stocks bounced, then eased to about $49,300 by afternoon. Over 24 hours BTC is up about 2.3%, ETH about 2.9%, XRP about 2.6% and SOL about 1.9%, in light holiday volume.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-25T19:18-05:00",
+    "headline": "Bitcoin tops $50,000 on Christmas Day for the first time since Dec 10 as $9.6 billion in Deribit options expire",
+    "summary": "Bitcoin rose about 4 to 5 percent in 24 hours to a two-week high above $50,600 in thin holiday trading, helped by falling oil and a tech-stock bounce. Ether rose about 1.5 to 3 percent, XRP about 4 percent, SOL about 2.5 to 4 percent. Roughly $9.6 billion in bitcoin options expired on Deribit at 08:00 UTC.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -132054,6 +132086,86 @@
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261225_be9ecf",
+  "headline": "WalletConnect says an unauthorized party accessed internal systems on Dec 21-22, exposing some WalletConnect Pay users' personal details",
+  "summary": "WalletConnect disclosed a breach of internal systems on December 21 and 22 that exposed personal details of some WalletConnect Pay users. It says wallet connections and transactions were not compromised.",
+  "detected_at": "2026-12-25T19:18-05:00",
+  "active_since": "2026-12-25T19:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://thecryptodesk.substack.com/p/the-crypto-desk-friday-25-december"
+  ],
+  "source_names": [
+   "The Crypto Desk (Substack)"
+  ],
+  "sources": [
+   {
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-friday-25-december",
+    "name": "The Crypto Desk (Substack)",
+    "kind": "social",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-friday-25-december",
+    "name": "The Crypto Desk (Substack)",
+    "kind": "social",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Desk (Substack)",
+     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-friday-25-december",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Data exposure, no funds lost; only one newsletter source found so far"
+  ],
+  "market_significance": "Phishing risk for affected users",
+  "trigger": "newsletter report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-25T19:18-05:00",
+    "headline": "Aave adds an automatic borrow cap to its main Ethereum market, cutting about $511 million of USDC and USDT borrowing room",
+    "summary": "Aave's AIP 563 switched on an automatic borrow cap on its main Ethereum market. Caps can rise at most once every 30 minutes; the first cuts removed about $511 million of room in USDC and USDT. It follows an October draw of about $44.6 million in wrapped ether by hackers holding Binance-stolen funds.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
