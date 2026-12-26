@@ -129783,7 +129783,8 @@
    "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-26",
    "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
    "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-   "https://www.kucoin.com/news/insight/ETH/6b2f8a44a0d31a00078c15c6"
+   "https://www.kucoin.com/news/insight/ETH/6b2f8a44a0d31a00078c15c6",
+   "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129810,7 +129811,8 @@
    "MarketAlleys (Finnhub data)",
    "FinanceFeeds",
    "CoinDesk",
-   "KuCoin news roundup"
+   "KuCoin news roundup",
+   "Altcoin Buzz"
   ],
   "sources": [
    {
@@ -129985,6 +129987,13 @@
    {
     "url": "https://www.kucoin.com/news/insight/ETH/6b2f8a44a0d31a00078c15c6",
     "name": "KuCoin news roundup",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
+    "name": "Altcoin Buzz",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -130163,6 +130172,13 @@
    {
     "url": "https://www.kucoin.com/news/insight/ETH/6b2f8a44a0d31a00078c15c6",
     "name": "KuCoin news roundup",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
+    "name": "Altcoin Buzz",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -130347,6 +130363,13 @@
     {
      "name": "KuCoin news roundup",
      "url": "https://www.kucoin.com/news/insight/ETH/6b2f8a44a0d31a00078c15c6",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Altcoin Buzz",
+     "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -130541,6 +130564,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-26T16:18-05:00",
+    "headline": "Bitcoin slips back below $49,000 as the Christmas rally fades; ETH, XRP and SOL down about 3-4% as leveraged longs are liquidated",
+    "summary": "Bitcoin fell about 3% in 24 hours to near $49,000 on Saturday after briefly topping $50,000 on Christmas. Ether and XRP were down about 3% and solana about 4%. Thin holiday trading and long liquidations drove the move; the Fear and Greed Index sits at 15.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -131810,14 +131842,20 @@
    "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
    "https://www.cryptotimes.io/2026/12/25/coinbase-says-bug-let-attackers-withdraw-80m-in-corporate-cash/",
    "https://x.com/CoinbaseSupport/status/2136434487609184487",
-   "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit"
+   "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit",
+   "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+   "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit/",
+   "https://shattered.io/coinbase-deposit-bug-christmas-corporate-cash-80-86m-unconfirmed-dec-26/"
   ],
   "source_names": [
    "CoinDesk",
    "Cointelegraph",
    "The Crypto Times",
    "Coinbase Support on X",
-   "CoinGape"
+   "CoinGape",
+   "The Block",
+   "CoinGape",
+   "Shattered"
   ],
   "sources": [
    {
@@ -131852,6 +131890,27 @@
     "url": "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit",
     "name": "CoinGape",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit/",
+    "name": "CoinGape",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://shattered.io/coinbase-deposit-bug-christmas-corporate-cash-80-86m-unconfirmed-dec-26/",
+    "name": "Shattered",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -131891,15 +131950,36 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit/",
+    "name": "CoinGape",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://shattered.io/coinbase-deposit-bug-christmas-corporate-cash-80-86m-unconfirmed-dec-26/",
+    "name": "Shattered",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -131935,6 +132015,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinGape",
+     "url": "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Shattered",
+     "url": "https://shattered.io/coinbase-deposit-bug-christmas-corporate-cash-80-86m-unconfirmed-dec-26/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -131955,6 +132056,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-26T16:18-05:00",
+    "headline": "The Block's onchain analysis puts Coinbase's Christmas Day exploit loss at about $86 million; Bybit reportedly freezes about 604,000 USDC",
+    "summary": "The Block traced 43 wallets that withdrew about $81.4M in USDC and $5M in cbBTC, an estimated $86M. Coinbase still calls it a small amount of corporate cash and declined to confirm a figure. Salus says it worked with Bybit to freeze about 604,095 USDC; Bybit has not confirmed.",
+    "new_development": false,
+    "level": "IMPORTANT",
+    "sources_added": 3,
     "verification": "VERIFIED"
    }
   ],
