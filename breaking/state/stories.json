@@ -129777,7 +129777,10 @@
    "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/",
    "https://investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
    "https://www.kraken.com/prices",
-   "https://cryptoticker.io/en/crypto-market-december-25-2026/"
+   "https://cryptoticker.io/en/crypto-market-december-25-2026/",
+   "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+   "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/",
+   "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-26"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129798,7 +129801,10 @@
    "CoinGape",
    "Investing.com",
    "Kraken prices",
-   "CryptoTicker"
+   "CryptoTicker",
+   "CryptoTicker",
+   "The Crypto Basic",
+   "MarketAlleys (Finnhub data)"
   ],
   "sources": [
    {
@@ -129931,6 +129937,27 @@
    {
     "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/",
     "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-26",
+    "name": "MarketAlleys (Finnhub data)",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -130067,6 +130094,27 @@
    {
     "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/",
     "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-26",
+    "name": "MarketAlleys (Finnhub data)",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -130209,6 +130257,27 @@
     {
      "name": "CryptoTicker",
      "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "MarketAlleys (Finnhub data)",
+     "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-26",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -130355,6 +130424,24 @@
     "at": "2026-12-25T22:18-05:00",
     "headline": "Bitcoin climbs back above $50,000 on Christmas Day, up about 4 to 5% in 24 hours; ETH, XRP and SOL gain 1 to 4%",
     "summary": "Bitcoin reclaimed $50,000 for the first time in about two weeks after the Christmas Day Deribit options expiry, helped by easing oil prices after Trump said there were no immediate plans to resume attacks on Iran. CoinGecko data showed BTC +4.1%, ETH +1.4%, XRP +4.1%, SOL +2.6% over 24 hours; Zcash led majors.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-26T07:18-05:00",
+    "headline": "Bitcoin drifts near $49,000 after brushing $50,000 on Christmas; ETH, XRP and SOL dip 1-3%",
+    "summary": "Quiet holiday trade: bitcoin is down about 0.2-1.6% over 24 hours near $49,000-49,300 after briefly reclaiming $50,000. Ether is around $1,560-1,570, XRP near $0.80, SOL near $60, down up to about 3%. Fear and Greed index at 15 (extreme fear).",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-26T07:18-05:00",
+    "headline": "Japan's largest power company sells its bitcoin mining unit, which may get a second life at a hot spring",
+    "summary": "CoinDesk reported on Dec 26 that Japan's largest power company (TEPCO, which had mined bitcoin with surplus power) sold its bitcoin mining business, and an onsen may reuse its heat. Seen only via a news brief citing CoinDesk; the CoinDesk article itself was not opened.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
