@@ -132612,16 +132612,43 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
+   "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
+   "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
+   "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+   "https://coincodex.com/article/97530/daily-market-update-for-december-26-2026"
   ],
   "source_names": [
-   "FinanceFeeds"
+   "FinanceFeeds",
+   "Altcoin Buzz",
+   "CryptoTicker",
+   "CoinCodex"
   ],
   "sources": [
    {
     "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
     "name": "FinanceFeeds",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
+    "name": "Altcoin Buzz",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coincodex.com/article/97530/daily-market-update-for-december-26-2026",
+    "name": "CoinCodex",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -132631,6 +132658,27 @@
     "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
     "name": "FinanceFeeds",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
+    "name": "Altcoin Buzz",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://coincodex.com/article/97530/daily-market-update-for-december-26-2026",
+    "name": "CoinCodex",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -132649,6 +132697,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Altcoin Buzz",
+     "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinCodex",
+     "url": "https://coincodex.com/article/97530/daily-market-update-for-december-26-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -132660,7 +132729,17 @@
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-26T13:18-05:00",
+    "headline": "Bitcoin slips below $49,000 on Boxing Day as about $45 million in long positions are liquidated; ETH, XRP and SOL down 3-4%",
+    "summary": "Bitcoin fell about 3% to near $49,000 after briefly topping $50,000 on Christmas. Ether and XRP fell about 3% and Solana about 4%. Blockmetric data showed $44.6M of $51.3M in bitcoin liquidations were longs. Fear and Greed index at 15. No single confirmed cause.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -132935,6 +133014,76 @@
   ],
   "market_significance": "medium",
   "trigger": "KuCoin roundup, then Cointelegraph",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261226_e31a0d",
+  "headline": "Antarctic Wallet says hackers breached its internal systems, takes servers offline and pledges to cover losses from reserves",
+  "summary": "Antarctic Wallet first blamed a technical failure, then a CEO statement on its official Telegram said internal systems were hacked. Servers are shut, the wallet is unavailable, and it promises to cover all losses from a reserve account. No loss figure disclosed.",
+  "detected_at": "2026-12-26T13:18-05:00",
+  "active_since": "2026-12-26T13:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-26T12:00:00Z",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://startupfortune.com/antarctic-wallet-says-a-hack-took-it-offline-and-pledges-to-cover-losses/"
+  ],
+  "source_names": [
+   "Startup Fortune"
+  ],
+  "sources": [
+   {
+    "url": "https://startupfortune.com/antarctic-wallet-says-a-hack-took-it-offline-and-pledges-to-cover-losses/",
+    "name": "Startup Fortune",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://startupfortune.com/antarctic-wallet-says-a-hack-took-it-offline-and-pledges-to-cover-losses/",
+    "name": "Startup Fortune",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Startup Fortune",
+     "url": "https://startupfortune.com/antarctic-wallet-says-a-hack-took-it-offline-and-pledges-to-cover-losses/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small wallet, no loss figure, only company Telegram statement and one secondary report"
+  ],
+  "market_significance": "Low",
+  "trigger": "news search",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
