@@ -129784,7 +129784,8 @@
    "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
    "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
    "https://www.kucoin.com/news/insight/ETH/6b2f8a44a0d31a00078c15c6",
-   "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k"
+   "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
+   "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129812,7 +129813,8 @@
    "FinanceFeeds",
    "CoinDesk",
    "KuCoin news roundup",
-   "Altcoin Buzz"
+   "Altcoin Buzz",
+   "Yahoo Finance (Motley Fool)"
   ],
   "sources": [
    {
@@ -129995,6 +129997,13 @@
     "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
     "name": "Altcoin Buzz",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
+    "name": "Yahoo Finance (Motley Fool)",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -130180,6 +130189,13 @@
     "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
     "name": "Altcoin Buzz",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
+    "name": "Yahoo Finance (Motley Fool)",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -130373,6 +130389,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Yahoo Finance (Motley Fool)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -130582,6 +130605,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-26T22:18-05:00",
+    "headline": "Bitcoin holds near $49,400 on a quiet Boxing Day after briefly topping $50,000; ETH, XRP and SOL move less than 2%",
+    "summary": "Bitcoin is down about 1% over 24 hours near $49,400 after briefly rising above $50,000 around Christmas. Ether near $1,576 (-0.8%), XRP near $0.81 (-0.9%), Solana near $60 (-2%). Fear and Greed index at 15, extreme fear. Spot ETF flows resume reporting Monday.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -131854,7 +131886,8 @@
    "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit",
    "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
    "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit/",
-   "https://shattered.io/coinbase-deposit-bug-christmas-corporate-cash-80-86m-unconfirmed-dec-26/"
+   "https://shattered.io/coinbase-deposit-bug-christmas-corporate-cash-80-86m-unconfirmed-dec-26/",
+   "https://www.ghostterminal.com/crypto-market-news/security-update-2026-12-26/"
   ],
   "source_names": [
    "CoinDesk",
@@ -131864,7 +131897,8 @@
    "CoinGape",
    "The Block",
    "CoinGape",
-   "Shattered"
+   "Shattered",
+   "GhostTerminal"
   ],
   "sources": [
    {
@@ -131921,6 +131955,13 @@
     "name": "Shattered",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.ghostterminal.com/crypto-market-news/security-update-2026-12-26/",
+    "name": "GhostTerminal",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -131979,6 +132020,13 @@
     "name": "Shattered",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.ghostterminal.com/crypto-market-news/security-update-2026-12-26/",
+    "name": "GhostTerminal",
+    "kind": "other",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -132045,6 +132093,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "GhostTerminal",
+     "url": "https://www.ghostterminal.com/crypto-market-news/security-update-2026-12-26/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -132083,6 +132138,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-26T22:18-05:00",
+    "headline": "About $604,000 in USDC linked to the Coinbase Christmas Day exploit is frozen after moving to Bybit deposit addresses",
+    "summary": "Reports say about $604,095 in USDC sent from attacker-linked addresses to Bybit deposit addresses was frozen. Coinbase still has not confirmed the total loss.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -133356,6 +133420,253 @@
   ],
   "market_significance": "Political scrutiny of World Liberty Financial.",
   "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261226_673b61",
+  "headline": "AML Crypto investigates a December 26 hack that took over $2 million across several networks",
+  "summary": "Blockchain analytics firm AML Crypto says it is investigating a Dec 26 hack that stole more than $2 million across multiple networks. Victim and method not yet detailed.",
+  "detected_at": "2026-12-26T22:18-05:00",
+  "active_since": "2026-12-26T22:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 2000000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.kucoin.com/news/insight/BTC/6b304eada0d31a00078c2c0b"
+  ],
+  "source_names": [
+   "KuCoin / Leviathan News digest"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kucoin.com/news/insight/BTC/6b304eada0d31a00078c2c0b",
+    "name": "KuCoin / Leviathan News digest",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.kucoin.com/news/insight/BTC/6b304eada0d31a00078c2c0b",
+    "name": "KuCoin / Leviathan News digest",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "KuCoin / Leviathan News digest",
+     "url": "https://www.kucoin.com/news/insight/BTC/6b304eada0d31a00078c2c0b",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Loss below the $10M threshold; details thin",
+   "hack rule: about $2M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "low",
+  "trigger": "news digest",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-26T22:18-05:00",
+    "headline": "Brale launches Nx, a post-quantum protocol for clearing stablecoins across 30 blockchains",
+    "summary": "Stablecoin issuer platform Brale launched Nx, which it describes as a post-quantum protocol for stablecoin clearing across 30 blockchains.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261226_79f185",
+  "headline": "South Korea plans to amend its foreign exchange law in the second half of 2027 to allow cross-border stablecoin payments",
+  "summary": "South Korea's 2027 economic policy direction includes amending the Foreign Exchange Transactions Act and AML rules in H2 2027 to institutionalize cross-border stablecoin transactions. It is a policy goal, not yet legislation.",
+  "detected_at": "2026-12-26T22:18-05:00",
+  "active_since": "2026-12-26T22:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "USDT",
+   "USDC"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.tradingview.com/news/binance_news:129b6d93f094b:0-south-korea-plans-stablecoin-cross-border-rules-for-second-half-of-2027-amend-foreign-exchange-and-aml-laws/",
+   "https://www.financenewsint.com/articles/south-korea-plans-2027-fx-law-change-for-cross-border-stablecoin-use"
+  ],
+  "source_names": [
+   "TradingView (Binance News)",
+   "Finance News International"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tradingview.com/news/binance_news:129b6d93f094b:0-south-korea-plans-stablecoin-cross-border-rules-for-second-half-of-2027-amend-foreign-exchange-and-aml-laws/",
+    "name": "TradingView (Binance News)",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.financenewsint.com/articles/south-korea-plans-2027-fx-law-change-for-cross-border-stablecoin-use",
+    "name": "Finance News International",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.tradingview.com/news/binance_news:129b6d93f094b:0-south-korea-plans-stablecoin-cross-border-rules-for-second-half-of-2027-amend-foreign-exchange-and-aml-laws/",
+    "name": "TradingView (Binance News)",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.financenewsint.com/articles/south-korea-plans-2027-fx-law-change-for-cross-border-stablecoin-use",
+    "name": "Finance News International",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TradingView (Binance News)",
+     "url": "https://www.tradingview.com/news/binance_news:129b6d93f094b:0-south-korea-plans-stablecoin-cross-border-rules-for-second-half-of-2027-amend-foreign-exchange-and-aml-laws/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Finance News International",
+     "url": "https://www.financenewsint.com/articles/south-korea-plans-2027-fx-law-change-for-cross-border-stablecoin-use",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Policy plan, not a decision"
+  ],
+  "market_significance": "medium-low",
+  "trigger": "news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261226_67620e",
+  "headline": "Russia's Federation Council approves prison terms of up to five years for illegal crypto mining, sending the bills for presidential signature",
+  "summary": "Russia's upper house approved criminal and administrative penalties for unregistered crypto mining on Dec 25. Criminal liability starts above 3.5 million rubles of income, with up to five years in prison; the laws take effect 10 days after signature and publication.",
+  "detected_at": "2026-12-26T22:18-05:00",
+  "active_since": "2026-12-26T22:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-25T06:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptonews.mobile/news/russia-upper-house-unregistered-mining-prison"
+  ],
+  "source_names": [
+   "CryptoNews"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptonews.mobile/news/russia-upper-house-unregistered-mining-prison",
+    "name": "CryptoNews",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptonews.mobile/news/russia-upper-house-unregistered-mining-prison",
+    "name": "CryptoNews",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CryptoNews",
+     "url": "https://cryptonews.mobile/news/russia-upper-house-unregistered-mining-prison",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Follow-through on an expected bill; regional"
+  ],
+  "market_significance": "low",
+  "trigger": "news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
