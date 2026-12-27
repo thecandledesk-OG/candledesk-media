@@ -130574,6 +130574,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-26T19:13-05:00",
+    "headline": "Quiet post-Christmas trading: bitcoin holds near $49,300, ether near $1,570, XRP near 81 cents, SOL near $60",
+    "summary": "CoinGecko data cited by CryptoTicker shows BTC down 0.2%, ETH up 0.3%, XRP down 0.3% and SOL down 1.7% over 24 hours.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -132066,6 +132075,15 @@
     "level": "IMPORTANT",
     "sources_added": 3,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-26T19:13-05:00",
+    "headline": "Onchain data puts Coinbase's Christmas Day exploit loss at about $86 million; Coinbase calls it a small amount of corporate cash",
+    "summary": "The Block's onchain analysis finds 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC. Coinbase's security chief says customer funds were not affected and the bug is patched; the company declined to confirm the figure.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [
@@ -133194,6 +133212,150 @@
   ],
   "market_significance": "Low",
   "trigger": "news search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261226_97110b",
+  "headline": "WSJ: North Korean hackers breached computers of Binance staff, including two executives, before a separate group's $6.3 billion October theft",
+  "summary": "The Wall Street Journal reports North Korean hackers compromised at least five Binance employees' computers over nearly a year, one holding keys to an institutional platform. Binance says it addressed the hacks at the time and no client funds were lost. The $6.3 billion theft happened on October 29.",
+  "detected_at": "2026-12-26T19:13-05:00",
+  "active_since": "2026-12-26T19:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BNB"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-26T14:09-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "WSJ"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "WSJ"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Investigative report on past breaches; no new loss of funds; Binance says no assets at risk."
+  ],
+  "market_significance": "Shows the scope of North Korean targeting of exchange staff.",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261226_ee0bc5",
+  "headline": "UAE-backed Aryam gives up its 49% stakes in World Liberty Financial and its proposed trust bank",
+  "summary": "A firm backed by UAE national security adviser Sheikh Tahnoon donated its 49% World Liberty Financial stake to a new trust and exited its stake in the parent of World Liberty's proposed national trust bank, per WSJ and CNBC reports.",
+  "detected_at": "2026-12-26T19:13-05:00",
+  "active_since": "2026-12-26T19:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-23T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "WSJ"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "WSJ"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Ownership change first reported Wednesday; no market-wide effect."
+  ],
+  "market_significance": "Political scrutiny of World Liberty Financial.",
+  "trigger": "The Block latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
