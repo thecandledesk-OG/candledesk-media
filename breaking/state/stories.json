@@ -129790,7 +129790,8 @@
    "https://world-today-journal.com/bitcoin-trades-near-49-000-coinbase-theft-fed-hike/",
    "https://www.archyde.com/bitcoin-traded-near-49-000-sunday/",
    "https://www.coindesk.com/prices/",
-   "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026",
+   "https://theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129824,7 +129825,8 @@
    "World Today Journal",
    "Archyde",
    "CoinDesk prices",
-   "The Company Chronicle"
+   "The Company Chronicle",
+   "The Block"
   ],
   "sources": [
    {
@@ -130049,6 +130051,13 @@
     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026",
     "name": "The Company Chronicle",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+    "name": "The Block",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -130278,15 +130287,22 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 4,
+   "independent_sources": 5,
    "has_primary": true,
    "score": 1.0,
-   "reason": "4 independent credible sources confirm it (incl. a primary source)",
+   "reason": "5 independent credible sources confirm it (incl. a primary source)",
    "sources_checked": [
     {
      "name": "CryptoTicker",
@@ -130511,6 +130527,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -130789,6 +130812,15 @@
     "at": "2026-12-27T13:18-05:00",
     "headline": "Bitcoin trades near $49,800 on a quiet holiday Sunday, up about 1% in 24 hours; ETH up about 1%, XRP flat, SOL up about half a percent",
     "summary": "Bitcoin held just under $50,000 on Sunday, Dec 27, up roughly 1% over 24 hours and about 7% on the week. Ether was near $1,590 (+1%), XRP near $0.81 (about flat) and SOL near $60 (+0.5%). US spot bitcoin ETFs netted about $7.6 million for the holiday-shortened week; Fear and Greed index remains in extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T16:18-05:00",
+    "headline": "Spot bitcoin ETFs end Christmas week with a net $7.4 million inflow after $281.7 million on Christmas Eve; Grayscale's Zcash ETF leads weekly flows with $20.5 million",
+    "summary": "The Block reports US spot bitcoin ETFs turned the holiday week positive with $281.7M of inflows on Dec 24, ending at a net $7.4M after $902.3M of outflows the week before. Spot ether ETFs took in $16.8M, XRP ETFs $4.4M, Solana ETFs saw $2.3M out, and Grayscale's ZCSH took in $20.5M. Bitcoin ETFs remain on track for their first negative year, about $7.54B out in 2026. BTC near $50,150, up about 1% in 24h.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
