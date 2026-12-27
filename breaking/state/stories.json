@@ -129789,7 +129789,8 @@
    "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/",
    "https://world-today-journal.com/bitcoin-trades-near-49-000-coinbase-theft-fed-hike/",
    "https://www.archyde.com/bitcoin-traded-near-49-000-sunday/",
-   "https://www.coindesk.com/prices/"
+   "https://www.coindesk.com/prices/",
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129822,7 +129823,8 @@
    "crypto.news",
    "World Today Journal",
    "Archyde",
-   "CoinDesk prices"
+   "CoinDesk prices",
+   "The Company Chronicle"
   ],
   "sources": [
    {
@@ -130040,6 +130042,13 @@
     "url": "https://www.coindesk.com/prices/",
     "name": "CoinDesk prices",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -130260,6 +130269,13 @@
     "url": "https://www.coindesk.com/prices/",
     "name": "CoinDesk prices",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -130488,6 +130504,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -130760,6 +130783,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T13:18-05:00",
+    "headline": "Bitcoin trades near $49,800 on a quiet holiday Sunday, up about 1% in 24 hours; ETH up about 1%, XRP flat, SOL up about half a percent",
+    "summary": "Bitcoin held just under $50,000 on Sunday, Dec 27, up roughly 1% over 24 hours and about 7% on the week. Ether was near $1,590 (+1%), XRP near $0.81 (about flat) and SOL near $60 (+0.5%). US spot bitcoin ETFs netted about $7.6 million for the holiday-shortened week; Fear and Greed index remains in extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -132382,6 +132414,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T13:18-05:00",
+    "headline": "About $604,000 in USDC tied to the Coinbase Christmas Day exploit is frozen at Bybit deposit addresses",
+    "summary": "A Dec 26 security report says about $604,095 in USDC moved from attacker-linked addresses to Bybit deposit addresses was frozen. Coinbase says only corporate funds were affected; onchain trackers cite $80-86 million in outflows.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "VERIFIED"
    }
   ],
