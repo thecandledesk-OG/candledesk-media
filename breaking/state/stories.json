@@ -129786,7 +129786,10 @@
    "https://www.kucoin.com/news/insight/ETH/6b2f8a44a0d31a00078c15c6",
    "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
    "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
-   "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
+   "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/",
+   "https://world-today-journal.com/bitcoin-trades-near-49-000-coinbase-theft-fed-hike/",
+   "https://www.archyde.com/bitcoin-traded-near-49-000-sunday/",
+   "https://www.coindesk.com/prices/"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129816,7 +129819,10 @@
    "KuCoin news roundup",
    "Altcoin Buzz",
    "Yahoo Finance (Motley Fool)",
-   "crypto.news"
+   "crypto.news",
+   "World Today Journal",
+   "Archyde",
+   "CoinDesk prices"
   ],
   "sources": [
    {
@@ -130013,6 +130019,27 @@
     "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/",
     "name": "crypto.news",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://world-today-journal.com/bitcoin-trades-near-49-000-coinbase-theft-fed-hike/",
+    "name": "World Today Journal",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.archyde.com/bitcoin-traded-near-49-000-sunday/",
+    "name": "Archyde",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/prices/",
+    "name": "CoinDesk prices",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -130212,6 +130239,27 @@
     "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/",
     "name": "crypto.news",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://world-today-journal.com/bitcoin-trades-near-49-000-coinbase-theft-fed-hike/",
+    "name": "World Today Journal",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.archyde.com/bitcoin-traded-near-49-000-sunday/",
+    "name": "Archyde",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/prices/",
+    "name": "CoinDesk prices",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -130419,6 +130467,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "World Today Journal",
+     "url": "https://world-today-journal.com/bitcoin-trades-near-49-000-coinbase-theft-fed-hike/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Archyde",
+     "url": "https://www.archyde.com/bitcoin-traded-near-49-000-sunday/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk prices",
+     "url": "https://www.coindesk.com/prices/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -130646,6 +130715,51 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T10:24-05:00",
+    "headline": "Crypto Fear and Greed index hits 13, extreme fear",
+    "summary": "Here's what moved the chain today. Fear and Greed just hit thirteen. Extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T10:24-05:00",
+    "headline": "Bitcoin near $50,000 as spot bitcoin ETFs take in $282 million",
+    "summary": "Green candles only! Bitcoin's near fifty grand, and ETFs grabbed two hundred eighty-two million!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T10:24-05:00",
+    "headline": "Markets price a January Fed hike; bitcoin down 44% in 2026",
+    "summary": "Check the yields first. Markets price a January Fed hike. Bitcoin's down forty-four percent.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T10:24-05:00",
+    "headline": "AI payments token Pieverse jumps about 10% while the market stays fearful",
+    "summary": "And AI payments token Pieverse jumped about ten percent while the market stays fearful.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T10:24-05:00",
+    "headline": "Bitcoin trades near $49,000 on a quiet Sunday; ETH up about 1%, XRP and SOL slightly lower, Fear and Greed at 15",
+    "summary": "BTC up about 0.4% near $49,200 after a Saturday low near $48,600; ETH up about 1% near $1,578; XRP and SOL down about 0.3%. Over $100M in futures liquidations Saturday, mostly longs. Fear & Greed index 15 (extreme fear). BTC down 17% in December and 44% for 2026.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -131921,7 +132035,8 @@
    "https://shattered.io/coinbase-deposit-bug-christmas-corporate-cash-80-86m-unconfirmed-dec-26/",
    "https://www.ghostterminal.com/crypto-market-news/security-update-2026-12-26/",
    "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
-   "https://www.theblock.co/latest-crypto-news"
+   "https://www.theblock.co/latest-crypto-news",
+   "https://thecryptobasic.com/2026/12/26/tcb-daily-edition-what-happened-in-crypto-on-december-26-2026/"
   ],
   "source_names": [
    "CoinDesk",
@@ -131934,7 +132049,8 @@
    "Shattered",
    "GhostTerminal",
    "Business Standard (Bloomberg)",
-   "The Block"
+   "The Block",
+   "The Crypto Basic"
   ],
   "sources": [
    {
@@ -132012,6 +132128,13 @@
     "url": "https://www.theblock.co/latest-crypto-news",
     "name": "The Block",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/26/tcb-daily-edition-what-happened-in-crypto-on-december-26-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -132092,6 +132215,13 @@
     "url": "https://www.theblock.co/latest-crypto-news",
     "name": "The Block",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/26/tcb-daily-edition-what-happened-in-crypto-on-december-26-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -132180,6 +132310,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/26/tcb-daily-edition-what-happened-in-crypto-on-december-26-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -132236,6 +132373,15 @@
     "new_development": false,
     "level": "IMPORTANT",
     "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T10:24-05:00",
+    "headline": "Security firm says Bybit froze about 604,000 USDC tied to the Coinbase exploit",
+    "summary": "Salus' Darcy Niu says his team worked with Bybit to freeze about 604,095 USDC linked to the Christmas Day Coinbase exploit; Bybit has not confirmed.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -133296,9 +133442,19 @@
   "market_significance": "medium",
   "trigger": "KuCoin roundup, then Cointelegraph",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-27T10:24-05:00",
+    "headline": "Breached Lido operator Launchnodes exits about 185,000 staked ETH",
+    "summary": "Psst... a breached Lido operator is exiting about one hundred eighty-five thousand staked Ether.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -133756,6 +133912,217 @@
   ],
   "market_significance": "low",
   "trigger": "news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261227_d60efa",
+  "headline": "Wallets linked to Multicoin's Kyle Samani send about 451,000 SOL to FalconX over two days",
+  "summary": "Onchain Lens reports Samani-linked wallets sent 180,509 SOL (~$10.9M) to FalconX, 451,060 SOL (~$27.4M) over two days; transfers do not confirm sales. Same Samani-linked address has moved about 1.46M SOL to FalconX and Wintermute since Nov 28 (Crypto Briefing).",
+  "detected_at": "2026-12-27T10:24-05:00",
+  "active_since": "2026-12-27T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "SOL"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cryptobriefing.com/kyle-samani-wallet-300k-sol-falconx/"
+  ],
+  "source_names": [
+   "Crypto Briefing"
+  ],
+  "sources": [
+   {
+    "url": "https://cryptobriefing.com/kyle-samani-wallet-300k-sol-falconx/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cryptobriefing.com/kyle-samani-wallet-300k-sol-falconx/",
+    "name": "Crypto Briefing",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/kyle-samani-wallet-300k-sol-falconx/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Onchain whale transfer, no confirmed sale"
+  ],
+  "market_significance": "low",
+  "trigger": "news roundup",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261227_bce297",
+  "headline": "Whale has swapped about 5,800 BTC for about 186,000 ETH since late November, staking most of it",
+  "summary": "Lookonchain: an unidentified whale swapped 5,105 BTC for 164,145 ETH since Nov 24 plus 697 BTC for 21,787 ETH since Thursday; about 74% of the ETH staked.",
+  "detected_at": "2026-12-27T10:24-05:00",
+  "active_since": "2026-12-27T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.kucoin.com/news/flash/whale-converts-4-408-btc-to-142-358-eth-in-december"
+  ],
+  "source_names": [
+   "KuCoin News (Lookonchain)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kucoin.com/news/flash/whale-converts-4-408-btc-to-142-358-eth-in-december",
+    "name": "KuCoin News (Lookonchain)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.kucoin.com/news/flash/whale-converts-4-408-btc-to-142-358-eth-in-december",
+    "name": "KuCoin News (Lookonchain)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "KuCoin News (Lookonchain)",
+     "url": "https://www.kucoin.com/news/flash/whale-converts-4-408-btc-to-142-358-eth-in-december",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Onchain whale rotation, single analytics source"
+  ],
+  "market_significance": "low",
+  "trigger": "news roundup",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261227_ff0d4b",
+  "headline": "Cointelegraph review finds errors in about 10% of sampled EU MiCA register white paper entries",
+  "summary": "100 of 1,051 reviewed white paper entries had errors (85 missing or inaccessible, 15 pointing to unrelated documents); ESMA expects an upgraded registry around mid-2027.",
+  "detected_at": "2026-12-27T10:24-05:00",
+  "active_since": "2026-12-27T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
+  ],
+  "source_names": [
+   "Cointelegraph"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Media review, no regulatory action"
+  ],
+  "market_significance": "low",
+  "trigger": "news roundup",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
