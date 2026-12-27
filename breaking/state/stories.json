@@ -129785,7 +129785,8 @@
    "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
    "https://www.kucoin.com/news/insight/ETH/6b2f8a44a0d31a00078c15c6",
    "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k",
-   "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html"
+   "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
+   "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129814,7 +129815,8 @@
    "CoinDesk",
    "KuCoin news roundup",
    "Altcoin Buzz",
-   "Yahoo Finance (Motley Fool)"
+   "Yahoo Finance (Motley Fool)",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -130004,6 +130006,13 @@
     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
     "name": "Yahoo Finance (Motley Fool)",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/",
+    "name": "crypto.news",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -130196,6 +130205,13 @@
     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
     "name": "Yahoo Finance (Motley Fool)",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/",
+    "name": "crypto.news",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -130396,6 +130412,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -130611,6 +130634,15 @@
     "at": "2026-12-26T22:18-05:00",
     "headline": "Bitcoin holds near $49,400 on a quiet Boxing Day after briefly topping $50,000; ETH, XRP and SOL move less than 2%",
     "summary": "Bitcoin is down about 1% over 24 hours near $49,400 after briefly rising above $50,000 around Christmas. Ether near $1,576 (-0.8%), XRP near $0.81 (-0.9%), Solana near $60 (-2%). Fear and Greed index at 15, extreme fear. Spot ETF flows resume reporting Monday.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T07:18-05:00",
+    "headline": "Bitcoin climbs back toward $50,000, up about 1% on the day and roughly 7% on the week; ETH, XRP and SOL edge higher",
+    "summary": "Bitcoin traded near $49,700 on Sunday morning, up about 1.2% in 24 hours after slipping below $49,000 on Saturday. ETH rose about 1.3% to near $1,591, XRP about 0.3% to $0.805 and SOL about 0.5% to $60.30. The Fear and Greed Index sits at 13, extreme fear.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -131887,7 +131919,9 @@
    "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
    "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit/",
    "https://shattered.io/coinbase-deposit-bug-christmas-corporate-cash-80-86m-unconfirmed-dec-26/",
-   "https://www.ghostterminal.com/crypto-market-news/security-update-2026-12-26/"
+   "https://www.ghostterminal.com/crypto-market-news/security-update-2026-12-26/",
+   "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
+   "https://www.theblock.co/latest-crypto-news"
   ],
   "source_names": [
    "CoinDesk",
@@ -131898,7 +131932,9 @@
    "The Block",
    "CoinGape",
    "Shattered",
-   "GhostTerminal"
+   "GhostTerminal",
+   "Business Standard (Bloomberg)",
+   "The Block"
   ],
   "sources": [
    {
@@ -131962,6 +131998,21 @@
     "name": "GhostTerminal",
     "kind": "other",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
+    "name": "Business Standard (Bloomberg)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://www.theblock.co/latest-crypto-news",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -132027,6 +132078,21 @@
     "name": "GhostTerminal",
     "kind": "other",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
+    "name": "Business Standard (Bloomberg)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Bloomberg"
+   },
+   {
+    "url": "https://www.theblock.co/latest-crypto-news",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -132100,6 +132166,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Business Standard (Bloomberg)",
+     "url": "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/latest-crypto-news",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -132147,6 +132227,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T07:18-05:00",
+    "headline": "Coinbase security chief says a fixed deposit-processing bug let attackers take a small amount of corporate cash; onchain data puts it near $86 million",
+    "summary": "Bloomberg reports Coinbase chief security officer Jeff Lunglhofer said the Christmas Day hack came from a deposit-processing bug that has been fixed, and that Coinbase is pursuing those responsible. Coinbase declined to confirm an amount; The Block counts $81.4 million USDC plus $5 million cbBTC. No customer funds were affected.",
+    "new_development": false,
+    "level": "IMPORTANT",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
