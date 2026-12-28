@@ -134636,13 +134636,17 @@
    "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
    "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916",
    "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-   "https://cryptodaily.co.uk/2026/12/why-is-btc-down-today-us-strikes-on-cuba-and-china-chip-curbs-hit-bitcoin"
+   "https://cryptodaily.co.uk/2026/12/why-is-btc-down-today-us-strikes-on-cuba-and-china-chip-curbs-hit-bitcoin",
+   "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+   "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/"
   ],
   "source_names": [
    "CoinDesk",
    "AP via ABC News",
    "Al Jazeera",
-   "CryptoDaily"
+   "CryptoDaily",
+   "Bitcoin Magazine",
+   "The Crypto Basic"
   ],
   "sources": [
    {
@@ -134671,6 +134675,20 @@
     "url": "https://cryptodaily.co.uk/2026/12/why-is-btc-down-today-us-strikes-on-cuba-and-china-chip-curbs-hit-bitcoin",
     "name": "CryptoDaily",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
+    "name": "The Crypto Basic",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -134702,6 +134720,20 @@
     "url": "https://cryptodaily.co.uk/2026/12/why-is-btc-down-today-us-strikes-on-cuba-and-china-chip-curbs-hit-bitcoin",
     "name": "CryptoDaily",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+    "name": "Bitcoin Magazine",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
+    "name": "The Crypto Basic",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -134741,6 +134773,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -134760,6 +134806,24 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 3,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-28T16:18-05:00",
+    "headline": "US strike on Cuba adds to risk-off mood; bitcoin dips to about $47,650 before recovering near $48,600",
+    "summary": "Bitcoin fell to a low of about $47,646 early Monday after Trump said the US had carried out a strike on Cuba, on top of the China chip-curb bill news. It later recovered to about $48,600, down roughly 1.3% on the day. Ether fell about 2% to around $1,546 and XRP about 3.6% to around $0.76. Coinbase and Strategy shares fell more than 4% premarket.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-28T16:18-05:00",
+    "headline": "XRP deposits to Binance outpace withdrawals by the widest gap this year, while Coinbase shows the reverse",
+    "summary": "Over the seven days to December 27, XRP deposits on Binance exceeded withdrawals by the widest margin of 2026, according to a Crypto Basic roundup; Coinbase showed net withdrawals. XRP was down about 3.6% on the day near $0.76.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
