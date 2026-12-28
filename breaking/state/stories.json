@@ -134383,5 +134383,261 @@
   ],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20261228_139679",
+  "headline": "Mt. Gox wallets move 34,358 bitcoin, about $1.66 billion, to new addresses after six months of inactivity",
+  "summary": "Late Sunday (from about 11:27 PM ET) wallets linked to the defunct Mt. Gox exchange sent about 34,358 BTC in two transfers (about 24,052 BTC and 10,306 BTC) to new, unlabeled addresses, per Arkham data. Some coins were forwarded again to fresh wallets. It is the first movement since June 2. The trustee has not commented; the repayment deadline is October 31, 2027. Unknown whether this is internal or tied to repayments/exchanges.",
+  "detected_at": "2026-12-28T07:18-05:00",
+  "active_since": "2026-12-28T07:18-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.85,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-27T23:27-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+   "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+   "https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/",
+   "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+   "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
+  ],
+  "source_names": [
+   "The Block",
+   "CoinDesk",
+   "Finbold",
+   "CoinDesk",
+   "UkrMedia News"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/",
+    "name": "Finbold",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
+    "name": "UkrMedia News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/",
+    "name": "Finbold",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
+    "name": "UkrMedia News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Finbold",
+     "url": "https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "UkrMedia News",
+     "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: One of the largest Mt. Gox movements of the year (~$1.66B, roughly the estate's remaining holdings), confirmed by The Block and CoinDesk citing Arkham onchain data. Historically traders watch Mt. Gox moves for potential selling supply."
+  ],
+  "market_significance": "Large known overhang of BTC moved; possible precursor to creditor distributions via exchanges.",
+  "trigger": "Arkham onchain data reported by The Block and CoinDesk",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-28T07:18-05:00",
+    "headline": "Bitcoin falls about 3% to under $48,000 and gold drops after the US strikes a military site in Havana; ether and XRP lose 4% to 5%",
+    "summary": "Trump said on Truth Social that US forces struck a military facility and naval shipyard in Havana. Bitcoin fell to about $47,700, down about 3% on the day; ETH about $1,530 (-4%), XRP about $0.76 (-5%), SOL about $58.50 (-3%). Gold fell about 1%; S&P 500 and Nasdaq futures slipped.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-28T07:18-05:00",
+    "headline": "Bitcoin falls about 3% to under $48,000 and gold drops after the US strikes a military site in Havana; ether and XRP lose 4% to 5%",
+    "summary": "Trump said on Truth Social that US forces struck a military facility and naval shipyard in Havana. Bitcoin fell to about $47,700, down about 3% on the day; ETH about $1,530 (-4%), XRP about $0.76 (-5%), SOL about $58.50 (-3%). Gold fell about 1%; S&P 500 and Nasdaq futures slipped.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   }
+  ],
+  "posts": [
+   "6b3254a62947d604205cfc85",
+   "6b3254a768f15583ca2b15c2",
+   "6b3254a708cb2b40c10ffc8d"
+  ],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261228_8552f8",
+  "headline": "Trump lets the China AI chip-curb bill become law without his signature; bitcoin slips under $48,500",
+  "summary": "Trump said he would let the Export Controls Modernization Act take effect without signing it, calling it hostile and insulting to China. Bitcoin dipped about 2% in Asian hours; XRP was the weakest major. The law could affect bitcoin miners renting chip capacity to overseas AI customers.",
+  "detected_at": "2026-12-28T07:18-05:00",
+  "active_since": "2026-12-28T07:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "XRP"
+  ],
+  "event_type": "macro",
+  "event_time": "2026-12-27T22:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Macro/policy backdrop for miners; small price move."
+  ],
+  "market_significance": "Affects miners pivoting to AI compute.",
+  "trigger": "CoinDesk report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]

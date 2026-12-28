@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261228_139679",
+ "date_label": "DEC 28",
+ "headline": "Mt. Gox wallets move about $1.66 billion in bitcoin",
+ "sources": [
+  {
+   "name": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+  },
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "Mount Gocks just moved about one point six six billion dollars in bitcoin, its first move in six months. Here's what changed.",
+   "chunks": [
+    "Mt. Gox *moves BTC*",
+    "About *$1.66B* moved",
+    "First in six months"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "Late Sunday, wallets tied to the old Mount Gocks exchange sent about thirty four thousand bitcoin to new addresses, according to Arkham data.",
+   "chunks": [
+    "*34,358 BTC*",
+    "Two transfers",
+    "To *new wallets*"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "The Block \u00b7 CoinDesk"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. These coins are owed to creditors from the twenty fourteen collapse. Past transfers were often internal, with no selling right away.",
+   "chunks": [
+    "Owed to *creditors*",
+    "Often *internal*",
+    "No sale confirmed"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. The trustee hasn't said why the coins moved. If they reach exchanges, some creditors could sell, and bitcoin is already down about three percent today.",
+   "chunks": [
+    "*No explanation* yet",
+    "Exchanges next?",
+    "BTC down *~3%*"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch for a trustee statement, whether these coins land on exchanges, and the October twenty twenty seven repayment deadline.",
+   "chunks": [
+    "Trustee *statement*",
+    "Exchange deposits?",
+    "Deadline *Oct 2027*"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}
