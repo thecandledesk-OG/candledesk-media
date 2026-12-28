@@ -129791,7 +129791,10 @@
    "https://www.archyde.com/bitcoin-traded-near-49-000-sunday/",
    "https://www.coindesk.com/prices/",
    "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026",
-   "https://theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+   "https://theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "https://www.coindesk.com/price/bitcoin",
+   "https://www.tokenpost.com/news/investing/82761",
+   "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
   ],
   "source_names": [
    "CryptoTicker",
@@ -129826,7 +129829,10 @@
    "Archyde",
    "CoinDesk prices",
    "The Company Chronicle",
-   "The Block"
+   "The Block",
+   "CoinDesk",
+   "TokenPost",
+   "Yahoo Finance (Motley Fool)"
   ],
   "sources": [
    {
@@ -130060,6 +130066,27 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/82761",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html",
+    "name": "Yahoo Finance (Motley Fool)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -130294,6 +130321,27 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/investing/82761",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html",
+    "name": "Yahoo Finance (Motley Fool)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
@@ -130534,6 +130582,27 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/price/bitcoin",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/82761",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Yahoo Finance (Motley Fool)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
     }
    ]
   },
@@ -130824,6 +130893,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-27T22:18-05:00",
+    "headline": "Bitcoin slips back below $50,000 to about $48,500 in thin holiday trading",
+    "summary": "Bitcoin gave back its Christmas move above $50,000 and traded near $48,500 late Sunday, down about 1.6% on the day. Ether, XRP and Solana moved less than 1% earlier in the day. Holiday volume is thin.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
     "verification": "VERIFIED"
    }
   ],
