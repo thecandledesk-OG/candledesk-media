@@ -134633,16 +134633,44 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+   "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+   "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916",
+   "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+   "https://cryptodaily.co.uk/2026/12/why-is-btc-down-today-us-strikes-on-cuba-and-china-chip-curbs-hit-bitcoin"
   ],
   "source_names": [
-   "CoinDesk"
+   "CoinDesk",
+   "AP via ABC News",
+   "Al Jazeera",
+   "CryptoDaily"
   ],
   "sources": [
    {
     "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
     "name": "CoinDesk",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916",
+    "name": "AP via ABC News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "AP"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+    "name": "Al Jazeera",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptodaily.co.uk/2026/12/why-is-btc-down-today-us-strikes-on-cuba-and-china-chip-curbs-hit-bitcoin",
+    "name": "CryptoDaily",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -134652,6 +134680,28 @@
     "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
     "name": "CoinDesk",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916",
+    "name": "AP via ABC News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "AP"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+    "name": "Al Jazeera",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptodaily.co.uk/2026/12/why-is-btc-down-today-us-strikes-on-cuba-and-china-chip-curbs-hit-bitcoin",
+    "name": "CryptoDaily",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -134670,6 +134720,27 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "AP via ABC News",
+     "url": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoDaily",
+     "url": "https://cryptodaily.co.uk/2026/12/why-is-btc-down-today-us-strikes-on-cuba-and-china-chip-curbs-hit-bitcoin",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -134681,7 +134752,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-28T13:14-05:00",
+    "headline": "US launches strikes on Cuba; bitcoin falls below $48,500 and crypto liquidations jump",
+    "summary": "President Trump said early Monday that US precision strikes destroyed a military facility and naval shipyard at the Port of Havana. Bitcoin slid about 2 to 3 percent to near $48,400, ether about 2 to 4 percent, as long liquidations rose.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -135031,6 +135112,217 @@
   ],
   "market_significance": "Another holiday-period approval exploit",
   "trigger": "crypto.news report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261228_f9fb03",
+  "headline": "Strategy skips bitcoin buys for a week and spends $243 million buying back STRC preferred stock; Strive adds 94 BTC",
+  "summary": "Strategy's 8-K shows it raised $300 million from common stock Dec 21-27, used $242.6 million to repurchase STRC preferred shares and bought no bitcoin, holding 855,000 BTC. Strive bought 94 BTC to reach 44,444.",
+  "detected_at": "2026-12-28T13:14-05:00",
+  "active_since": "2026-12-28T13:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Weekly treasury update, no purchase"
+  ],
+  "market_significance": "Largest corporate BTC holder pausing purchases",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261228_36982f",
+  "headline": "Bitmine's ether holdings reach 6.117 million ETH, about 5% of supply, as it buys back $27 million of stock",
+  "summary": "Bitmine says it holds 6,117,059 ETH, 5.2 million of it staked, and repurchased about 2 million shares at an average of $13.48 last week.",
+  "detected_at": "2026-12-28T13:14-05:00",
+  "active_since": "2026-12-28T13:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.9,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "institutional",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html"
+  ],
+  "source_names": [
+   "Bitmine press release (PR Newswire)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html",
+    "name": "Bitmine press release (PR Newswire)",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html",
+    "name": "Bitmine press release (PR Newswire)",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": true,
+   "score": 0.6,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Bitmine press release (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (claimed official source; domain not on the known list)"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine weekly holdings update"
+  ],
+  "market_significance": "Largest corporate ETH holder",
+  "trigger": "news search",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261228_8545a5",
+  "headline": "Smaller Dec 28 updates: Vietnam's first licensed crypto exchange, GOPAX partly reopens, Ethena adds USAT backing, Turbos Finance shuts down",
+  "summary": "SCEX received Vietnam's first crypto exchange license on Dec 24 under a five-year pilot; domestic investors have six months to move to licensed venues. GOPAX restored deposits and withdrawals for 56 coins and reopened buy orders for eight KRW-market assets after a suspension that began Nov 6 over a hacking threat. Tether's US-regulated USAT stablecoin can now mint, redeem and back USDe; a risk review recommended a $100 million cap for the first month. Turbos Finance, a Sui-based exchange with about $11 billion in lifetime volume, is closing and asks users to withdraw by Feb 26, 2027.",
+  "detected_at": "2026-12-28T13:14-05:00",
+  "active_since": "2026-12-28T13:14-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER",
+   "USDT"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/"
+  ],
+  "source_names": [
+   "The Crypto Basic"
+  ],
+  "sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Four minor items from one roundup, kept together as one lead"
+  ],
+  "market_significance": "Minor regional and DeFi updates",
+  "trigger": "news roundup",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
