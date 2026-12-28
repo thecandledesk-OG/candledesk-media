@@ -134368,7 +134368,7 @@
   "market_significance": "Shows miner stress after a weak year; good context for the daily show.",
   "trigger": "The Block latest news",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -134378,6 +134378,33 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-28T10:12-05:00",
+    "headline": "Bitcoin mining difficulty drops about 6% in the Dec 27 adjustment",
+    "summary": "Green candles only! Mining difficulty just dropped six percent. Miners get a breather!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-28T10:12-05:00",
+    "headline": "Bitcoin mining difficulty down 14.6% in 2026, its first down year ever",
+    "summary": "Check the yields first. Miners are quitting. Difficulty's down nearly fifteen percent this year.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-28T10:12-05:00",
+    "headline": "Bitcoin miners sold 17,021 BTC from Dec 1 to 22, the most since 2018",
+    "summary": "Psst... miners sold about seventeen thousand Bitcoin this month. Most since twenty eighteen.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -134560,6 +134587,24 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-28T10:12-05:00",
+    "headline": "Bitcoin slides about 2.35% to around $48,000",
+    "summary": "Here's what moved the chain today. Bitcoin slid two percent to forty-eight thousand.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-28T10:23-05:00",
+    "headline": "Crypto market dips: bitcoin down about 2.4% near $48,100, ether down about 2.7%, XRP and SOL lower",
+    "summary": "Holiday-thin trading: BTC about $48,094 (-2.35%), ETH about $1,534 (-2.73%), SOL about $59 (-1.47%), XRP about $0.78.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [
@@ -134633,6 +134678,359 @@
   ],
   "market_significance": "Affects miners pivoting to AI compute.",
   "trigger": "CoinDesk report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261228_b6f185",
+  "headline": "Crypto's worst Christmas for hacks: at least 13 projects hit",
+  "summary": "And crypto just had its worst Christmas for hacks, with at least thirteen projects hit.",
+  "detected_at": "2026-12-28T10:12-05:00",
+  "active_since": "2026-12-28T10:12-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://shattered.io/crypto-christmas-hacks-13-projects-8-million-losses-defillama-record-dec-28/"
+  ],
+  "source_names": [
+   "Shattered"
+  ],
+  "sources": [
+   {
+    "url": "https://shattered.io/crypto-christmas-hacks-13-projects-8-million-losses-defillama-record-dec-28/",
+    "name": "Shattered",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://shattered.io/crypto-christmas-hacks-13-projects-8-million-losses-defillama-record-dec-28/",
+    "name": "Shattered",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Shattered",
+     "url": "https://shattered.io/crypto-christmas-hacks-13-projects-8-million-losses-defillama-record-dec-28/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: "
+  ],
+  "market_significance": "",
+  "trigger": "",
+  "content_created": false,
+  "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261228_6f19a5",
+  "headline": "Nomura agrees to sell its crypto unit Laser Digital to UK broker Marex",
+  "summary": "Japanese bank Nomura Holdings agreed to sell its entire stake in Switzerland-based crypto subsidiary Laser Digital to UK broker Marex. Terms were not disclosed; the deal is expected to close in the first half of 2027, subject to regulatory approval. Nikkei reported the unit had become unprofitable; Nomura says digital assets remain a core business and it will keep working with Laser Digital and Marex.",
+  "detected_at": "2026-12-28T10:23-05:00",
+  "active_since": "2026-12-28T10:23-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.8,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-28T04:45-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+   "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+   "https://www.nomuraholdings.com/en/news/nr/nhi20261228.html"
+  ],
+  "source_names": [
+   "The Block",
+   "Cointelegraph",
+   "Nomura Holdings"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.nomuraholdings.com/en/news/nr/nhi20261228.html",
+    "name": "Nomura Holdings",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.nomuraholdings.com/en/news/nr/nhi20261228.html",
+    "name": "Nomura Holdings",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Nomura Holdings",
+     "url": "https://www.nomuraholdings.com/en/news/nr/nhi20261228.html",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: A major global bank is selling its dedicated crypto arm after losses, confirmed by Nomura's announcement as reported by two credible outlets."
+  ],
+  "market_significance": "Signals how the 2026 bear market is squeezing institutional crypto businesses; Marex expands crypto prime services.",
+  "trigger": "The Block and Cointelegraph reports citing Nomura's Dec 28 announcement",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b32803461da62bb5d11d760",
+   "6b32803cbea3262700e52fdc",
+   "6b32803c61da62bb5d11d9d6"
+  ],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261228_805e0d",
+  "headline": "South Korea unveils post-quantum cryptography plans for financial and crypto firms; exchanges to weigh quantum risk in listings from second half of 2027",
+  "summary": "South Korea's FSC plans a public-private body in January 2027 and an industry roadmap; crypto service providers start migrating in Q4 2027 and exchanges must factor post-quantum risk into listing reviews from H2 2027.",
+  "detected_at": "2026-12-28T10:23-05:00",
+  "active_since": "2026-12-28T10:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-28T04:51-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Long-dated policy plan"
+  ],
+  "market_significance": "Early quantum-security rules for exchanges",
+  "trigger": "The Block report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261228_ee8aaf",
+  "headline": "Velo Protocol reports unauthorized transfers of about 220 million VELO from 733 wallets through old smart-contract approvals",
+  "summary": "Velo says holders reported unexpected transfers on Dec 27 linked to existing, some unlimited, approvals for a Velo Finance contract; figures are preliminary and no USD loss was given. Users told to revoke approvals.",
+  "detected_at": "2026-12-28T10:23-05:00",
+  "active_since": "2026-12-28T10:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-27T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/velo-unauthorized-transfers-220-million-tokens/",
+   "https://x.com/veloprotocol/status/2137503829646008428"
+  ],
+  "source_names": [
+   "crypto.news",
+   "Velo on X"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/velo-unauthorized-transfers-220-million-tokens/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/veloprotocol/status/2137503829646008428",
+    "name": "Velo on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/velo-unauthorized-transfers-220-million-tokens/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/veloprotocol/status/2137503829646008428",
+    "name": "Velo on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/velo-unauthorized-transfers-220-million-tokens/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Velo on X",
+     "url": "https://x.com/veloprotocol/status/2137503829646008428",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small-cap token incident, about 1.25% of supply, no USD loss stated"
+  ],
+  "market_significance": "Another holiday-period approval exploit",
+  "trigger": "crypto.news report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],

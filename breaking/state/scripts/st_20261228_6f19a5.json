@@ -1,0 +1,31 @@
+{
+ "story_id": "st_20261228_6f19a5",
+ "date_label": "DEC 28",
+ "headline": "Nomura agrees to sell its crypto unit Laser Digital",
+ "sources": [
+  {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905"},
+  {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027"}
+ ],
+ "scenes": [
+  {"beat": "hook", "who": "ledger",
+   "vo": "One of Japan's biggest banks is selling its crypto arm. Here's what changed.",
+   "chunks": ["Nomura *sells*", "its *crypto arm*", "Here's what changed"]},
+  {"beat": "what_happened", "who": "ledger",
+   "vo": "Nomura agreed to sell its entire stake in Laser Digital, its Swiss crypto unit, to UK broker Marex. No price was disclosed. The deal should close in the first half of twenty twenty seven.",
+   "chunks": ["Laser Digital", "to *Marex*", "Closing *2027*"],
+   "stat": {"label": "Sources", "text": "The Block · Cointelegraph"}},
+  {"beat": "why_it_matters", "who": "bruno",
+   "vo": "Here's why traders are watching it. Marex says the deal grows its crypto prime services, and Nomura says digital assets remain one of its core businesses.",
+   "chunks": ["Marex *expands*", "Prime services", "Still a *core business*"]},
+  {"beat": "why_it_matters", "who": "ursa",
+   "vo": "The catch. Nikkei reported the unit had become unprofitable, squeezed by capital rules and wild crypto swings. That's a big bank stepping back in a bear market.",
+   "chunks": ["*Unprofitable*", "Capital rules bite", "A bank *steps back*"]},
+  {"beat": "watch_next", "who": "moby",
+   "vo": "Here's what happens next. Watch for regulator approval, what Marex does with Laser's clients, and whether other banks rethink their crypto units.",
+   "chunks": ["Regulator *approval*", "Laser's clients", "Other *banks* next?"]},
+  {"beat": "cta", "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"}
+ ]
+}
