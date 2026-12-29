@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261229_9b1d5e",
+ "date_label": "DEC 29",
+ "headline": "Judge halts stock perps at Coinbase and Kalshi",
+ "sources": [
+  {
+   "name": "Decrypt",
+   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "A federal judge just froze one of crypto's newest products in America. Here's what changed.",
+   "chunks": [
+    "Stock perps *frozen*",
+    "By a *federal judge*",
+    "Here's what changed"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "A New York judge paused the CFTC's approval of single stock perpetuals, leveraged bets on stocks that never expire, at Coinbase, Kalshi and Bitnomial. The CFTC has seven days to comply.",
+   "chunks": [
+    "CFTC approval *paused*",
+    "Coinbase · Kalshi",
+    "*Seven days* to comply"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "Decrypt · Yahoo Finance"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. The judge said these are likely security based swaps, which belong to the SEC, not the CFTC. She also flagged leverage risk for retail traders.",
+   "chunks": [
+    "Likely *SEC turf*",
+    "Not the CFTC",
+    "*Leverage* risk"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. The order skips Kalshi's bitcoin perpetual, and it's a pause, not a final ruling. Coinbase stock fell about three percent.",
+   "chunks": [
+    "Bitcoin perp *untouched*",
+    "A pause, *not final*",
+    "Coinbase *down 3%*"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch the January fifth compliance deadline, what happens to open positions, and whether the CFTC appeals.",
+   "chunks": [
+    "*Jan 5* deadline",
+    "Open positions",
+    "A CFTC *appeal*?"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}

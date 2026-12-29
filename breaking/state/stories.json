@@ -136094,11 +136094,15 @@
   "emergency": false,
   "source_urls": [
    "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-   "https://www.blockchain.com/prices"
+   "https://www.blockchain.com/prices",
+   "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-holds-48k",
+   "https://fortune.com/article/price-of-bitcoin-12-29-2026/"
   ],
   "source_names": [
    "CoinDesk",
-   "Blockchain.com"
+   "Blockchain.com",
+   "Altcoin Buzz",
+   "Fortune"
   ],
   "sources": [
    {
@@ -136111,6 +136115,20 @@
    {
     "url": "https://www.blockchain.com/prices",
     "name": "Blockchain.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-holds-48k",
+    "name": "Altcoin Buzz",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
+    "name": "Fortune",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -136130,15 +136148,29 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-holds-48k",
+    "name": "Altcoin Buzz",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
+    "name": "Fortune",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk",
@@ -136153,6 +136185,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Altcoin Buzz",
+     "url": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-holds-48k",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -136192,6 +136238,15 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-29T16:24-05:00",
+    "headline": "Market check Dec 29 afternoon: bitcoin flat near $48,000, ether up about 1%, XRP down 1.5%, fear index at 12",
+    "summary": "Bitcoin is roughly flat on the day near $48,000 after the Cuba-strike dip; ether about $1,546 (+0.8%), SOL about $59.5 (+1.3%), XRP about $0.75 (-1.5%). Crypto Fear and Greed Index reads 12, extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -136744,6 +136799,297 @@
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_9b1d5e",
+  "headline": "Federal judge halts CFTC approvals of single-stock perpetuals on Coinbase, Kalshi and Bitnomial",
+  "summary": "Judge Lorna Schofield of the Southern District of New York stayed the CFTC's November 3 approvals of leveraged, never-expiring single-stock perpetual contracts, finding they are likely security-based swaps under SEC jurisdiction and that the CFTC changed course without explanation. The CFTC has seven days to comply (by Jan 5, 2027). The suit was brought by the Capital Markets Alliance Association (members include Citadel Securities and Cboe). The order does not cover Kalshi's bitcoin perpetual. Coinbase shares fell about 3% Tuesday afternoon.",
+  "detected_at": "2026-12-29T16:24-05:00",
+  "active_since": "2026-12-29T16:24-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.9,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-29T14:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+   "https://crypto.news/single-stock-perpetuals-cftc-approval-halted/",
+   "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+   "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf"
+  ],
+  "source_names": [
+   "Decrypt",
+   "Yahoo Finance",
+   "crypto.news",
+   "Bitcoin Magazine",
+   "Court order (CourtListener)"
+  ],
+  "sources": [
+   {
+    "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+    "name": "Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/single-stock-perpetuals-cftc-approval-halted/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+    "name": "Bitcoin Magazine",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+    "name": "Court order (CourtListener)",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+    "name": "Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/single-stock-perpetuals-cftc-approval-halted/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+    "name": "Bitcoin Magazine",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+    "name": "Court order (CourtListener)",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/single-stock-perpetuals-cftc-approval-halted/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Court order (CourtListener)",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Court ruling against a CFTC approval that suspends live products at Coinbase Derivatives, Kalshi and Bitnomial; reported by Decrypt and Yahoo Finance, court order on CourtListener."
+  ],
+  "market_significance": "Shapes the SEC vs CFTC line for perpetual products in the U.S.; open stock-perp markets at a major crypto exchange are frozen.",
+  "trigger": "SDNY preliminary injunction / stay issued Dec 29, 2026",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b342659929979eff773e9d3"
+  ],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_bb7747",
+  "headline": "21Shares to close its Solana Staking ETF (TSOL); last Cboe trading day January 28, 2027",
+  "summary": "A December 29 SEC filing says the 21Shares Solana Staking ETF will stop trading on Cboe BZX on January 28, 2027, with remaining holders paid NAV in cash as of February 4. Separately, Teucrium plans to close its bitcoin and carbon credit ETF (BTCK), last trading day January 13.",
+  "detected_at": "2026-12-29T16:24-05:00",
+  "active_since": "2026-12-29T16:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "SOL",
+   "BTC"
+  ],
+  "event_type": "etf",
+  "event_time": "2026-12-29T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://wiseek.ai/ticker/tsol/21shares-solana-staking-etf-to-close-liquidate-and-delist-from-cboe-bzx-000121390026133568/",
+   "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea0316726-8k_21shares.htm",
+   "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"
+  ],
+  "source_names": [
+   "Wiseek (filing summary)",
+   "SEC filing",
+   "The Crypto Basic"
+  ],
+  "sources": [
+   {
+    "url": "https://wiseek.ai/ticker/tsol/21shares-solana-staking-etf-to-close-liquidate-and-delist-from-cboe-bzx-000121390026133568/",
+    "name": "Wiseek (filing summary)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea0316726-8k_21shares.htm",
+    "name": "SEC filing",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://wiseek.ai/ticker/tsol/21shares-solana-staking-etf-to-close-liquidate-and-delist-from-cboe-bzx-000121390026133568/",
+    "name": "Wiseek (filing summary)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea0316726-8k_21shares.htm",
+    "name": "SEC filing",
+    "kind": "primary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Wiseek (filing summary)",
+     "url": "https://wiseek.ai/ticker/tsol/21shares-solana-staking-etf-to-close-liquidate-and-delist-from-cboe-bzx-000121390026133568/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "SEC filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea0316726-8k_21shares.htm",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small ETF closures; routine."
+  ],
+  "market_significance": "Shows thinning demand for niche crypto ETFs.",
+  "trigger": "8-K filing Dec 29",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-29T16:24-05:00",
+    "headline": "Smaller Dec 29 updates: Initia shuts its layer 1 after $6.8M in attacks, Binance limits transfers of 13 tokenized ETF products, Indian panel urges under-18 exchange ban",
+    "summary": "Initia is shutting down its layer-1 chain after about $6.8 million lost in three attacks. Binance will temporarily restrict transfers for 13 tokenized ETF products from December 30. An Indian parliamentary panel recommended barring under-18s from crypto exchange accounts. Starknet's nonbinding poll backed a bitcoin merged-mining proposal with 94% support.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
