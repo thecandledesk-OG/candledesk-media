@@ -134133,7 +134133,7 @@
   "market_significance": "low",
   "trigger": "news",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -134170,6 +134170,33 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-29T10:12-05:00",
+    "headline": "Mt. Gox wallets move 34,358 bitcoin, about $1.66 billion",
+    "summary": "Psst... Mount Gox wallets just moved thirty-four thousand bitcoin, worth one point six six billion.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-29T10:12-05:00",
+    "headline": "61 new Polymarket accounts bet on a US strike on Cuba before the announcement",
+    "summary": "And sixty-one new Polymarket accounts bet on a US strike on Cuba before the announcement.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-29T10:24-05:00",
+    "headline": "Putin signs law with up to five years in prison for illegal crypto mining",
+    "summary": "The Block reports Putin signed the bill the Federation Council approved, imposing prison terms of up to five years for illegal crypto mining.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -136010,15 +136037,24 @@
   },
   "emergency": false,
   "source_urls": [
-   "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
+   "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+   "https://www.blockchain.com/prices"
   ],
   "source_names": [
-   "CoinDesk"
+   "CoinDesk",
+   "Blockchain.com"
   ],
   "sources": [
    {
     "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
     "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.blockchain.com/prices",
+    "name": "Blockchain.com",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -136028,6 +136064,13 @@
    {
     "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
     "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.blockchain.com/prices",
+    "name": "Blockchain.com",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -136047,6 +136090,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Blockchain.com",
+     "url": "https://www.blockchain.com/prices",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -136057,9 +136107,37 @@
   "market_significance": "Market recovers after Monday's Cuba-strike dip",
   "trigger": "CoinDesk markets",
   "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-29T10:12-05:00",
+    "headline": "Bitcoin hugs $49,000, near its realized price",
+    "summary": "Here's what moved the chain today. Bitcoin hugs forty-nine thousand, right near its realized price.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-29T10:12-05:00",
+    "headline": "Ether and Solana climb nearly 2%",
+    "summary": "Green candles only! Ether and Solana climbed nearly two percent, shrugging off Cuba!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-29T10:12-05:00",
+    "headline": "US 10-year Treasury yield above 5%",
+    "summary": "Check the yields first. The ten-year Treasury yield is above five percent. Cash pays again.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -136129,6 +136207,483 @@
   ],
   "market_significance": "Continues the run of holiday-period exploits",
   "trigger": "Search result",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_40d069",
+  "headline": "Kazakhstan starts adding locally mined bitcoin to its state crypto reserve",
+  "summary": "Deputy PM Zhaslan Madiyev said the first strategic mining project has launched and part of the mined bitcoin goes into the state crypto reserve. Amount not disclosed; miners contribute 10% of net output in exchange for capped-price power contracts.",
+  "detected_at": "2026-12-29T10:24-05:00",
+  "active_since": "2026-12-29T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-29T07:58-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+   "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "Cointelegraph"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: State reserve update with no disclosed amount; incremental to a known program"
+  ],
+  "market_significance": "Sovereign accumulation of BTC via mining",
+  "trigger": "CoinDesk latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_c2e180",
+  "headline": "Brazilian exchange Brasil Bitcoin confirms an attack; security firms track about $4 million to $6.7 million in outflows across 15 chains",
+  "summary": "Scam Sniffer and SlowMist flagged outflows from Brasil Bitcoin wallets on Dec 29; Scam Sniffer estimates $6.7M across 15 blockchains. The exchange confirmed the attack to BitNoticias but has not given a loss total.",
+  "detected_at": "2026-12-29T10:24-05:00",
+  "active_since": "2026-12-29T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER",
+   "BTC",
+   "ETH"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-29T06:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 6700000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://piqmarkets.com/story/brasil-bitcoin-hit-by-suspected-6-7m-theft-across-15-blockchains",
+   "https://www.cryptopolitan.com/hack-brasil-bitcoin-after-mercado-bitcoin/"
+  ],
+  "source_names": [
+   "PiQ Markets",
+   "Cryptopolitan"
+  ],
+  "sources": [
+   {
+    "url": "https://piqmarkets.com/story/brasil-bitcoin-hit-by-suspected-6-7m-theft-across-15-blockchains",
+    "name": "PiQ Markets",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptopolitan.com/hack-brasil-bitcoin-after-mercado-bitcoin/",
+    "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://piqmarkets.com/story/brasil-bitcoin-hit-by-suspected-6-7m-theft-across-15-blockchains",
+    "name": "PiQ Markets",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptopolitan.com/hack-brasil-bitcoin-after-mercado-bitcoin/",
+    "name": "Cryptopolitan",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "PiQ Markets",
+     "url": "https://piqmarkets.com/story/brasil-bitcoin-hit-by-suspected-6-7m-theft-across-15-blockchains",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/hack-brasil-bitcoin-after-mercado-bitcoin/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Estimated loss under the $10M hack threshold",
+   "hack rule: about $7M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Second Brazilian exchange hit within weeks",
+  "trigger": "search: crypto hack exploit",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_158e25",
+  "headline": "Tether's USDT share of the crypto market extends a record streak, a bearish signal for bitcoin per CoinDesk",
+  "summary": "CoinDesk reports USDT's share of total crypto market cap is on a record streak, which analysts read as risk-off positioning.",
+  "detected_at": "2026-12-29T10:24-05:00",
+  "active_since": "2026-12-29T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "USDT",
+   "BTC"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-29T05:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Market analysis, not an event"
+  ],
+  "market_significance": "Stablecoin dominance as a sentiment gauge",
+  "trigger": "CoinDesk latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_240e50",
+  "headline": "Crypto-mining malware campaign now targets Claude Code and Cursor logins",
+  "summary": "CoinDesk reports a cryptojacking campaign that earlier abused ChatGPT is now targeting logins for AI coding tools Claude Code and Cursor.",
+  "detected_at": "2026-12-29T10:24-05:00",
+  "active_since": "2026-12-29T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-29T01:30-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Security advisory, no quantified crypto losses"
+  ],
+  "market_significance": "Developer-targeted malware",
+  "trigger": "CoinDesk latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_087187",
+  "headline": "Spot bitcoin ETFs take in $147.8 million on Dec 28, a third straight day of inflows; ether ETFs lose $9.7 million",
+  "summary": "IBIT led with $78.1M and FBTC $67.6M. Three sessions total about $449M, against $7.45B net outflows year to date. BTC +1.2%, ETH +1.0%, XRP -1.0%, SOL +1.8% over 24h.",
+  "detected_at": "2026-12-29T10:24-05:00",
+  "active_since": "2026-12-29T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL"
+  ],
+  "event_type": "etf",
+  "event_time": "2026-12-29T02:42-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 1.2
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"
+  ],
+  "source_names": [
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine flows and small price moves, well under thresholds"
+  ],
+  "market_significance": "Flows turning positive after heavy outflows",
+  "trigger": "price check",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_1991c3",
+  "headline": "Azerbaijan's draft crypto law rules out crypto assets as a means of payment and bans unlicensed providers",
+  "summary": "Azerbaijan's central bank-backed draft law on crypto-asset markets would prohibit using crypto as payment, ban unlicensed service providers and add fines.",
+  "detected_at": "2026-12-29T10:24-05:00",
+  "active_since": "2026-12-29T10:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.trend.az/azerbaijan/4255951.html"
+  ],
+  "source_names": [
+   "Trend"
+  ],
+  "sources": [
+   {
+    "url": "https://www.trend.az/azerbaijan/4255951.html",
+    "name": "Trend",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.trend.az/azerbaijan/4255951.html",
+    "name": "Trend",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Trend",
+     "url": "https://www.trend.az/azerbaijan/4255951.html",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Draft law, not yet in force"
+  ],
+  "market_significance": "New national framework",
+  "trigger": "Crypto Times roundup",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
