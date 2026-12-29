@@ -118069,10 +118069,14 @@
   },
   "emergency": false,
   "source_urls": [
-   "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821"
+   "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+   "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+   "https://x.com/initia/status/2137924680757755935"
   ],
   "source_names": [
-   "The Block"
+   "The Block",
+   "The Block",
+   "Initia on X"
   ],
   "sources": [
    {
@@ -118080,6 +118084,20 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/initia/status/2137924680757755935",
+    "name": "Initia on X",
+    "kind": "social",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -118089,6 +118107,20 @@
     "name": "The Block",
     "kind": "secondary",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/initia/status/2137924680757755935",
+    "name": "Initia on X",
+    "kind": "social",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -118106,6 +118138,20 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Initia on X",
+     "url": "https://x.com/initia/status/2137924680757755935",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
     }
    ]
   },
@@ -118118,7 +118164,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-29T13:14-05:00",
+    "headline": "Initia shuts down its layer 1 blockchain after about $6.8 million lost in three exploits and migrates INIT to Ethereum",
+    "summary": "Initia says it is sunsetting its layer 1 and six rollups and moving INIT one-to-one to an ERC-20 on Ethereum, with supply and unlock schedule unchanged. Balances were snapshotted; claims on Ethereum are targeted for later in January. The team cited the cost of securing the network after three exploits since October totaling about $6.8 million, and says it still plans to cover the $3.5 million December 16 loss pending approval.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
