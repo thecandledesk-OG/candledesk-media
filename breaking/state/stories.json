@@ -134020,12 +134020,14 @@
   "source_urls": [
    "https://cryptonews.mobile/news/russia-upper-house-unregistered-mining-prison",
    "https://panews.io/articles/01a2bf86-9e11-710f-b2c1-abc0948cd5fa",
-   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+   "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
   ],
   "source_names": [
    "CryptoNews",
    "PANews",
-   "KuCoin News"
+   "KuCoin News",
+   "The Block"
   ],
   "sources": [
    {
@@ -134047,6 +134049,13 @@
     "name": "KuCoin News",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -134070,6 +134079,13 @@
     "name": "KuCoin News",
     "kind": "other",
     "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
     "confirms": true
    }
   ],
@@ -134101,6 +134117,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
     }
    ]
   },
@@ -134138,6 +134161,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-29T07:23-05:00",
+    "headline": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+    "summary": "Russia's president signed the bills setting prison terms of up to five years for illegal crypto mining, after the Federation Council approved them last week.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -135670,6 +135702,437 @@
     "verification": "UNVERIFIED"
    }
   ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_e36395",
+  "headline": "South Korea's spy agency says North Korea stole about $6.95 billion in crypto in 2026",
+  "summary": "South Korea's National Intelligence Service said in its annual cybersecurity assessment that North Korea stole about 9.3 trillion won, roughly $6.95 billion, from overseas crypto firms in 2026, including October's Binance breach.",
+  "detected_at": "2026-12-29T07:23-05:00",
+  "active_since": "2026-12-29T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER",
+   "BNB"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-29T03:44-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/north-korea-crypto-theft-7-billion-2026-south-korea/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/north-korea-crypto-theft-7-billion-2026-south-korea/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/north-korea-crypto-theft-7-billion-2026-south-korea/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/north-korea-crypto-theft-7-billion-2026-south-korea/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Annual report tally of past hacks, no new market event"
+  ],
+  "market_significance": "Context for the year's hack totals",
+  "trigger": "crypto.news report citing NIS, Reuters and Yonhap",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_040d5e",
+  "headline": "Bitcoin developer posts draft hardware-wallet signing standard for the BIP-360 quantum upgrade",
+  "summary": "Developer Jean Pablo posted a draft on Delving Bitcoin defining how hardware wallets and multisig vaults sign BIP-360 transactions via new PSBT fields. Both BIP-360 and the wallet draft are early proposals, not live.",
+  "detected_at": "2026-12-29T07:23-05:00",
+  "active_since": "2026-12-29T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-28T23:52-05:00",
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Early-stage draft proposal, nothing activated"
+  ],
+  "market_significance": "Part of Bitcoin's quantum-defense work",
+  "trigger": "CoinDesk tech story",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_5a9a08",
+  "headline": "Artemis shuts down its crypto business after acquisition by Token Terminal",
+  "summary": "Crypto data firm Artemis is closing its crypto business following its acquisition by Token Terminal, according to The Block.",
+  "detected_at": "2026-12-29T07:23-05:00",
+  "active_since": "2026-12-29T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-29T04:17-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small industry business news"
+  ],
+  "market_significance": "Consolidation among crypto data providers",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_e16e30",
+  "headline": "South Korea plans to ease rules so financial institutions can adopt blockchain",
+  "summary": "Seoul plans to loosen restrictions to promote blockchain adoption among financial institutions, The Block reports.",
+  "detected_at": "2026-12-29T07:23-05:00",
+  "active_since": "2026-12-29T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-29T03:12-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Policy plan, no immediate market impact"
+  ],
+  "market_significance": "Adds to South Korea's year-end crypto policy moves",
+  "trigger": "The Block latest news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_b19ab2",
+  "headline": "Bitcoin rebounds about 1% to near $49,200 as Asian chip stocks rise; Zcash jumps 5%, XRP slips 2%",
+  "summary": "Bitcoin rose about 1% to just under $49,200 early Tuesday, ether and solana gained up to 2%, Zcash rose about 5% to around $828, and XRP fell more than 2%, the only major loser. Analysts say spot demand remains weak with BTC near its realized price.",
+  "detected_at": "2026-12-29T07:23-05:00",
+  "active_since": "2026-12-29T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "SOL",
+   "XRP",
+   "OTHER"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-29T00:10-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 1.0
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine moves well below thresholds",
+   "price rule: BTC moved 1.0% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Market recovers after Monday's Cuba-strike dip",
+  "trigger": "CoinDesk markets",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_aa9c2d",
+  "headline": "Swerve Finance stablecoin pool exploited for about $301,000",
+  "summary": "Swerve Finance lost about $301,200 in a stablecoin pool exploit, leaving almost nothing in the pool, according to The Crypto Basic.",
+  "detected_at": "2026-12-29T07:23-05:00",
+  "active_since": "2026-12-29T07:23-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.55,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-29T00:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 301200
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://thecryptobasic.com/2026/12/29/swerve-finance-loses-301200-in-stablecoin-pool-exploit-leaving-less-than-0-08-in-assets/"
+  ],
+  "source_names": [
+   "The Crypto Basic"
+  ],
+  "sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/29/swerve-finance-loses-301200-in-stablecoin-pool-exploit-leaving-less-than-0-08-in-assets/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://thecryptobasic.com/2026/12/29/swerve-finance-loses-301200-in-stablecoin-pool-exploit-leaving-less-than-0-08-in-assets/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/29/swerve-finance-loses-301200-in-stablecoin-pool-exploit-leaving-less-than-0-08-in-assets/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small exploit far under the $10 million threshold",
+   "hack rule: about $0M lost (thresholds $10M/$100M) -> NORMAL"
+  ],
+  "market_significance": "Continues the run of holiday-period exploits",
+  "trigger": "Search result",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
   "posts": [],
   "needs_followup": false
  }
