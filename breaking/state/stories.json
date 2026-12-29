@@ -134018,10 +134018,14 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://cryptonews.mobile/news/russia-upper-house-unregistered-mining-prison"
+   "https://cryptonews.mobile/news/russia-upper-house-unregistered-mining-prison",
+   "https://panews.io/articles/01a2bf86-9e11-710f-b2c1-abc0948cd5fa",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
   ],
   "source_names": [
-   "CryptoNews"
+   "CryptoNews",
+   "PANews",
+   "KuCoin News"
   ],
   "sources": [
    {
@@ -134029,6 +134033,20 @@
     "name": "CryptoNews",
     "kind": "other",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a2bf86-9e11-710f-b2c1-abc0948cd5fa",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -134038,6 +134056,20 @@
     "name": "CryptoNews",
     "kind": "other",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a2bf86-9e11-710f-b2c1-abc0948cd5fa",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -134055,6 +134087,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "PANews",
+     "url": "https://panews.io/articles/01a2bf86-9e11-710f-b2c1-abc0948cd5fa",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -134066,7 +134112,35 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-28T22:19-05:00",
+    "headline": "Putin signs Russia's illegal crypto mining law, with prison terms up to five years; it takes effect January 8, 2027",
+    "summary": "Following Federation Council approval, the bills setting criminal penalties for illegal crypto mining were signed on December 28 and take effect January 8, 2027, per a PANews roundup. Not yet confirmed by a credible outlet or official text.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-28T22:19-05:00",
+    "headline": "Ethereum launches post-quantum testnet orb-devnet-1 as Lido proposes a quantum migration plan with a January vote",
+    "summary": "Ethereum developers launched a post-quantum test network, orb-devnet-1. Lido proposed a post-quantum migration plan; a DAO vote is expected to start January 11, 2027, with an Izar upgrade planned for the first half of 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-28T22:19-05:00",
+    "headline": "Azerbaijan passes Crypto-Asset Markets Law banning crypto payments and putting licensing under the central bank",
+    "summary": "Azerbaijan passed a Crypto-Asset Markets Law that bans using crypto as payment and places licensing of crypto firms under the central bank, per KuCoin's daily report.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -134638,7 +134712,9 @@
    "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
    "https://cryptodaily.co.uk/2026/12/why-is-btc-down-today-us-strikes-on-cuba-and-china-chip-curbs-hit-bitcoin",
    "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
-   "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/"
+   "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+   "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
   ],
   "source_names": [
    "CoinDesk",
@@ -134646,7 +134722,9 @@
    "Al Jazeera",
    "CryptoDaily",
    "Bitcoin Magazine",
-   "The Crypto Basic"
+   "The Crypto Basic",
+   "KuCoin News",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -134688,6 +134766,20 @@
    {
     "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
     "name": "The Crypto Basic",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -134733,6 +134825,20 @@
    {
     "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
     "name": "The Crypto Basic",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -134787,6 +134893,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -134824,6 +134944,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-28T22:19-05:00",
+    "headline": "Bitcoin steadies near $49,000 after Cuba-strike dip; majors down 2 to 5% on the day",
+    "summary": "After dipping to about $47,650, bitcoin recovered toward $49,000 by Monday night. A 20:15 UTC snapshot showed BTC down about 2.9%, ETH 3.3%, XRP 5% and SOL 2.4% over 24 hours. All moves are below alert thresholds.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -135461,6 +135590,86 @@
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261228_120657",
+  "headline": "Analytics firm flags 61 new Polymarket accounts that bet about $17,000 on a U.S. strike on Cuba before it was announced",
+  "summary": "KuCoin's daily report cites analytics firm BETINT: 61 newly created Polymarket accounts bet about $17,000 on a U.S. strike on Cuba shortly before the announcement, several making only that bet. Adds to scrutiny of prediction-market insider trading.",
+  "detected_at": "2026-12-28T22:19-05:00",
+  "active_since": "2026-12-28T22:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "other",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
+  ],
+  "source_names": [
+   "KuCoin News"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+    "name": "KuCoin News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Prediction-market insider-trading angle; no effect on major coins."
+  ],
+  "market_significance": "Regulatory pressure on prediction markets.",
+  "trigger": "KuCoin daily market report Dec 29",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-28T22:19-05:00",
+    "headline": "Frax applies for U.S. authorization to issue regulated payment stablecoins; FRAX jumps as much as 40%",
+    "summary": "Per KuCoin's daily report, Frax applied for U.S. authorization to issue regulated payment stablecoins, and short liquidations pushed FRAX up more than 40% at one point. Application not yet confirmed by an official or credible outlet.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  }
