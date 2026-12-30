@@ -134622,14 +134622,16 @@
    "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
    "https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/",
    "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-   "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
+   "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
+   "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15"
   ],
   "source_names": [
    "The Block",
    "CoinDesk",
    "Finbold",
    "CoinDesk",
-   "UkrMedia News"
+   "UkrMedia News",
+   "Benzinga"
   ],
   "sources": [
    {
@@ -134663,6 +134665,13 @@
    {
     "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
     "name": "UkrMedia News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15",
+    "name": "Benzinga",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -134700,6 +134709,13 @@
    {
     "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
     "name": "UkrMedia News",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15",
+    "name": "Benzinga",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -134744,6 +134760,13 @@
     {
      "name": "UkrMedia News",
      "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -134793,6 +134816,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-29T22:24-05:00",
+    "headline": "Crypto market flat Monday night: bitcoin near $48,100, ether near $1,540, XRP and solana little changed",
+    "summary": "Benzinga shows BTC about $48,128 (+0.2%), ETH $1,539 (+0.2%), XRP $0.749 (-0.1%), SOL $59.26 (-0.05%).",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -136856,14 +136888,16 @@
    "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
    "https://crypto.news/single-stock-perpetuals-cftc-approval-halted/",
    "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
-   "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf"
+   "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+   "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5"
   ],
   "source_names": [
    "Decrypt",
    "Yahoo Finance",
    "crypto.news",
    "Bitcoin Magazine",
-   "Court order (CourtListener)"
+   "Court order (CourtListener)",
+   "PANews"
   ],
   "sources": [
    {
@@ -136899,6 +136933,13 @@
     "name": "Court order (CourtListener)",
     "kind": "primary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -136936,6 +136977,13 @@
     "name": "Court order (CourtListener)",
     "kind": "primary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -136981,6 +137029,13 @@
      "category": "primary",
      "counts": false,
      "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    },
+    {
+     "name": "PANews",
+     "url": "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -136992,7 +137047,26 @@
   "content_created": true,
   "publication_status": "DRAFTED",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-29T22:24-05:00",
+    "headline": "CFTC chair Selig says the agency will appeal the ruling that paused single-stock perpetual approvals",
+    "summary": "CFTC Chairman Michael Selig said the agency will appeal the court ruling pausing its approvals of single-stock perpetuals for Kalshi, Bitnomial and Coinbase; the CFTC must comply by January 5, 2027.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-29T22:24-05:00",
+    "headline": "Solana lender Save (formerly Solend) to wind down; loans must be repaid by January 12, 2027",
+    "summary": "Save says it will wind down citing AI-accelerated security risks; users must repay loans by January 12 or be liquidated, and withdraw via the website by March 1, 2027.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [
    "6b342659929979eff773e9d3"
   ],
@@ -137019,12 +137093,14 @@
   "source_urls": [
    "https://wiseek.ai/ticker/tsol/21shares-solana-staking-etf-to-close-liquidate-and-delist-from-cboe-bzx-000121390026133568/",
    "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea0316726-8k_21shares.htm",
-   "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"
+   "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
+   "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5"
   ],
   "source_names": [
    "Wiseek (filing summary)",
    "SEC filing",
-   "The Crypto Basic"
+   "The Crypto Basic",
+   "PANews"
   ],
   "sources": [
    {
@@ -137044,6 +137120,13 @@
    {
     "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
     "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
+    "name": "PANews",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -137067,6 +137150,13 @@
    {
     "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
     "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
+    "name": "PANews",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -137100,6 +137190,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "PANews",
+     "url": "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -137119,6 +137216,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-29T22:24-05:00",
+    "headline": "21Shares also closing its Ethereum staking (TETH) and Dogecoin (TDOG) ETFs alongside TSOL",
+    "summary": "21Shares will close and liquidate TETH, TSOL and TDOG; trading stops after January 28, 2027 and liquidation completes February 4.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -137282,6 +137388,244 @@
   "trigger": "TokenPost/crypto.news reports; CEX.IO status page update at 10:30 AM ET",
   "content_created": false,
   "publication_status": "BLOCKED_UNVERIFIED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_b94044",
+  "headline": "Ethereum Foundation schedules a January 7 consensus upgrade that temporarily pauses automatic attester slashings",
+  "summary": "The Ethereum Foundation says a consensus-layer upgrade (EIP-8560) activates at epoch 501248, about 06:27 UTC on January 7, 2027, moved forward from the January 26 Glamsterdam date. Updated nodes will stop accepting attester slashings as a precaution against future forged BLS signatures; proposer slashings stay. Validators must update beacon node and validator client; ordinary holders need do nothing. Slashing is expected to return after the move to post-quantum signatures, targeted for Q1 2027.",
+  "detected_at": "2026-12-29T22:24-05:00",
+  "active_since": "2026-12-29T22:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.85,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": "2026-12-29T09:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
+   "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+   "https://unchainedcrypto.com/ethereum-foundation-tells-validators-to-update-before-a-slashing-penalty-pause-on-jan-7/",
+   "https://www.cryptotimes.io/2026/12/29/ethereum-core-devs-plan-jan-7-upgrade-to-pause-attester-slashings/"
+  ],
+  "source_names": [
+   "Ethereum Foundation blog",
+   "Cointelegraph",
+   "Unchained",
+   "The Crypto Times"
+  ],
+  "sources": [
+   {
+    "url": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
+    "name": "Ethereum Foundation blog",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/ethereum-foundation-tells-validators-to-update-before-a-slashing-penalty-pause-on-jan-7/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/29/ethereum-core-devs-plan-jan-7-upgrade-to-pause-attester-slashings/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
+    "name": "Ethereum Foundation blog",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/ethereum-foundation-tells-validators-to-update-before-a-slashing-penalty-pause-on-jan-7/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/29/ethereum-core-devs-plan-jan-7-upgrade-to-pause-attester-slashings/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 3,
+   "has_primary": true,
+   "score": 1.0,
+   "reason": "3 independent credible sources confirm it (incl. a primary source)",
+   "sources_checked": [
+    {
+     "name": "Ethereum Foundation blog",
+     "url": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/ethereum-foundation-tells-validators-to-update-before-a-slashing-penalty-pause-on-jan-7/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/29/ethereum-core-devs-plan-jan-7-upgrade-to-pause-attester-slashings/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Official EF announcement of a fast-tracked, network-wide security change all validators must act on",
+   "first reported 2026-12-29T09:00-05:00, older than 12h -> NORMAL (daily show)",
+   "final level NORMAL (changed from AI's IMPORTANT)"
+  ],
+  "market_significance": "Every Ethereum validator must update consensus clients within nine days; temporarily removes a core staking penalty",
+  "trigger": "EF blog post Dec 29, covered by Cointelegraph and Unchained",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261229_868c9e",
+  "headline": "Coinbase confirms a Christmas Day deposit-processing bug was exploited; on-chain trackers put losses near $86 million of corporate cash",
+  "summary": "Coinbase says a deposit processing bug let attackers take a small amount of corporate cash on December 25, says customer funds and systems were not accessed and the bug is patched. Lookonchain, cited by BleepingComputer, tracked about $86 million withdrawn through roughly 40 wallets.",
+  "detected_at": "2026-12-29T22:24-05:00",
+  "active_since": "2026-12-29T22:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-25T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 86000000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
+   "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+  ],
+  "source_names": [
+   "TechRadar",
+   "BleepingComputer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
+    "name": "TechRadar",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+    "name": "BleepingComputer",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
+    "name": "TechRadar",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+    "name": "BleepingComputer",
+    "kind": "other",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Confirmed but first reported Dec 26-27, outside the 12-hour window; for the daily show if not already covered",
+   "hack rule: about $86M lost (thresholds $10M/$100M) -> IMPORTANT",
+   "first reported 2026-12-25T12:00-05:00, older than 12h -> NORMAL (daily show)"
+  ],
+  "market_significance": "Large exchange-side loss, though Coinbase says customers are unaffected",
+  "trigger": "TechRadar update Dec 29",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
   "posts": [],
