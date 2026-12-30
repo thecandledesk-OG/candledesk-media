@@ -1,0 +1,82 @@
+{
+ "story_id": "st_20261230_bf7791",
+ "date_label": "DEC 30",
+ "headline": "Bittensor halts its chain after suspected exploit",
+ "sources": [
+  {
+   "name": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit"
+  },
+  {
+   "name": "Unchained",
+   "url": "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/"
+  }
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "Bittensor, a major AI crypto network, just stopped producing blocks after a suspected exploit. Here's what changed.",
+   "chunks": [
+    "Bittensor *stops blocks*",
+    "A *suspected exploit*",
+    "Here's what changed"
+   ]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "Early Wednesday, Bittensor halted its chain over unusual transfers. One tracker says about thirty nine million dollars in TAO moved out, and one wallet sold about twelve million dollars' worth.",
+   "chunks": [
+    "Chain *halted*",
+    "About *$39M* moved",
+    "*$12M* sold"
+   ],
+   "stat": {
+    "label": "Sources",
+    "text": "Cointelegraph · Unchained"
+   }
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. The team hasn't confirmed a cause or a loss, and it's unclear if the transfers were authorized. Wrapped TAO can't be redeemed until the chain restarts.",
+   "chunks": [
+    "Cause *not confirmed*",
+    "Authorized or not?",
+    "Redemptions *stuck*"
+   ]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. Coinbase paused TAO trading, Upbit and Bithumb froze transfers, and wrapped TAO briefly fell about seventy seven percent.",
+   "chunks": [
+    "Coinbase *pauses TAO*",
+    "Upbit · Bithumb freeze",
+    "wTAO *down 77%*"
+   ]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch for the fix, a restart time, the promised post mortem, and when exchanges reopen TAO.",
+   "chunks": [
+    "The *fix* and restart",
+    "A *post-mortem*",
+    "Exchanges *reopen*?"
+   ]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": [
+    "Follow The Candle Desk",
+    "*No hype*",
+    "Just the news"
+   ],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}

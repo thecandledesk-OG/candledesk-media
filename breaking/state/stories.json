@@ -136129,14 +136129,16 @@
    "https://www.blockchain.com/prices",
    "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-holds-48k",
    "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
-   "https://bitcoinnewsdigest.substack.com/p/bitcoin-news-digest-december-29-2026"
+   "https://bitcoinnewsdigest.substack.com/p/bitcoin-news-digest-december-29-2026",
+   "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
   ],
   "source_names": [
    "CoinDesk",
    "Blockchain.com",
    "Altcoin Buzz",
    "Fortune",
-   "Bitcoin News Digest"
+   "Bitcoin News Digest",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -136171,6 +136173,13 @@
     "url": "https://bitcoinnewsdigest.substack.com/p/bitcoin-news-digest-december-29-2026",
     "name": "Bitcoin News Digest",
     "kind": "social",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+    "name": "CoinDesk",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -136208,6 +136217,13 @@
     "url": "https://bitcoinnewsdigest.substack.com/p/bitcoin-news-digest-december-29-2026",
     "name": "Bitcoin News Digest",
     "kind": "social",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+    "name": "CoinDesk",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -136254,6 +136270,13 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -136307,6 +136330,15 @@
     "at": "2026-12-29T19:24-05:00",
     "headline": "Bitcoin gives back its overnight rebound, trading near $48,200; ether and XRP down about 2-3%",
     "summary": "Bitcoin briefly dipped under $48,000 and traded near $48,200, down about 1 to 2 percent on the day, as Treasury yields rose. Ether fell about 2 percent to near $1,540 and XRP about 3 percent to near 75 cents; solana was roughly flat near $60.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T07:19-05:00",
+    "headline": "Bitcoin slips under $48,000 with gold as Cuba conflict fears lift yields; Zcash jumps 7%",
+    "summary": "Bitcoin fell about 2% to just under $48,000; ether about $1,574 (down 1-2%), XRP 75 cents (down about 2%), SOL down 1-2%, HYPE down more than 5%, ZEC up nearly 7% to about $874. 10-year Treasury yields just above 5%; Fed December minutes due Wednesday.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -137253,14 +137285,18 @@
    "https://www.tokenpost.com/news/business/83734",
    "https://panews.io/articles/01a2c441-4711-74f8-a645-70abb953f501",
    "https://status.cex.io/incidents/w82s74hhm3cd",
-   "https://x.com/cex_io/status/2137934423869800867"
+   "https://x.com/cex_io/status/2137934423869800867",
+   "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
+   "https://www.cryptotimes.io/2026/12/30/cex-io-pauses-fiat-crypto-transactions-after-unusual-activity/"
   ],
   "source_names": [
    "crypto.news",
    "TokenPost",
    "PANews",
    "CEX.IO status page",
-   "CEX.IO on X"
+   "CEX.IO on X",
+   "The Defiant",
+   "The Crypto Times"
   ],
   "sources": [
    {
@@ -137297,6 +137333,20 @@
     "kind": "social",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
+    "name": "The Defiant",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/30/cex-io-pauses-fiat-crypto-transactions-after-unusual-activity/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -137334,15 +137384,29 @@
     "kind": "social",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
+    "name": "The Defiant",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/30/cex-io-pauses-fiat-crypto-transactions-after-unusual-activity/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "crypto.news",
@@ -137378,6 +137442,20 @@
      "category": "social",
      "counts": false,
      "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/30/cex-io-pauses-fiat-crypto-transactions-after-unusual-activity/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -137387,9 +137465,19 @@
   "market_significance": "Users cannot move funds off the platform; a halt after 'unusual activity' is a risk signal traders watch.",
   "trigger": "TokenPost/crypto.news reports; CEX.IO status page update at 10:30 AM ET",
   "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "publication_status": "HUMAN_REVIEW",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-30T07:19-05:00",
+    "headline": "CEX.IO pauses withdrawals and deposits after detecting unusual activity on one of its systems",
+    "summary": "Re-check Dec 30: CEX.IO's status page still lists crypto and card deposits and withdrawals under maintenance after unusual activity on one system; trading and logins work. No loss figure, cause or restart time disclosed; the exchange says funds and data are safe.",
+    "new_development": false,
+    "level": "IMPORTANT",
+    "sources_added": 2,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
@@ -137555,11 +137643,13 @@
   "emergency": false,
   "source_urls": [
    "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
-   "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+   "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+   "https://cointelegraph.com/news/what-happened-in-crypto-today"
   ],
   "source_names": [
    "TechRadar",
-   "BleepingComputer"
+   "BleepingComputer",
+   "Cointelegraph"
   ],
   "sources": [
    {
@@ -137574,6 +137664,13 @@
     "name": "BleepingComputer",
     "kind": "other",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -137591,15 +137688,22 @@
     "kind": "other",
     "checked": false,
     "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "TechRadar",
@@ -137614,6 +137718,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -137624,6 +137735,422 @@
   ],
   "market_significance": "Large exchange-side loss, though Coinbase says customers are unaffected",
   "trigger": "TechRadar update Dec 29",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-30T07:19-05:00",
+    "headline": "Coinbase puts its Christmas Day deposit-exploit loss at about $87.5 million in a post-mortem",
+    "summary": "Coinbase's post-mortem says an attacker tried 298 fraudulent deposits across 54 accounts using a flaw in how it verified Solana deposits; it detected the flaw in 8 minutes but took 34 minutes to stop crediting fake deposits. Loss about $87.5 million, about 1% of its cash at end of Q3. Customer funds not cited as affected.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_bf7791",
+  "headline": "Bittensor halts its blockchain after a suspected exploit; Coinbase, Upbit and Bithumb pause TAO services",
+  "summary": "Bittensor stopped producing blocks at 06:22 UTC (1:22 a.m. ET) on Dec 30 after what an administrator in its official Discord called unusual transfer activity. TraceFast estimated about 229,000 TAO (about $39 million) left five accounts before the halt; one Ethereum wallet sold about 139,000 wrapped TAO and 19,000 TAO for about 7,871 ETH (about $12.4 million), per Lookonchain. Whether the transfers were authorized is not yet established and the team has not confirmed a cause. wTAO briefly fell about 77%; TAO fell about 7-9%. Coinbase disabled TAO trading and staking; Upbit and Bithumb suspended TAO deposits and withdrawals. The team says it will upgrade the chain with a fix and publish a post-mortem; no restart time given.",
+  "detected_at": "2026-12-30T07:19-05:00",
+  "active_since": "2026-12-30T07:19-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.78,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2026-12-30T01:22-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 12400000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+   "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/",
+   "https://finance.yahoo.com/markets/crypto/articles/suspected-exploit-prompts-bittensor-halt-111037237.html",
+   "https://blockonomi.com/bittensors-suspected-39m-hack-puts-quantum-upgrade-in-focus-as-wtao-plunges-77/",
+   "https://en.bitcoinsistemi.com/bittensor-tao-attack-suspected-network-down-coinbase-suspends-trading/",
+   "https://www.chaincatcher.com/en/article/2316318"
+  ],
+  "source_names": [
+   "Cointelegraph",
+   "Unchained",
+   "Yahoo Finance (Unchained)",
+   "Blockonomi",
+   "Bitcoin Sistemi",
+   "ChainCatcher (Coinbase status)"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Unchained"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/suspected-exploit-prompts-bittensor-halt-111037237.html",
+    "name": "Yahoo Finance (Unchained)",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true,
+    "origin": "Unchained"
+   },
+   {
+    "url": "https://blockonomi.com/bittensors-suspected-39m-hack-puts-quantum-upgrade-in-focus-as-wtao-plunges-77/",
+    "name": "Blockonomi",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.bitcoinsistemi.com/bittensor-tao-attack-suspected-network-down-coinbase-suspends-trading/",
+    "name": "Bitcoin Sistemi",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.chaincatcher.com/en/article/2316318",
+    "name": "ChainCatcher (Coinbase status)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Unchained"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/suspected-exploit-prompts-bittensor-halt-111037237.html",
+    "name": "Yahoo Finance (Unchained)",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true,
+    "origin": "Unchained"
+   },
+   {
+    "url": "https://blockonomi.com/bittensors-suspected-39m-hack-puts-quantum-upgrade-in-focus-as-wtao-plunges-77/",
+    "name": "Blockonomi",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.bitcoinsistemi.com/bittensor-tao-attack-suspected-network-down-coinbase-suspends-trading/",
+    "name": "Bitcoin Sistemi",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.chaincatcher.com/en/article/2316318",
+    "name": "ChainCatcher (Coinbase status)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance (Unchained)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/suspected-exploit-prompts-bittensor-halt-111037237.html",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Blockonomi",
+     "url": "https://blockonomi.com/bittensors-suspected-39m-hack-puts-quantum-upgrade-in-focus-as-wtao-plunges-77/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bitcoin Sistemi",
+     "url": "https://en.bitcoinsistemi.com/bittensor-tao-attack-suspected-network-down-coinbase-suspends-trading/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "ChainCatcher (Coinbase status)",
+     "url": "https://www.chaincatcher.com/en/article/2316318",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: A top-tier AI-crypto layer 1 halted block production for hours after a suspected exploit with over $10M moved and sold; major exchanges paused the token. Cause and loss are not yet confirmed by the team.",
+   "hack rule: about $12M lost (thresholds $10M/$100M) -> IMPORTANT"
+  ],
+  "market_significance": "Chain halt plus exchange suspensions on a large-cap token; wrapped TAO holders cannot redeem until restart; links to the recent post-quantum key migration are being examined.",
+  "trigger": "Bittensor block production halted at 06:22 UTC Dec 30; suspected exploit reported by TraceFast, Lookonchain and PeckShield",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b34f816066df54c827ab2c7",
+   "6b34f8161ce30ac4b7e154a5",
+   "6b34f8170ddb17bb3ed7cd31"
+  ],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_f123c2",
+  "headline": "Coinbase director links another 20,800 BTC to Satoshi, lifting estimate to about 1.117 million BTC",
+  "summary": "Conor Grogan's forensic analysis on GitHub adds 20,800 BTC to coins attributed to Satoshi Nakamoto, about 1.117 million BTC worth roughly $54 billion; Galaxy's Alex Thorn largely agreed.",
+  "detected_at": "2026-12-30T07:19-05:00",
+  "active_since": "2026-12-30T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-30T06:44-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin"
+  ],
+  "source_names": [
+   "Cointelegraph"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Research estimate, no coins moved"
+  ],
+  "market_significance": "Context for dormant-coin and quantum debates",
+  "trigger": "analysis published Dec 30",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_19ed18",
+  "headline": "DefiLlama: crypto hack losses hit a record $9 billion in 2026, more than triple 2025",
+  "summary": "DefiLlama data show 2026 hack losses at a record of about $9 billion, more than three times 2025 levels.",
+  "detected_at": "2026-12-30T07:19-05:00",
+  "active_since": "2026-12-30T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-30T04:01-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Year-end roundup"
+  ],
+  "market_significance": "Year-end tally",
+  "trigger": "The Block Dec 30",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_9b44c3",
+  "headline": "Massachusetts judge denies Kalshi's bid to dismiss the state's sports-betting lawsuit",
+  "summary": "A Massachusetts judge denied Kalshi's motion to dismiss the state's lawsuit over its sports event contracts.",
+  "detected_at": "2026-12-30T07:19-05:00",
+  "active_since": "2026-12-30T07:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-29T20:07-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Ongoing state litigation"
+  ],
+  "market_significance": "Prediction-market legal fight continues",
+  "trigger": "The Block Dec 29 8:07 PM ET",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
