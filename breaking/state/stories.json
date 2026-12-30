@@ -134626,7 +134626,8 @@
    "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15",
    "https://au.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-4857394",
    "https://cryptoticker.io/en/crypto-market-december-30-2026/",
-   "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
+   "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+   "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes"
   ],
   "source_names": [
    "The Block",
@@ -134637,7 +134638,8 @@
    "Benzinga",
    "Investing.com",
    "CryptoTicker",
-   "CoinDesk"
+   "CoinDesk",
+   "Cointelegraph"
   ],
   "sources": [
    {
@@ -134699,6 +134701,13 @@
    {
     "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
     "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+    "name": "Cointelegraph",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -134767,15 +134776,22 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "The Block",
@@ -134836,6 +134852,13 @@
     {
      "name": "CoinDesk",
      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
@@ -134936,6 +134959,15 @@
     "at": "2026-12-30T13:24-05:00",
     "headline": "Bitcoin slips about 2% to near $48,000 as Cuba fears lift yields; ether, XRP and solana down 2-3%, Zcash up 7%",
     "summary": "Bitcoin fell about 2% to just under $48,000 ahead of the Fed minutes. Ether was down almost 3% near $1,540, XRP almost 3% near 75 cents and solana about 2% near $59; Zcash rose about 7% and Hyperliquid fell about 5%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T16:23-05:00",
+    "headline": "Bitcoin edges up about 1.5% toward $49,000 around the Fed minutes; ether up about 1%, XRP and SOL slightly lower",
+    "summary": "Bitcoin traded above $49,000 after the Wall Street open, up about 1.5% on the day. Ether near $1,560 up about 1%; XRP near 74 cents and SOL near $59 each down under 1%. Starknet gained about 13% and Aave slipped under $90.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -137243,7 +137275,8 @@
    "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
    "https://longbridge.com/en/news/310081876",
    "https://cryptocurrency.cv/article/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-2026-12-30",
-   "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
+   "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "https://crypto.news/21shares-etfs-ethereum-solana-dogecoin-closure"
   ],
   "source_names": [
    "Wiseek (filing summary)",
@@ -137252,7 +137285,8 @@
    "PANews",
    "Benzinga (via Longbridge)",
    "Crypto Vision (Unchained)",
-   "Decrypt"
+   "Decrypt",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -137305,6 +137339,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://crypto.news/21shares-etfs-ethereum-solana-dogecoin-closure",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -137358,6 +137399,13 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://crypto.news/21shares-etfs-ethereum-solana-dogecoin-closure",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -137416,6 +137464,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/21shares-etfs-ethereum-solana-dogecoin-closure",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -137459,6 +137514,15 @@
     "at": "2026-12-30T13:24-05:00",
     "headline": "21Shares to close its Dogecoin, Ethereum Staking and Solana Staking ETFs; last trading day January 28, 2027",
     "summary": "21Shares is liquidating TDOG, TETH and TSOL after a routine review of its U.S. products. The funds last trade on January 28, 2027 and holders are cashed out at net asset value on February 4.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-30T16:23-05:00",
+    "headline": "21Shares is closing its Dogecoin, Ethereum Staking and Solana Staking ETFs; last trading day January 28",
+    "summary": "21Shares will close TDOG, TETH and TSOL, calling it a routine review of its U.S. products. Last trading day is January 28, 2027, with liquidation at net asset value on February 4.",
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 1,
@@ -138054,6 +138118,15 @@
     "level": "IMPORTANT",
     "sources_added": 0,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T16:23-05:00",
+    "headline": "Coinbase postmortem puts its Christmas Day loss at $87.5 million of corporate funds, blaming a Solana deposit-software bug",
+    "summary": "Coinbase published a postmortem estimating the Dec 25 loss at $87.5 million in corporate funds. An attacker exploited a bug in its Solana deposit software to withdraw against deposits never received; 298 fraudulent deposits across 54 accounts were attempted, 42 worth $16.2 million were stopped and $11 million in credits reversed. Coinbase says no customer funds were affected and it added ownership checks and an automatic Solana pause.",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [
@@ -138095,7 +138168,8 @@
    "https://www.kucoin.com/news/flash/bittensor-to-compensate-affected-users-with-tao-funds-sent-via-cross-chain-bridge-unrecoverable",
    "https://cryptoticker.io/en/bittensor-halts-blockchain-crypto-news-39-million-tao/",
    "https://github.com/RaoFoundation/subtensor/pull/3606",
-   "https://finwire.io/news/crypto-news/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole"
+   "https://finwire.io/news/crypto-news/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole",
+   "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/"
   ],
   "source_names": [
    "Cointelegraph",
@@ -138110,7 +138184,8 @@
    "KuCoin News (ChainCatcher)",
    "CryptoTicker",
    "Subtensor GitHub PR 3606",
-   "Finwire (CryptoPotato)"
+   "Finwire (CryptoPotato)",
+   "CryptoPotato"
   ],
   "sources": [
    {
@@ -138206,6 +138281,13 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/",
+    "name": "CryptoPotato",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -138302,6 +138384,13 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/",
+    "name": "CryptoPotato",
+    "kind": "other",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
@@ -138402,6 +138491,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoPotato",
+     "url": "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -138430,6 +138526,15 @@
     "summary": "Bittensor co-founder Jacob Steeves said about 91,000 TAO will be returned and about 159,000 TAO left the chain, pledged voluntary repayment in TAO, and said evidence points to a flaw in RISC Zero software used for post-quantum key switches. As of mid-afternoon UTC the chain had not restarted.",
     "new_development": true,
     "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T16:23-05:00",
+    "headline": "Bittensor co-founder says 91,000 stolen TAO recovered and pledges to repay bridged losses; chain still halted with restart pushed back",
+    "summary": "About 230,000 TAO (roughly $36 million) moved in the exploit; co-founder Const says about 91,000 TAO was recovered and he will personally restitute users in TAO over the coming weeks. The chain had produced no blocks since 06:22 UTC Dec 30; restart was moved to 17:30 UTC.",
+    "new_development": true,
+    "level": "IMPORTANT",
     "sources_added": 1,
     "verification": "VERIFIED"
    }
@@ -138742,10 +138847,16 @@
   "metrics": {},
   "emergency": false,
   "source_urls": [
-   "https://crypto.news/why-bitcoin-price-down-today"
+   "https://crypto.news/why-bitcoin-price-down-today",
+   "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+   "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes"
   ],
   "source_names": [
-   "crypto.news"
+   "crypto.news",
+   "Bloomberg",
+   "CNBC",
+   "Cointelegraph"
   ],
   "sources": [
    {
@@ -138754,6 +138865,27 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -138763,6 +138895,27 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+    "name": "Bloomberg",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+    "name": "CNBC",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -138779,6 +138932,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
     }
    ]
   },
@@ -138790,7 +138964,17 @@
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-30T16:23-05:00",
+    "headline": "Fed minutes: all officials backed the December hike and almost all see further increases, some open to bigger moves",
+    "summary": "Minutes of the December FOMC meeting, released at 2 p.m. ET, show unanimous support for the hike to 4.00-4.25% and that almost all participants favor more hikes, with a couple having weighed 50 basis points. Bitcoin had risen about 1.5% toward $49,000 ahead of the release.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
+    "verification": "UNVERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
