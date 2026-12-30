@@ -1,0 +1,49 @@
+{
+ "story_id": "st_20261229_868c9e",
+ "date_label": "DEC 30",
+ "headline": "Coinbase: Solana deposit bug cost it $87.5 million",
+ "sources": [
+  {"name": "CoinDesk", "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"},
+  {"name": "Decrypt", "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"}
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "Coinbase just put a number on its Christmas Day hack: eighty seven and a half million dollars. Here's what changed.",
+   "chunks": ["Coinbase *names the loss*", "*$87.5M*", "Here's what changed"]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "In a post mortem, Coinbase said an attacker used a bug in its Solana deposit software to get credit for deposits it never received, then withdrew the money.",
+   "chunks": ["A *Solana deposit bug*", "Fake deposits *credited*", "Then *withdrawn*"],
+   "stat": {"label": "Sources", "text": "CoinDesk · Decrypt"}
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "The upside read. Coinbase says it was company money, not customer funds, and no one got into its systems. The loss is about one percent of its cash.",
+   "chunks": ["*Not customer funds*", "No system access", "About *1% of cash*"]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. Coinbase says the attacker had been testing the method since May twenty twenty five, and an early alert went to an engineer instead of stopping deposits.",
+   "chunks": ["Testing since *May 2025*", "An alert *missed*", "*Months* of prep"]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch whether law enforcement recovers any funds, and whether other exchanges find the same Solana deposit flaw.",
+   "chunks": ["Any *funds recovered*?", "Other exchanges *exposed*?", "Watch the *fixes*"]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}

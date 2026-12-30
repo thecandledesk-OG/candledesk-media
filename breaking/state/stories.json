@@ -134625,7 +134625,8 @@
    "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
    "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15",
    "https://au.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-4857394",
-   "https://cryptoticker.io/en/crypto-market-december-30-2026/"
+   "https://cryptoticker.io/en/crypto-market-december-30-2026/",
+   "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
   ],
   "source_names": [
    "The Block",
@@ -134635,7 +134636,8 @@
    "UkrMedia News",
    "Benzinga",
    "Investing.com",
-   "CryptoTicker"
+   "CryptoTicker",
+   "CoinDesk"
   ],
   "sources": [
    {
@@ -134690,6 +134692,13 @@
    {
     "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/",
     "name": "CryptoTicker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -134748,6 +134757,13 @@
    {
     "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/",
     "name": "CryptoTicker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+    "name": "CoinDesk",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -134816,6 +134832,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -134907,6 +134930,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T13:24-05:00",
+    "headline": "Bitcoin slips about 2% to near $48,000 as Cuba fears lift yields; ether, XRP and solana down 2-3%, Zcash up 7%",
+    "summary": "Bitcoin fell about 2% to just under $48,000 ahead of the Fed minutes. Ether was down almost 3% near $1,540, XRP almost 3% near 75 cents and solana about 2% near $59; Zcash rose about 7% and Hyperliquid fell about 5%.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -137210,7 +137242,8 @@
    "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
    "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
    "https://longbridge.com/en/news/310081876",
-   "https://cryptocurrency.cv/article/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-2026-12-30"
+   "https://cryptocurrency.cv/article/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-2026-12-30",
+   "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
   ],
   "source_names": [
    "Wiseek (filing summary)",
@@ -137218,7 +137251,8 @@
    "The Crypto Basic",
    "PANews",
    "Benzinga (via Longbridge)",
-   "Crypto Vision (Unchained)"
+   "Crypto Vision (Unchained)",
+   "Decrypt"
   ],
   "sources": [
    {
@@ -137264,6 +137298,13 @@
     "checked": true,
     "confirms": true,
     "origin": "Unchained"
+   },
+   {
+    "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -137310,15 +137351,22 @@
     "checked": true,
     "confirms": true,
     "origin": "Unchained"
+   },
+   {
+    "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
   "verification": {
    "status": "UNVERIFIED",
-   "independent_sources": 0,
+   "independent_sources": 1,
    "has_primary": false,
-   "score": 0.0,
-   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
    "sources_checked": [
     {
      "name": "Wiseek (filing summary)",
@@ -137361,6 +137409,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -137398,6 +137453,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-30T13:24-05:00",
+    "headline": "21Shares to close its Dogecoin, Ethereum Staking and Solana Staking ETFs; last trading day January 28, 2027",
+    "summary": "21Shares is liquidating TDOG, TETH and TSOL after a routine review of its U.S. products. The funds last trade on January 28, 2027 and holders are cashed out at net asset value on February 4.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "UNVERIFIED"
    }
   ],
@@ -137777,10 +137841,10 @@
   "headline": "Coinbase confirms a Christmas Day deposit-processing bug was exploited; on-chain trackers put losses near $86 million of corporate cash",
   "summary": "Coinbase says a deposit processing bug let attackers take a small amount of corporate cash on December 25, says customer funds and systems were not accessed and the bug is patched. Lookonchain, cited by BleepingComputer, tracked about $86 million withdrawn through roughly 40 wallets.",
   "detected_at": "2026-12-29T22:24-05:00",
-  "active_since": "2026-12-29T22:24-05:00",
-  "classification": "NORMAL",
+  "active_since": "2026-12-30T13:24-05:00",
+  "classification": "IMPORTANT",
   "proposed_level": "NORMAL",
-  "confidence": 0.8,
+  "confidence": 0.85,
   "assets": [
    "OTHER"
   ],
@@ -137800,7 +137864,8 @@
    "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit",
    "https://en.cryptonomist.ch/2026/12/30/coinbase-solana-hack/",
    "https://fxnewsgroup.com/forex-news/cryptocurrency/coinbase-provides-update-on-recent-incident-estimates-loss-at-87-5m/",
-   "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/"
+   "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/",
+   "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
   ],
   "source_names": [
    "TechRadar",
@@ -137811,7 +137876,8 @@
    "Cryptonews",
    "The Cryptonomist",
    "FX News Group",
-   "CCN"
+   "CCN",
+   "Decrypt"
   ],
   "sources": [
    {
@@ -137876,33 +137942,19 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+    "name": "Decrypt",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
    {
-    "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
-    "name": "TechRadar",
-    "kind": "other",
-    "checked": true,
-    "confirms": true
-   },
-   {
-    "url": "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
-    "name": "BleepingComputer",
-    "kind": "other",
-    "checked": false,
-    "confirms": true
-   },
-   {
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-    "name": "Cointelegraph",
-    "kind": "secondary",
-    "checked": true,
-    "confirms": true
-   },
-   {
-    "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-    "name": "CoinDesk",
+    "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+    "name": "Decrypt",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -137912,33 +137964,12 @@
     "name": "Coinbase blog",
     "kind": "primary",
     "checked": false,
-    "confirms": false
-   },
-   {
-    "url": "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit",
-    "name": "Cryptonews",
-    "kind": "other",
-    "checked": true,
     "confirms": true
    },
    {
-    "url": "https://en.cryptonomist.ch/2026/12/30/coinbase-solana-hack/",
-    "name": "The Cryptonomist",
-    "kind": "other",
-    "checked": true,
-    "confirms": true
-   },
-   {
-    "url": "https://fxnewsgroup.com/forex-news/cryptocurrency/coinbase-provides-update-on-recent-incident-estimates-loss-at-87-5m/",
-    "name": "FX News Group",
-    "kind": "other",
-    "checked": true,
-    "confirms": true
-   },
-   {
-    "url": "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/",
-    "name": "CCN",
-    "kind": "other",
+    "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+    "name": "CoinDesk",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -137952,29 +137983,8 @@
    "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
-     "name": "TechRadar",
-     "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
-     "category": "other",
-     "counts": false,
-     "note": "not on the credible list — logged as evidence only"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
-     "category": "other",
-     "counts": false,
-     "note": "not on the credible list — logged as evidence only"
-    },
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-     "category": "secondary",
-     "counts": true,
-     "note": "credible news organization"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
@@ -137987,44 +137997,26 @@
      "note": "primary (known official domain); not opened, so it doesn't count"
     },
     {
-     "name": "Cryptonews",
-     "url": "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit",
-     "category": "other",
-     "counts": false,
-     "note": "not on the credible list — logged as evidence only"
-    },
-    {
-     "name": "The Cryptonomist",
-     "url": "https://en.cryptonomist.ch/2026/12/30/coinbase-solana-hack/",
-     "category": "other",
-     "counts": false,
-     "note": "not on the credible list — logged as evidence only"
-    },
-    {
-     "name": "FX News Group",
-     "url": "https://fxnewsgroup.com/forex-news/cryptocurrency/coinbase-provides-update-on-recent-incident-estimates-loss-at-87-5m/",
-     "category": "other",
-     "counts": false,
-     "note": "not on the credible list — logged as evidence only"
-    },
-    {
-     "name": "CCN",
-     "url": "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/",
-     "category": "other",
-     "counts": false,
-     "note": "not on the credible list — logged as evidence only"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
   "classification_reason": [
    "AI proposed NORMAL: Confirmed but first reported Dec 26-27, outside the 12-hour window; for the daily show if not already covered",
    "hack rule: about $86M lost (thresholds $10M/$100M) -> IMPORTANT",
-   "first reported 2026-12-25T12:00-05:00, older than 12h -> NORMAL (daily show)"
+   "first reported 2026-12-25T12:00-05:00, older than 12h -> NORMAL (daily show)",
+   "AI proposed NORMAL: Official loss figure and cause for a Dec 25 incident already logged; confirms trackers' estimate rather than changing the story.",
+   "hack rule: about $88M lost (thresholds $10M/$100M) -> IMPORTANT",
+   "final level IMPORTANT (changed from AI's NORMAL)"
   ],
   "market_significance": "Large exchange-side loss, though Coinbase says customers are unaffected",
   "trigger": "TechRadar update Dec 29",
-  "content_created": false,
-  "publication_status": "QUEUED_FOR_DAILY",
+  "content_created": true,
+  "publication_status": "DRAFTED",
   "related_story_ids": [],
   "updates": [
    {
@@ -138044,9 +138036,31 @@
     "level": "NORMAL",
     "sources_added": 6,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T13:24-05:00",
+    "headline": "Coinbase confirms the Christmas Day Solana deposit bug cost it $87.5 million of corporate funds; no customer funds affected",
+    "summary": "In a postmortem, Coinbase said an attacker exploited a bug in its Solana deposit software to withdraw against deposits it never received, costing $87.5 million in corporate funds. No customer funds or accounts were affected. Coinbase added ownership checks and an automatic pause on Solana processing.",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-30T13:24-05:00",
+    "headline": "Coinbase confirms the Christmas Day Solana deposit bug cost it $87.5 million of corporate funds; no customer funds affected",
+    "summary": "In a postmortem, Coinbase said an attacker exploited a bug in its Solana deposit software to withdraw against deposits it never received, costing $87.5 million in corporate funds. No customer funds or accounts were affected. Coinbase added ownership checks and an automatic pause on Solana processing.",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
-  "posts": [],
+  "posts": [
+   "6b354d8f1ce30ac4b70be109",
+   "6b354d96bb0f54f22d716568",
+   "6b354d97bb0f54f22d716579"
+  ],
   "needs_followup": false
  },
  {
@@ -138080,7 +138094,8 @@
    "https://www.tokenpost.com/news/technology/84109",
    "https://www.kucoin.com/news/flash/bittensor-to-compensate-affected-users-with-tao-funds-sent-via-cross-chain-bridge-unrecoverable",
    "https://cryptoticker.io/en/bittensor-halts-blockchain-crypto-news-39-million-tao/",
-   "https://github.com/RaoFoundation/subtensor/pull/3606"
+   "https://github.com/RaoFoundation/subtensor/pull/3606",
+   "https://finwire.io/news/crypto-news/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole"
   ],
   "source_names": [
    "Cointelegraph",
@@ -138094,7 +138109,8 @@
    "TokenPost",
    "KuCoin News (ChainCatcher)",
    "CryptoTicker",
-   "Subtensor GitHub PR 3606"
+   "Subtensor GitHub PR 3606",
+   "Finwire (CryptoPotato)"
   ],
   "sources": [
    {
@@ -138183,6 +138199,13 @@
     "kind": "primary",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://finwire.io/news/crypto-news/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole",
+    "name": "Finwire (CryptoPotato)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -138272,6 +138295,13 @@
     "kind": "primary",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://finwire.io/news/crypto-news/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole",
+    "name": "Finwire (CryptoPotato)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
@@ -138365,6 +138395,13 @@
      "category": "primary",
      "counts": false,
      "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "Finwire (CryptoPotato)",
+     "url": "https://finwire.io/news/crypto-news/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -138385,6 +138422,15 @@
     "new_development": true,
     "level": "IMPORTANT",
     "sources_added": 6,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T13:24-05:00",
+    "headline": "Bittensor co-founder: about 91,000 of roughly 230,000 TAO recovered, pledges to repay users; points to a RISC Zero flaw, chain still halted",
+    "summary": "Bittensor co-founder Jacob Steeves said about 91,000 TAO will be returned and about 159,000 TAO left the chain, pledged voluntary repayment in TAO, and said evidence points to a flaw in RISC Zero software used for post-quantum key switches. As of mid-afternoon UTC the chain had not restarted.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -138741,6 +138787,149 @@
   ],
   "market_significance": "Rate outlook weighs on crypto",
   "trigger": "crypto.news market report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_4767b4",
+  "headline": "South Korea's Fair Trade Commission blocks Naver Financial's $11.3 billion takeover of Upbit operator Dunamu",
+  "summary": "The Korea Fair Trade Commission refused to approve Naver Financial's share-swap acquisition of Dunamu, which runs Upbit, valued at 15.1 trillion won (about $11.3 billion). It cited competition risks in eight markets, including crypto trading, online payments and won stablecoins; Upbit has about 70% of Korean crypto trading. The companies said they regret the decision and will review it.",
+  "detected_at": "2026-12-30T13:24-05:00",
+  "active_since": "2026-12-30T13:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.9,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-29T22:18-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+   "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+   "https://crypto.news/south-korea-blocks-naver-upbit-dunamu-takeover/",
+   "https://news.sbs.co.kr/english/article.do?news_id=N1008916350"
+  ],
+  "source_names": [
+   "Reuters (via Investing.com)",
+   "Cointelegraph",
+   "crypto.news",
+   "SBS News"
+  ],
+  "sources": [
+   {
+    "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+    "name": "Reuters (via Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/south-korea-blocks-naver-upbit-dunamu-takeover/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916350",
+    "name": "SBS News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+    "name": "Reuters (via Investing.com)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "Reuters"
+   },
+   {
+    "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/south-korea-blocks-naver-upbit-dunamu-takeover/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916350",
+    "name": "SBS News",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/south-korea-blocks-naver-upbit-dunamu-takeover/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916350",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Major regulatory decision blocking an $11B deal for the largest Korean crypto exchange.",
+   "first reported 2026-12-29T22:18-05:00, older than 12h -> NORMAL (daily show)",
+   "final level NORMAL (changed from AI's IMPORTANT)"
+  ],
+  "market_significance": "Korea is one of the biggest crypto trading markets; decision shapes won-stablecoin and exchange competition.",
+  "trigger": "crypto.news front page",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
