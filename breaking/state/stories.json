@@ -134623,7 +134623,9 @@
    "https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/",
    "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
    "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
-   "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15"
+   "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15",
+   "https://au.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-4857394",
+   "https://cryptoticker.io/en/crypto-market-december-30-2026/"
   ],
   "source_names": [
    "The Block",
@@ -134631,7 +134633,9 @@
    "Finbold",
    "CoinDesk",
    "UkrMedia News",
-   "Benzinga"
+   "Benzinga",
+   "Investing.com",
+   "CryptoTicker"
   ],
   "sources": [
    {
@@ -134673,6 +134677,20 @@
     "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15",
     "name": "Benzinga",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://au.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-4857394",
+    "name": "Investing.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/",
+    "name": "CryptoTicker",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -134717,6 +134735,20 @@
     "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15",
     "name": "Benzinga",
     "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://au.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-4857394",
+    "name": "Investing.com",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/",
+    "name": "CryptoTicker",
+    "kind": "secondary",
     "checked": true,
     "confirms": true
    }
@@ -134767,6 +134799,20 @@
     {
      "name": "Benzinga",
      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://au.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-4857394",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -134825,6 +134871,42 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T10:12-05:00",
+    "headline": "Crypto Fear and Greed index at 10, extreme fear for 48 days",
+    "summary": "Here's what moved the chain today. Fear and Greed sits at ten, extreme fear for forty-eight days.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T10:12-05:00",
+    "headline": "Ether rises 1.5% and Solana back above $60",
+    "summary": "Green candles only! Ether jumped one and a half percent, and Solana's back above sixty dollars!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T10:12-05:00",
+    "headline": "US 10-year Treasury yield tops 5.1% after nine straight rising sessions; traders price Fed hikes",
+    "summary": "Check the yields first. Ten-year yields rose nine straight sessions, and traders now price Fed hikes.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-30T10:12-05:00",
+    "headline": "About 234,000 BTC sent to Binance in December, the most in over a year",
+    "summary": "Psst... two hundred thirty-four thousand bitcoin landed on Binance this month. The most in over a year.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "VERIFIED"
    }
   ],
@@ -137126,13 +137208,17 @@
    "https://wiseek.ai/ticker/tsol/21shares-solana-staking-etf-to-close-liquidate-and-delist-from-cboe-bzx-000121390026133568/",
    "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea0316726-8k_21shares.htm",
    "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
-   "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5"
+   "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
+   "https://longbridge.com/en/news/310081876",
+   "https://cryptocurrency.cv/article/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-2026-12-30"
   ],
   "source_names": [
    "Wiseek (filing summary)",
    "SEC filing",
    "The Crypto Basic",
-   "PANews"
+   "PANews",
+   "Benzinga (via Longbridge)",
+   "Crypto Vision (Unchained)"
   ],
   "sources": [
    {
@@ -137162,6 +137248,22 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://longbridge.com/en/news/310081876",
+    "name": "Benzinga (via Longbridge)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "Benzinga"
+   },
+   {
+    "url": "https://cryptocurrency.cv/article/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-2026-12-30",
+    "name": "Crypto Vision (Unchained)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "Unchained"
    }
   ],
   "gate_sources": [
@@ -137192,6 +137294,22 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://longbridge.com/en/news/310081876",
+    "name": "Benzinga (via Longbridge)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "Benzinga"
+   },
+   {
+    "url": "https://cryptocurrency.cv/article/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-2026-12-30",
+    "name": "Crypto Vision (Unchained)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "Unchained"
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -137229,6 +137347,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Benzinga (via Longbridge)",
+     "url": "https://longbridge.com/en/news/310081876",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Crypto Vision (Unchained)",
+     "url": "https://cryptocurrency.cv/article/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-2026-12-30",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -137257,6 +137389,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-30T10:35-05:00",
+    "headline": "21Shares adds its Ethereum Staking, Solana Staking and Dogecoin ETFs to its list of U.S. fund closures",
+    "summary": "21Shares will close nine of its 15 U.S. crypto ETFs, adding TETH, TSOL and TDOG to six funds announced Dec 23. The three stop trading Jan 28, 2027 and liquidate at the Feb 4 NAV. The nine funds held just under $29 million. Its bitcoin, XRP and Hyperliquid funds stay open.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "UNVERIFIED"
    }
   ],
@@ -137465,7 +137606,7 @@
   "market_significance": "Users cannot move funds off the platform; a halt after 'unusual activity' is a risk signal traders watch.",
   "trigger": "TokenPost/crypto.news reports; CEX.IO status page update at 10:30 AM ET",
   "content_created": false,
-  "publication_status": "HUMAN_REVIEW",
+  "publication_status": "USED_IN_DAILY",
   "related_story_ids": [],
   "updates": [
    {
@@ -137475,6 +137616,15 @@
     "new_development": false,
     "level": "IMPORTANT",
     "sources_added": 2,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-30T10:12-05:00",
+    "headline": "CEX.IO pauses deposits and withdrawals after unusual activity on one of its systems",
+    "summary": "And exchange CEX dot IO froze deposits and withdrawals after spotting unusual activity on one system.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -137644,12 +137794,24 @@
   "source_urls": [
    "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
    "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
-   "https://cointelegraph.com/news/what-happened-in-crypto-today"
+   "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+   "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+   "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit",
+   "https://en.cryptonomist.ch/2026/12/30/coinbase-solana-hack/",
+   "https://fxnewsgroup.com/forex-news/cryptocurrency/coinbase-provides-update-on-recent-incident-estimates-loss-at-87-5m/",
+   "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/"
   ],
   "source_names": [
    "TechRadar",
    "BleepingComputer",
-   "Cointelegraph"
+   "Cointelegraph",
+   "CoinDesk",
+   "Coinbase blog",
+   "Cryptonews",
+   "The Cryptonomist",
+   "FX News Group",
+   "CCN"
   ],
   "sources": [
    {
@@ -137670,6 +137832,48 @@
     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
     "name": "Cointelegraph",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+    "name": "Coinbase blog",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit",
+    "name": "Cryptonews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.cryptonomist.ch/2026/12/30/coinbase-solana-hack/",
+    "name": "The Cryptonomist",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fxnewsgroup.com/forex-news/cryptocurrency/coinbase-provides-update-on-recent-incident-estimates-loss-at-87-5m/",
+    "name": "FX News Group",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/",
+    "name": "CCN",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -137695,15 +137899,57 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+    "name": "Coinbase blog",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit",
+    "name": "Cryptonews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://en.cryptonomist.ch/2026/12/30/coinbase-solana-hack/",
+    "name": "The Cryptonomist",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fxnewsgroup.com/forex-news/cryptocurrency/coinbase-provides-update-on-recent-incident-estimates-loss-at-87-5m/",
+    "name": "FX News Group",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/",
+    "name": "CCN",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "TechRadar",
@@ -137725,6 +137971,48 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Coinbase blog",
+     "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
+    },
+    {
+     "name": "Cryptonews",
+     "url": "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Cryptonomist",
+     "url": "https://en.cryptonomist.ch/2026/12/30/coinbase-solana-hack/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "FX News Group",
+     "url": "https://fxnewsgroup.com/forex-news/cryptocurrency/coinbase-provides-update-on-recent-incident-estimates-loss-at-87-5m/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CCN",
+     "url": "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -137747,6 +138035,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-30T10:35-05:00",
+    "headline": "Coinbase puts its Christmas Day Solana deposit-bug loss at $87.5 million of corporate funds; says customer funds unaffected",
+    "summary": "In an update posted late Dec 29, Coinbase estimated it lost about $87.5 million of its own funds, about 1% of its cash, when an attacker exploited a bug in how it processed Solana deposits on Dec 25. The attacker closed and reopened a token account in one transaction to change its owner, getting credit for 298 fake deposits across 54 accounts. Coinbase says no customer funds were affected and its systems were not accessed; a fix went live the same morning.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 6,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -137777,7 +138074,13 @@
    "https://finance.yahoo.com/markets/crypto/articles/suspected-exploit-prompts-bittensor-halt-111037237.html",
    "https://blockonomi.com/bittensors-suspected-39m-hack-puts-quantum-upgrade-in-focus-as-wtao-plunges-77/",
    "https://en.bitcoinsistemi.com/bittensor-tao-attack-suspected-network-down-coinbase-suspends-trading/",
-   "https://www.chaincatcher.com/en/article/2316318"
+   "https://www.chaincatcher.com/en/article/2316318",
+   "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+   "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
+   "https://www.tokenpost.com/news/technology/84109",
+   "https://www.kucoin.com/news/flash/bittensor-to-compensate-affected-users-with-tao-funds-sent-via-cross-chain-bridge-unrecoverable",
+   "https://cryptoticker.io/en/bittensor-halts-blockchain-crypto-news-39-million-tao/",
+   "https://github.com/RaoFoundation/subtensor/pull/3606"
   ],
   "source_names": [
    "Cointelegraph",
@@ -137785,7 +138088,13 @@
    "Yahoo Finance (Unchained)",
    "Blockonomi",
    "Bitcoin Sistemi",
-   "ChainCatcher (Coinbase status)"
+   "ChainCatcher (Coinbase status)",
+   "CoinDesk",
+   "Cryptonews",
+   "TokenPost",
+   "KuCoin News (ChainCatcher)",
+   "CryptoTicker",
+   "Subtensor GitHub PR 3606"
   ],
   "sources": [
    {
@@ -137831,6 +138140,49 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
+    "name": "Cryptonews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/technology/84109",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/bittensor-to-compensate-affected-users-with-tao-funds-sent-via-cross-chain-bridge-unrecoverable",
+    "name": "KuCoin News (ChainCatcher)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "ChainCatcher"
+   },
+   {
+    "url": "https://cryptoticker.io/en/bittensor-halts-blockchain-crypto-news-39-million-tao/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://github.com/RaoFoundation/subtensor/pull/3606",
+    "name": "Subtensor GitHub PR 3606",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "gate_sources": [
@@ -137877,15 +138229,58 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
+    "name": "Cryptonews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.tokenpost.com/news/technology/84109",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/flash/bittensor-to-compensate-affected-users-with-tao-funds-sent-via-cross-chain-bridge-unrecoverable",
+    "name": "KuCoin News (ChainCatcher)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "origin": "ChainCatcher"
+   },
+   {
+    "url": "https://cryptoticker.io/en/bittensor-halts-blockchain-crypto-news-39-million-tao/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://github.com/RaoFoundation/subtensor/pull/3606",
+    "name": "Subtensor GitHub PR 3606",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "Cointelegraph",
@@ -137928,6 +138323,48 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cryptonews",
+     "url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/84109",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin News (ChainCatcher)",
+     "url": "https://www.kucoin.com/news/flash/bittensor-to-compensate-affected-users-with-tao-funds-sent-via-cross-chain-bridge-unrecoverable",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/bittensor-halts-blockchain-crypto-news-39-million-tao/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Subtensor GitHub PR 3606",
+     "url": "https://github.com/RaoFoundation/subtensor/pull/3606",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (known official domain); not opened, so it doesn't count"
     }
    ]
   },
@@ -137940,7 +138377,17 @@
   "content_created": true,
   "publication_status": "DRAFTED",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-30T10:35-05:00",
+    "headline": "Bittensor co-founder blames a RISC Zero flaw for the TAO exploit, says about 91,000 TAO recovered and pledges to repay users in TAO",
+    "summary": "Bittensor co-founder Const said on Discord that evidence points to a vulnerability in upstream RISC Zero proof software used in the chain's post-quantum key migration, not Bittensor's core code. About 230,000 TAO (about $36 million) moved from six taken-over accounts; about 91,000 TAO has been recovered and roughly 159,000 left via bridges. He pledged voluntary restitution in TAO over the coming weeks. The chain is still halted; developers pushed patches disabling proof-based migrations and moved the planned restart to 17:30 UTC. TAO is down about 10% in 24 hours.",
+    "new_development": true,
+    "level": "IMPORTANT",
+    "sources_added": 6,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [
    "6b34f816066df54c827ab2c7",
    "6b34f8161ce30ac4b7e154a5",
@@ -138151,6 +138598,149 @@
   ],
   "market_significance": "Prediction-market legal fight continues",
   "trigger": "The Block Dec 29 8:07 PM ET",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_e24bb1",
+  "headline": "Binance logs about $1.9 billion of net stablecoin inflows in December, its most since March",
+  "summary": "Binance's stablecoin reserves rose 8% in 30 days back above $34 billion after a 25% drop in November, while total stablecoin market cap is down about $30 billion since April.",
+  "detected_at": "2026-12-30T10:35-05:00",
+  "active_since": "2026-12-30T10:35-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "USDT",
+   "USDC",
+   "BNB"
+  ],
+  "event_type": "market_move",
+  "event_time": "2026-12-30T06:59-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/binance-stablecoin-inflows-nine-month-high-dec-2026"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/binance-stablecoin-inflows-nine-month-high-dec-2026",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/binance-stablecoin-inflows-nine-month-high-dec-2026",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/binance-stablecoin-inflows-nine-month-high-dec-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: On-chain data point"
+  ],
+  "market_significance": "Possible dry powder on the largest exchange",
+  "trigger": "crypto.news",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_a7c63f",
+  "headline": "Fed releases minutes of its December meeting at 2 p.m. ET today, after a December rate hike to 4.00-4.25%",
+  "summary": "The Federal Reserve publishes minutes of its December 9 meeting, where it raised rates by a quarter point, at 2 p.m. ET Dec 30. Traders are watching with the 10-year Treasury yield above 5.1%.",
+  "detected_at": "2026-12-30T10:35-05:00",
+  "active_since": "2026-12-30T10:35-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "macro",
+  "event_time": "2026-12-30T14:00-05:00",
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/why-bitcoin-price-down-today"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/why-bitcoin-price-down-today",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/why-bitcoin-price-down-today",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-bitcoin-price-down-today",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Expected event, not yet happened"
+  ],
+  "market_significance": "Rate outlook weighs on crypto",
+  "trigger": "crypto.news market report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
