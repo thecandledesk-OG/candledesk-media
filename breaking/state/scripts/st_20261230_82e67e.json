@@ -1,0 +1,49 @@
+{
+ "story_id": "st_20261230_82e67e",
+ "date_label": "DEC 30",
+ "headline": "Trump signs DEATH BETS Act on prediction markets",
+ "sources": [
+  {"name": "White House", "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"},
+  {"name": "The Block", "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"}
+ ],
+ "scenes": [
+  {
+   "beat": "hook",
+   "who": "ledger",
+   "vo": "The first federal law aimed at prediction markets was just signed. Here's what changed.",
+   "chunks": ["*First federal law*", "On prediction markets", "Here's what changed"]
+  },
+  {
+   "beat": "what_happened",
+   "who": "ledger",
+   "vo": "The White House says President Trump signed the Death Bets Act on Wednesday. Prediction markets registered with the CFTC can no longer list contracts on war, assassination, terrorism, or a person's death.",
+   "chunks": ["*DEATH BETS Act* signed", "No *war* contracts", "No *death* contracts"],
+   "stat": {"label": "Sources", "text": "White House · The Block"}
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "bruno",
+   "vo": "Here's why traders are watching it. After months of insider betting cases on war and strike markets, Congress drew a clear federal line on what these platforms can offer.",
+   "chunks": ["Insider betting *cases*", "A *clear federal line*", "On what's allowed"]
+  },
+  {
+   "beat": "why_it_matters",
+   "who": "ursa",
+   "vo": "The catch. Gaming groups opposed it, saying it strengthens the CFTC's hand over sports contracts. Sponsor Adam Schiff says the wording is narrow and won't reach sports.",
+   "chunks": ["Gaming groups *object*", "*Sports* contracts?", "Sponsor says *no*"]
+  },
+  {
+   "beat": "watch_next",
+   "who": "moby",
+   "vo": "Here's what happens next. Watch how Kalshi and Polymarket adjust their listings, and how the CFTC applies the new limits.",
+   "chunks": ["*Kalshi* · *Polymarket*", "Listings *change*?", "CFTC *enforcement*"]
+  },
+  {
+   "beat": "cta",
+   "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"
+  }
+ ]
+}

@@ -137276,7 +137276,8 @@
    "https://longbridge.com/en/news/310081876",
    "https://cryptocurrency.cv/article/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-2026-12-30",
    "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-   "https://crypto.news/21shares-etfs-ethereum-solana-dogecoin-closure"
+   "https://crypto.news/21shares-etfs-ethereum-solana-dogecoin-closure",
+   "https://thestreet.com/crypto/markets/major-crypto-etf-issuer-is-closing-most-of-its-u-s-funds"
   ],
   "source_names": [
    "Wiseek (filing summary)",
@@ -137286,7 +137287,8 @@
    "Benzinga (via Longbridge)",
    "Crypto Vision (Unchained)",
    "Decrypt",
-   "crypto.news"
+   "crypto.news",
+   "TheStreet"
   ],
   "sources": [
    {
@@ -137346,6 +137348,13 @@
     "kind": "other",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://thestreet.com/crypto/markets/major-crypto-etf-issuer-is-closing-most-of-its-u-s-funds",
+    "name": "TheStreet",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -137406,6 +137415,13 @@
     "kind": "other",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://thestreet.com/crypto/markets/major-crypto-etf-issuer-is-closing-most-of-its-u-s-funds",
+    "name": "TheStreet",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "UNVERIFIED",
@@ -137471,6 +137487,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "TheStreet",
+     "url": "https://thestreet.com/crypto/markets/major-crypto-etf-issuer-is-closing-most-of-its-u-s-funds",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -137524,6 +137547,15 @@
     "headline": "21Shares is closing its Dogecoin, Ethereum Staking and Solana Staking ETFs; last trading day January 28",
     "summary": "21Shares will close TDOG, TETH and TSOL, calling it a routine review of its U.S. products. Last trading day is January 28, 2027, with liquidation at net asset value on February 4.",
     "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-30T19:24-05:00",
+    "headline": "21Shares is now closing 9 of its 15 U.S. crypto ETFs",
+    "summary": "TheStreet tallies the Dec 23 and Dec 29 announcements: 21Shares, now owned by FalconX, is closing 9 of 15 U.S. funds, including the Ethereum Staking, Solana Staking and Dogecoin ETFs.",
+    "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
@@ -139114,6 +139146,470 @@
   ],
   "market_significance": "Korea is one of the biggest crypto trading markets; decision shapes won-stablecoin and exchange competition.",
   "trigger": "crypto.news front page",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_82e67e",
+  "headline": "Trump signs the DEATH BETS Act, banning CFTC-registered prediction markets from listing contracts on war, assassination, terrorism or a person's death",
+  "summary": "The White House lists S. 4035, the DEATH BETS Act, among 65 bills the president signed into law on December 30. The four-page law amends the Commodity Exchange Act so CFTC-registered prediction markets cannot list contracts tied to war, U.S. military action, assassination, terrorism or an individual's death. Sponsor Sen. Adam Schiff calls it the first prediction-market bill of this Congress; gaming groups opposed it, saying it reinforces CFTC authority over sports contracts.",
+  "detected_at": "2026-12-30T19:24-05:00",
+  "active_since": "2026-12-30T19:24-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2026-12-30T14:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+   "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+  ],
+  "source_names": [
+   "White House",
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+    "name": "White House",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+    "name": "White House",
+    "kind": "primary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": true,
+   "score": 1.0,
+   "reason": "2 independent credible sources confirm it (incl. a primary source)",
+   "sources_checked": [
+    {
+     "name": "White House",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+     "category": "primary",
+     "counts": true,
+     "note": "primary (known official domain)"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: First federal law regulating prediction markets, signed today; directly sets what platforms like Kalshi and Polymarket's U.S. arm may list"
+  ],
+  "market_significance": "Sets a federal limit on event contracts after months of insider-betting controversies on war and strike markets",
+  "trigger": "The Block report and White House list of signed bills, Dec 30",
+  "content_created": true,
+  "publication_status": "DRAFTED",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [
+   "6b35a1d82d966fc1e3e88e8c"
+  ],
+  "needs_followup": false,
+  "post_tiktok": "6b35a1d81ce30ac4b732c6cb",
+  "post_instagram": "6b35a1d92d966fc1e3e88e8f",
+  "video_url": "https://raw.githubusercontent.com/thecandledesk-OG/candledesk-media/breaking-media/breaking/2026-12-30-st_20261230_82e67e.mp4"
+ },
+ {
+  "id": "st_20261230_a8d83b",
+  "headline": "New York's NYDFS adopts stablecoin rules it says meet GENIUS Act standards, effective January 18, 2027",
+  "summary": "New York's financial regulator adopted stablecoin rules aligned with the federal GENIUS Act, including reserve custody limits and risk-management requirements. They take effect January 18, 2027, with a one-year transition for existing issuers.",
+  "detected_at": "2026-12-30T19:24-05:00",
+  "active_since": "2026-12-30T19:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "USDC",
+   "USDT"
+  ],
+  "event_type": "regulatory",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+   "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: State-level rule alignment ahead of an already-scheduled federal rollout"
+  ],
+  "market_significance": "Clarifies rules for New York-chartered issuers",
+  "trigger": "CoinDesk and The Block reports",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_8d099a",
+  "headline": "Bitcoin climbs back to about $50,000 after the hawkish Fed minutes, up roughly 4%; ether up about 4%, XRP and SOL up 1-2%",
+  "summary": "Price tickers on CoinDesk show bitcoin near $50,070, up about 4%, ether near $1,600, up about 4%, XRP near $0.75 and SOL near $60, up 1-2%, on Wednesday evening, after Fed minutes showed nearly all officials open to more hikes.",
+  "detected_at": "2026-12-30T19:24-05:00",
+  "active_since": "2026-12-30T19:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": 4
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/",
+   "https://fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead"
+  ],
+  "source_names": [
+   "CoinDesk prices",
+   "Motley Fool"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/",
+    "name": "CoinDesk prices",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead",
+    "name": "Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/",
+    "name": "CoinDesk prices",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead",
+    "name": "Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk prices",
+     "url": "https://www.coindesk.com/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Motley Fool",
+     "url": "https://fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Moves are well under the 7% BTC threshold",
+   "price rule: BTC moved 4.0% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "Bitcoin back at a round level it has failed to hold several times this month",
+  "trigger": "Price tickers",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_88ee17",
+  "headline": "Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
+  "summary": "Buterin described how Ethereum plans to move users to quantum-safe wallets largely behind the scenes. Separately, Lido's committee approved a 21-day pause on new node operator registrations and validator keys ahead of the quantum work, with a governance vote from January 4; stETH rewards are unaffected.",
+  "detected_at": "2026-12-30T19:24-05:00",
+  "active_since": "2026-12-30T19:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "ETH"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+   "https://thecryptobasic.com/2026/12/30/tcb-daily-edition-what-happened-in-crypto-on-december-30-2026/"
+  ],
+  "source_names": [
+   "The Block",
+   "The Crypto Basic"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/30/tcb-daily-edition-what-happened-in-crypto-on-december-30-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2026/12/30/tcb-daily-edition-what-happened-in-crypto-on-december-30-2026/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/30/tcb-daily-edition-what-happened-in-crypto-on-december-30-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Plans and proposals, nothing live yet"
+  ],
+  "market_significance": "Part of the industry-wide quantum push",
+  "trigger": "The Block report; The Crypto Basic roundup",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-30T19:24-05:00",
+    "headline": "Smaller Dec 30 updates: Binance says it recovered $520 million of mis-sent funds in 2026, Bithumb plans a USDT market from January 6, Kazakhstan exchange approves a tenge stablecoin",
+    "summary": "Binance's annual letter says it recovered $520 million for over 50,000 users who sent funds to wrong addresses. Bithumb plans a zero-fee USDT market from January 6 for ten assets including BTC, ETH and XRP. KASE approved rules for a tenge-backed stablecoin, QZKZT. XRP open interest is near its lowest since December 2024 per CryptoQuant.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261230_95a334",
+  "headline": "Bitcoin developers update the Waystone quantum upgrade proposal as 'rough consensus' comes into view",
+  "summary": "CoinDesk reports Bitcoin developers updated the initial Waystone quantum-upgrade proposal, with rough consensus in sight. It is a proposal, not an activated change.",
+  "detected_at": "2026-12-30T19:24-05:00",
+  "active_since": "2026-12-30T19:24-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "protocol_upgrade",
+  "event_time": null,
+  "scheduled_event": true,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+  ],
+  "source_names": [
+   "CoinDesk"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; not opened, so it doesn't count"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Proposal stage only"
+  ],
+  "market_significance": "Bitcoin's quantum roadmap",
+  "trigger": "CoinDesk report",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
