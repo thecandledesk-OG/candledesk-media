@@ -137559,6 +137559,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-31T07:21-05:00",
+    "headline": "21Shares to close its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) ETFs; last trading day January 28, 2027",
+    "summary": "21Shares is liquidating three US ETFs after what it calls a routine product review. Last trading day is Jan 28, 2027; remaining holders are cashed out at NAV on Feb 4, 2027.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
    }
   ],
   "posts": [],
@@ -138159,6 +138168,15 @@
     "level": "IMPORTANT",
     "sources_added": 0,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T07:21-05:00",
+    "headline": "Coinbase confirms the Christmas Day Solana deposit bug cost it $87.5 million in corporate funds; says no customer funds affected",
+    "summary": "Coinbase's postmortem puts the loss at $87.5 million of corporate funds. An attacker exploited a bug in its Solana deposit software to withdraw against deposits Coinbase never received. Coinbase says no customer funds or accounts were affected and no one gained unauthorized system access.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [
@@ -138201,7 +138219,8 @@
    "https://cryptoticker.io/en/bittensor-halts-blockchain-crypto-news-39-million-tao/",
    "https://github.com/RaoFoundation/subtensor/pull/3606",
    "https://finwire.io/news/crypto-news/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole",
-   "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/"
+   "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/",
+   "https://cryptoticker.io/en/crypto-market-december-31-2026/"
   ],
   "source_names": [
    "Cointelegraph",
@@ -138217,7 +138236,8 @@
    "CryptoTicker",
    "Subtensor GitHub PR 3606",
    "Finwire (CryptoPotato)",
-   "CryptoPotato"
+   "CryptoPotato",
+   "CryptoTicker"
   ],
   "sources": [
    {
@@ -138320,6 +138340,14 @@
     "kind": "other",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T06:13Z"
    }
   ],
   "gate_sources": [
@@ -138423,6 +138451,14 @@
     "kind": "other",
     "checked": false,
     "confirms": false
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T06:13Z"
    }
   ],
   "verification_status": "VERIFIED",
@@ -138530,6 +138566,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -138567,6 +138610,15 @@
     "summary": "About 230,000 TAO (roughly $36 million) moved in the exploit; co-founder Const says about 91,000 TAO was recovered and he will personally restitute users in TAO over the coming weeks. The chain had produced no blocks since 06:22 UTC Dec 30; restart was moved to 17:30 UTC.",
     "new_development": true,
     "level": "IMPORTANT",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T07:21-05:00",
+    "headline": "Bittensor co-founder pledges to replace affected users' TAO after about $39 million drained; 91,000 TAO said to be secured",
+    "summary": "Co-founder Jacob Steeves pledged to replace affected TAO in the coming weeks, saying 91,000 TAO is secured and 159,000 TAO left the chain. He attributes the bug to a RISC Zero vulnerability (unconfirmed). Network stability not yet confirmed.",
+    "new_development": true,
+    "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
    }
@@ -139372,14 +139424,16 @@
    "https://fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead",
    "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
    "https://www.benzinga.com/crypto/cryptocurrency/26/12/64522248/bitcoin-ethereum-xrp-dogecoin-crypto-market-16",
-   "https://www.zerohedge.com/crypto/bitcoin-soars-above-51000-rival-developers-agree-quantum-fix"
+   "https://www.zerohedge.com/crypto/bitcoin-soars-above-51000-rival-developers-agree-quantum-fix",
+   "https://cryptoticker.io/en/crypto-market-december-31-2026/"
   ],
   "source_names": [
    "CoinDesk prices",
    "Motley Fool",
    "Cointelegraph",
    "Benzinga",
-   "ZeroHedge"
+   "ZeroHedge",
+   "CryptoTicker"
   ],
   "sources": [
    {
@@ -139416,6 +139470,14 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T06:13Z"
    }
   ],
   "gate_sources": [
@@ -139453,6 +139515,14 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+    "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T06:13Z"
    }
   ],
   "verification_status": "VERIFIED",
@@ -139497,6 +139567,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -139517,6 +139594,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 3,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T07:21-05:00",
+    "headline": "Bitcoin tops $51,000, up about 5-6% in 24 hours, as roughly $425 million in liquidations hit mostly short positions; ether up about 7%",
+    "summary": "Bitcoin briefly topped $51,600 overnight and traded near $51,000, up roughly 5-6% in 24 hours. CoinGlass data cited by Cointelegraph shows $424.8 million in liquidations, 82.4% shorts. Ether rose about 7% to near $1,640, SOL about 3.5% to $61, XRP about 3% to $0.77. No single confirmed trigger; Cointelegraph points to quantum-upgrade developments. Fear and Greed index still in extreme fear.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -139721,14 +139807,16 @@
    "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
    "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
    "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-   "https://cryptobriefing.com/nsa-names-four-cryptographic-algorithms-upgrade/"
+   "https://cryptobriefing.com/nsa-names-four-cryptographic-algorithms-upgrade/",
+   "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072"
   ],
   "source_names": [
    "NSA",
    "Cointelegraph",
    "Gizmodo",
    "The Hacker News",
-   "Crypto Briefing"
+   "Crypto Briefing",
+   "The Block"
   ],
   "sources": [
    {
@@ -139765,6 +139853,14 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T02:42-05:00"
    }
   ],
   "gate_sources": [
@@ -139802,15 +139898,23 @@
     "kind": "other",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T02:42-05:00"
    }
   ],
-  "verification_status": "UNVERIFIED",
+  "verification_status": "VERIFIED",
   "verification": {
-   "status": "UNVERIFIED",
-   "independent_sources": 1,
+   "status": "VERIFIED",
+   "independent_sources": 2,
    "has_primary": false,
-   "score": 0.4,
-   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "NSA",
@@ -139846,6 +139950,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -139855,9 +139966,19 @@
   "market_significance": "Puts a dated timeline on moving off sub-384-bit curves; crypto relevance is by inference (secp256k1 not named).",
   "trigger": "NSA joint statement, Dec 30 afternoon",
   "content_created": false,
-  "publication_status": "BLOCKED_UNVERIFIED",
+  "publication_status": "DEMOTED_TO_DAILY",
   "related_story_ids": [],
-  "updates": [],
+  "updates": [
+   {
+    "at": "2026-12-31T07:21-05:00",
+    "headline": "NSA, CISA, NIST, ODNI and ONCD follow-up statement urges faster post-quantum migration; names P-256, Ed25519 and other prime-field curves below P-384",
+    "summary": "The Dec 30 USG follow-up joint statement on post-quantum cryptography says recent mathematical discoveries by frontier AI labs pose a risk to some traditional public-key cryptography and asks for migration with increased urgency. DSA, deprecated Diffie-Hellman groups and pairing-based curves should be mitigated immediately; other prime-field elliptic curves except P-384 and P-521 (examples ECDSA P-256, Ed25519) should be transitioned quickly. The NSA page gives no specific deadline and does not say any attack is underway. Bitcoin's secp256k1 is not named but is a prime-field curve.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   }
+  ],
   "posts": [],
   "needs_followup": false
  },
