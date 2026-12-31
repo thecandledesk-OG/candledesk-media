@@ -139626,7 +139626,9 @@
    "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/",
    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-tops-51-000-134300355.html",
    "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026"
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
+   "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026",
+   "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/"
   ],
   "source_names": [
    "CoinDesk prices",
@@ -139639,7 +139641,9 @@
    "The Crypto Times",
    "Yahoo Finance (CryptoProwl)",
    "CoinDesk",
-   "KuCoin daily report"
+   "KuCoin daily report",
+   "The Company Chronicle",
+   "Eurasia Business News"
   ],
   "sources": [
    {
@@ -139716,6 +139720,20 @@
    {
     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
     "name": "KuCoin daily report",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/",
+    "name": "Eurasia Business News",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -139796,6 +139814,20 @@
    {
     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
     "name": "KuCoin daily report",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026",
+    "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/",
+    "name": "Eurasia Business News",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -139885,6 +139917,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -139929,6 +139975,15 @@
     "at": "2026-12-31T13:23-05:00",
     "headline": "Bitcoin tops $51,000, up about 5% in 24 hours as roughly $350 million of short bets are liquidated; ether up about 4-7%, XRP and SOL up 1-3%",
     "summary": "Bitcoin pushed above fifty-one thousand dollars overnight, passing its Christmas high, as short liquidations fed the rally after the hawkish Fed minutes. Ether reached about $1,645, its highest since Dec 3. XRP and SOL rose 1-3%. Fear & Greed rose from 10 to 19.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T16:18-05:00",
+    "headline": "Bitcoin holds near $51,000 into year-end, up about 4-5% in 24 hours as U.S. stocks fall on Iran strike reports; ether up about 4%, SOL up about 3.5%, XRP under 1%",
+    "summary": "Bitcoin traded around $50,900-51,000 on New Year's Eve, up roughly 4-5% in 24 hours, while the Dow, S&P 500 and Nasdaq fell about 1% on reports that President Trump is considering new strikes on Iran. Ether rose about 4% to $1,640, solana about 3.5% and XRP under 1%.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
@@ -140675,6 +140730,170 @@
   ],
   "market_significance": "Practical wallet-safety lesson: update Android, avoid sideloaded apps.",
   "trigger": "The Block",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261231_4600f6",
+  "headline": "US spot bitcoin ETFs end 2026 with about $7.4 billion of net outflows, their first losing year since launch",
+  "summary": "SoSoValue data show US spot bitcoin ETFs lost roughly $7.3-7.4 billion net in 2026, the first annual outflow since the funds launched in 2024. November's record $6.2 billion outflow drove most of it; the funds drew about $53 million on Dec 30.",
+  "detected_at": "2026-12-31T16:18-05:00",
+  "active_since": "2026-12-31T16:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC"
+  ],
+  "event_type": "etf",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://beincrypto.com/wall-street-bitcoin-etf-outflows-2026",
+   "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026"
+  ],
+  "source_names": [
+   "BeInCrypto",
+   "Cointelegraph"
+  ],
+  "sources": [
+   {
+    "url": "https://beincrypto.com/wall-street-bitcoin-etf-outflows-2026",
+    "name": "BeInCrypto",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://beincrypto.com/wall-street-bitcoin-etf-outflows-2026",
+    "name": "BeInCrypto",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "BeInCrypto",
+     "url": "https://beincrypto.com/wall-street-bitcoin-etf-outflows-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Year-end flow tally; no new regulatory or market-moving event."
+  ],
+  "market_significance": "Context for the yearly recap",
+  "trigger": "year-end ETF flow reports",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261231_7679a8",
+  "headline": "Best and worst crypto stocks of 2026: Riot up about 20% while Coinbase and Strategy fall about 60%",
+  "summary": "The Block's year-end review: Riot Platforms rose about 20% in 2026, while Gemini fell more than 90%, American Bitcoin 84%, Strategy over 60%, Coinbase 60%, MARA 55% and Circle about 48%.",
+  "detected_at": "2026-12-31T16:18-05:00",
+  "active_since": "2026-12-31T16:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "BTC",
+   "OTHER"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Year-end recap, no new event."
+  ],
+  "market_significance": "Recap material",
+  "trigger": "The Block year-end review",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
