@@ -134627,7 +134627,10 @@
    "https://au.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-4857394",
    "https://cryptoticker.io/en/crypto-market-december-30-2026/",
    "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-   "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes"
+   "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+   "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
+   "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026"
   ],
   "source_names": [
    "The Block",
@@ -134639,7 +134642,10 @@
    "Investing.com",
    "CryptoTicker",
    "CoinDesk",
-   "Cointelegraph"
+   "Cointelegraph",
+   "crypto.news",
+   "CryptoTicker",
+   "KuCoin"
   ],
   "sources": [
    {
@@ -134708,6 +134714,27 @@
    {
     "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
     "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+    "name": "CryptoTicker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
+    "name": "KuCoin",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -134780,6 +134807,27 @@
    {
     "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
     "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
+    "name": "crypto.news",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+    "name": "CryptoTicker",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
+    "name": "KuCoin",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -134862,6 +134910,27 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -134968,6 +135037,51 @@
     "at": "2026-12-30T16:23-05:00",
     "headline": "Bitcoin edges up about 1.5% toward $49,000 around the Fed minutes; ether up about 1%, XRP and SOL slightly lower",
     "summary": "Bitcoin traded above $49,000 after the Wall Street open, up about 1.5% on the day. Ether near $1,560 up about 1%; XRP near 74 cents and SOL near $59 each down under 1%. Starknet gained about 13% and Aave slipped under $90.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T10:12-05:00",
+    "headline": "Bitcoin jumps about 7% back above $51,000",
+    "summary": "Here's what moved the chain today. Bitcoin jumped seven percent, back above fifty-one thousand.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T10:12-05:00",
+    "headline": "About $350 million in bitcoin shorts liquidated in a day",
+    "summary": "Green candles only! Three hundred fifty million in bitcoin shorts got squeezed out in a day!",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T10:12-05:00",
+    "headline": "Hawkish Fed minutes; Fear and Greed index at 19",
+    "summary": "Check the yields first. Fed minutes stayed hawkish, and Fear and Greed is only nineteen.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T10:12-05:00",
+    "headline": "Spot bitcoin ETFs net +$53.2 million on Dec 30; Fidelity FBTC +$56.7 million, BlackRock IBIT -$8.7 million",
+    "summary": "Psst... Fidelity's bitcoin fund pulled in nearly fifty-seven million dollars, while BlackRock's saw outflows.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T10:12-05:00",
+    "headline": "Bittensor halts its chain after about $39 million in TAO drained",
+    "summary": "And Bittensor halted its chain after hackers drained almost forty million dollars in TAO.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
@@ -138621,6 +138735,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T10:20-05:00",
+    "headline": "Bittensor co-founder says he will personally replace affected users' TAO; 91,000 TAO secured, 159,000 left the chain",
+    "summary": "Jacob Steeves says he will make affected users whole in the coming weeks and blames a RISC Zero vulnerability (not independently confirmed). Chainalysis links the attacker to the SynFutures attack. TAO about $154, down 14% in a day.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [
@@ -139425,7 +139548,10 @@
    "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
    "https://www.benzinga.com/crypto/cryptocurrency/26/12/64522248/bitcoin-ethereum-xrp-dogecoin-crypto-market-16",
    "https://www.zerohedge.com/crypto/bitcoin-soars-above-51000-rival-developers-agree-quantum-fix",
-   "https://cryptoticker.io/en/crypto-market-december-31-2026/"
+   "https://cryptoticker.io/en/crypto-market-december-31-2026/",
+   "https://www.coindesk.com/price/bitcoin",
+   "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-tops-51-000-134300355.html"
   ],
   "source_names": [
    "CoinDesk prices",
@@ -139433,7 +139559,10 @@
    "Cointelegraph",
    "Benzinga",
    "ZeroHedge",
-   "CryptoTicker"
+   "CryptoTicker",
+   "CoinDesk",
+   "The Crypto Times",
+   "Yahoo Finance (CryptoProwl)"
   ],
   "sources": [
    {
@@ -139478,6 +139607,27 @@
     "checked": true,
     "confirms": true,
     "published": "2026-12-31T06:13Z"
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-tops-51-000-134300355.html",
+    "name": "Yahoo Finance (CryptoProwl)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "gate_sources": [
@@ -139523,15 +139673,36 @@
     "checked": true,
     "confirms": true,
     "published": "2026-12-31T06:13Z"
+   },
+   {
+    "url": "https://www.coindesk.com/price/bitcoin",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/",
+    "name": "The Crypto Times",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-tops-51-000-134300355.html",
+    "name": "Yahoo Finance (CryptoProwl)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "CoinDesk prices",
@@ -139574,6 +139745,27 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/price/bitcoin",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Yahoo Finance (CryptoProwl)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-tops-51-000-134300355.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -139603,6 +139795,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T10:20-05:00",
+    "headline": "Bitcoin holds near $50,500, up about 3.5% in 24 hours after briefly topping $51,600; about $425 million liquidated, mostly shorts",
+    "summary": "BTC $50,527, +3.45% 24h (CoinDesk, 10:18 ET); ether about +3.8%; total market +3.4% to about $1.92T; CoinGlass shows about $424.8M liquidated in 24h, 82% shorts. Fear and Greed 19.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 3,
     "verification": "VERIFIED"
    }
   ],
@@ -139977,6 +140178,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T10:20-05:00",
+    "headline": "The Block: NSA, CISA, NIST, ODNI and ONCD follow-up notice urges urgent post-quantum migration for elliptic-curve algorithms",
+    "summary": "Same joint follow-up statement already recorded on Dec 30: mitigate DSA, deprecated Diffie-Hellman groups and pairing-based curves immediately; move off P-256, Ed25519 and similar curves quickly.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -140045,6 +140255,256 @@
   ],
   "market_significance": "Minor fixes.",
   "trigger": "scheduled activation",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261231_be3395",
+  "headline": "Privacy coins lead the year-end bounce: Zcash tops $1,000 for the first time since November 12, Dash jumps over 20%",
+  "summary": "Zcash climbed back above $1,000 (about $1,042) after a 12% jump on Dec 30, and Dash rose more than 20% to about $36 overnight, per CoinDesk. The US Zcash ETF took in $27.67M on the day. Moves were measured early Dec 31 UTC; current 24h figures not confirmed.",
+  "detected_at": "2026-12-31T10:20-05:00",
+  "active_since": "2026-12-31T10:20-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "market_move",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+   "https://www.analyticsinsight.net/news/crypto-news-today-bitcoin-inflow-zcash-tops-us1000-hashkey-moves-us510m-in-btc-and-eth"
+  ],
+  "source_names": [
+   "CoinDesk",
+   "Analytics Insight"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T04:39:00Z"
+   },
+   {
+    "url": "https://www.analyticsinsight.net/news/crypto-news-today-bitcoin-inflow-zcash-tops-us1000-hashkey-moves-us510m-in-btc-and-eth",
+    "name": "Analytics Insight",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+    "name": "CoinDesk",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T04:39:00Z"
+   },
+   {
+    "url": "https://www.analyticsinsight.net/news/crypto-news-today-bitcoin-inflow-zcash-tops-us1000-hashkey-moves-us510m-in-btc-and-eth",
+    "name": "Analytics Insight",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Analytics Insight",
+     "url": "https://www.analyticsinsight.net/news/crypto-news-today-bitcoin-inflow-zcash-tops-us1000-hashkey-moves-us510m-in-btc-and-eth",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small-cap privacy-coin rally; not a major asset, and the 20% Dash figure is from about 04:00 UTC, not a current 24h reading."
+  ],
+  "market_significance": "Sector rotation into privacy coins during a thin year-end market.",
+  "trigger": "CoinDesk market wrap",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [
+   {
+    "at": "2026-12-31T10:20-05:00",
+    "headline": "HashKey moves about $510 million in BTC and ETH in first phase of cold-wallet migration",
+    "summary": "HashKey moved about 80,000 ETH and 8,000 BTC between internal addresses on Dec 30 as part of a planned cold-wallet migration.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
+   }
+  ],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261231_1d1f2f",
+  "headline": "Cambodia detains North Korean man over fraud and laundering tied to about $1.2 billion in bitcoin transfers",
+  "summary": "A Phnom Penh court put 25-year-old North Korean Tong Kang Ryok in pre-trial detention on online fraud, money laundering and forged-document charges. He allegedly made 1,154 transactions involving 12,888.94 BTC (about $1.21B) over 19 months; police seized $768,136 and two vehicles.",
+  "detected_at": "2026-12-31T10:20-05:00",
+  "active_since": "2026-12-31T10:20-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.75,
+  "assets": [
+   "BTC",
+   "OTHER"
+  ],
+  "event_type": "legal",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T09:13:00Z"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T09:13:00Z"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Law-enforcement case; single outlet citing a local newspaper; no market impact."
+  ],
+  "market_significance": "Adds to the record year of North Korea-linked crypto crime.",
+  "trigger": "The Block regulation feed",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261231_c0ec44",
+  "headline": "Kaspersky flags a fake Android VPN app that can steal crypto wallet private keys",
+  "summary": "The malware spreads as an APK through phishing sites for VPN seekers and exploits CVE-2026-43284, patched in Google's November 2026 update. It can gain root access, read SMS, record the screen and overlay fake login pages.",
+  "detected_at": "2026-12-31T10:20-05:00",
+  "active_since": "2026-12-31T10:20-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": null,
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T14:53:00Z"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2026-12-31T14:53:00Z"
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Security advisory; no confirmed losses."
+  ],
+  "market_significance": "Practical wallet-safety lesson: update Android, avoid sideloaded apps.",
+  "trigger": "The Block",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
