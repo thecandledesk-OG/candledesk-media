@@ -136157,6 +136157,15 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2027-01-01T07:28-05:00",
+    "headline": "Sen. Blumenthal presses Polymarket CEO over suspicious bets placed before US strikes on Cuba",
+    "summary": "Senator Richard Blumenthal wrote to Polymarket's CEO about accounts that bet on a US strike on Cuba before it was announced, per The Block.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "UNVERIFIED"
    }
   ],
   "posts": [],
@@ -138867,6 +138876,15 @@
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2027-01-01T07:28-05:00",
+    "headline": "Bittensor foundation says developers failed to apply a security fix before the 229,000 TAO theft",
+    "summary": "Follow-up on the Bittensor chain halt: the foundation says a known security fix had not been applied before about 229,000 TAO were stolen, per The Block.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [
@@ -139680,7 +139698,9 @@
    "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026",
    "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/",
    "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/",
-   "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike"
+   "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike",
+   "https://www.marketalleys.com/post/marketalleys-daily-brief-2027-01-01",
+   "https://thecryptobasic.com/2027/01/01/crypto-price-analysis-btc-xrp-cc-ena-and-hype-jan-1-bitcoin-ends-2026-at-49331-after-losing-51000-as-xrp-barely-holds-0-73879/"
   ],
   "source_names": [
    "CoinDesk prices",
@@ -139697,7 +139717,9 @@
    "The Company Chronicle",
    "Eurasia Business News",
    "The Motley Fool",
-   "CNN"
+   "CNN",
+   "MarketAlleys (CoinGecko data)",
+   "The Crypto Basic"
   ],
   "sources": [
    {
@@ -139804,6 +139826,20 @@
     "name": "CNN",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2027-01-01",
+    "name": "MarketAlleys (CoinGecko data)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2027/01/01/crypto-price-analysis-btc-xrp-cc-ena-and-hype-jan-1-bitcoin-ends-2026-at-49331-after-losing-51000-as-xrp-barely-holds-0-73879/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -139912,6 +139948,20 @@
     "name": "CNN",
     "kind": "secondary",
     "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2027-01-01",
+    "name": "MarketAlleys (CoinGecko data)",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://thecryptobasic.com/2027/01/01/crypto-price-analysis-btc-xrp-cc-ena-and-hype-jan-1-bitcoin-ends-2026-at-49331-after-losing-51000-as-xrp-barely-holds-0-73879/",
+    "name": "The Crypto Basic",
+    "kind": "other",
+    "checked": true,
     "confirms": true
    }
   ],
@@ -140027,6 +140077,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "MarketAlleys (CoinGecko data)",
+     "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2027-01-01",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2027/01/01/crypto-price-analysis-btc-xrp-cc-ena-and-hype-jan-1-bitcoin-ends-2026-at-49331-after-losing-51000-as-xrp-barely-holds-0-73879/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -140089,6 +140153,15 @@
     "at": "2026-12-31T22:19-05:00",
     "headline": "Bitcoin's New Year's Eve rally fades: back under $50,000 on Iran strike fears, set to end 2026 down about 42%",
     "summary": "Bitcoin topped $51,000 overnight on a short squeeze and Waystone quantum-upgrade progress, then slipped to about $49,200 (down about 1.5% on the day) as reports Trump is weighing new Iran strikes lifted oil and yields. Ether about $1,587 (-0.4%), XRP about $0.74 (-0.2%), SOL about $59.6 (-1.3%).",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2027-01-01T07:28-05:00",
+    "headline": "Bitcoin starts 2027 near $49,100, down about 4% in 24 hours; ether down 3%, XRP down 3%, solana down 2%",
+    "summary": "Per CoinGecko data at 05:45 UTC on January 1, bitcoin was about $49,092 (down 4.1% in 24 hours), ether $1,592 (down 3.3%), XRP $0.74 (down 3.4%) and solana $59.85 (down 2.0%), after bitcoin briefly spiked above $51,000 and slipped back on New Year's Eve.",
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 2,
@@ -141071,6 +141144,195 @@
   "trigger": "The Block latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20270101_6263a7",
+  "headline": "Cross-chain bridge Relay Protocol pauses services on all chains after an exploit; investigator ZachXBT estimates about $10.9 million lost",
+  "summary": "Relay halted its cross-chain services on every supported chain on New Year's Day and said on its status page and X that it had identified the source of an incident and is working on a fix, with no restoration timeline. Relay says user funds are not at risk. The $10.9 million loss estimate comes from ZachXBT, not from Relay.",
+  "detected_at": "2027-01-01T07:28-05:00",
+  "active_since": "2027-01-01T07:28-05:00",
+  "classification": "IMPORTANT",
+  "proposed_level": "IMPORTANT",
+  "confidence": 0.6,
+  "assets": [
+   "OTHER",
+   "ETH"
+  ],
+  "event_type": "hack_exploit",
+  "event_time": "2027-01-01T03:30-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "loss_usd": 10900000
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+   "https://crypto.news/relay-protocol-suspends-services-10-9m-exploit/",
+   "https://panews.io/articles/01a2d086-49a1-7321-8e4f-d6b4b09df92d",
+   "https://status.relay.link/",
+   "https://x.com/RelayProtocol/status/2138923329113243961",
+   "https://t.me/investigations/382"
+  ],
+  "source_names": [
+   "Cointelegraph",
+   "crypto.news",
+   "PANews",
+   "Relay status page",
+   "Relay on X",
+   "ZachXBT Telegram"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/relay-protocol-suspends-services-10-9m-exploit/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a2d086-49a1-7321-8e4f-d6b4b09df92d",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://status.relay.link/",
+    "name": "Relay status page",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://x.com/RelayProtocol/status/2138923329113243961",
+    "name": "Relay on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://t.me/investigations/382",
+    "name": "ZachXBT Telegram",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/relay-protocol-suspends-services-10-9m-exploit/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://panews.io/articles/01a2d086-49a1-7321-8e4f-d6b4b09df92d",
+    "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://status.relay.link/",
+    "name": "Relay status page",
+    "kind": "primary",
+    "checked": false,
+    "confirms": false
+   },
+   {
+    "url": "https://x.com/RelayProtocol/status/2138923329113243961",
+    "name": "Relay on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   },
+   {
+    "url": "https://t.me/investigations/382",
+    "name": "ZachXBT Telegram",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/relay-protocol-suspends-services-10-9m-exploit/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "PANews",
+     "url": "https://panews.io/articles/01a2d086-49a1-7321-8e4f-d6b4b09df92d",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Relay status page",
+     "url": "https://status.relay.link/",
+     "category": "primary",
+     "counts": false,
+     "note": "primary (claimed official source; domain not on the known list); not opened, so it doesn't count"
+    },
+    {
+     "name": "Relay on X",
+     "url": "https://x.com/RelayProtocol/status/2138923329113243961",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    },
+    {
+     "name": "ZachXBT Telegram",
+     "url": "https://t.me/investigations/382",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed IMPORTANT: Protocol-wide halt after an exploit with an estimated loss just above the $10M IMPORTANT line; the loss figure is only from an on-chain investigator and only one listed outlet (Cointelegraph) carries it so far.",
+   "hack rule: about $11M lost (thresholds $10M/$100M) -> IMPORTANT"
+  ],
+  "market_significance": "Relay is a widely used cross-chain bridge; a full halt affects users moving funds between EVM chains.",
+  "trigger": "Cointelegraph / crypto.news reports; ZachXBT Telegram alert",
+  "content_created": false,
+  "publication_status": "BLOCKED_UNVERIFIED",
   "related_story_ids": [],
   "updates": [],
   "posts": [],
