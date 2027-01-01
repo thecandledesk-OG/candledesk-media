@@ -137345,7 +137345,8 @@
    "https://crypto.news/single-stock-perpetuals-cftc-approval-halted/",
    "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
-   "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5"
+   "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
+   "https://cryptonews.com/news/cftc-appeal-stock-perpetuals-injunction/"
   ],
   "source_names": [
    "Decrypt",
@@ -137353,7 +137354,8 @@
    "crypto.news",
    "Bitcoin Magazine",
    "Court order (CourtListener)",
-   "PANews"
+   "PANews",
+   "Cryptonews"
   ],
   "sources": [
    {
@@ -137394,6 +137396,13 @@
    {
     "url": "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
     "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.com/news/cftc-appeal-stock-perpetuals-injunction/",
+    "name": "Cryptonews",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -137438,6 +137447,13 @@
    {
     "url": "https://panews.io/articles/01a2c4ac-fb87-7584-83b5-da5a80b065d5",
     "name": "PANews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptonews.com/news/cftc-appeal-stock-perpetuals-injunction/",
+    "name": "Cryptonews",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -137492,6 +137508,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Cryptonews",
+     "url": "https://cryptonews.com/news/cftc-appeal-stock-perpetuals-injunction/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -137520,6 +137543,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2027-01-01T13:18-05:00",
+    "headline": "CFTC appeals the injunction blocking single-stock perpetuals to the Second Circuit; January 5 compliance deadline stands",
+    "summary": "The CFTC filed a notice of interlocutory appeal on December 30 against the December 29 injunction on its approvals of single-stock perpetuals at Kalshi, Bitnomial and Coinbase Derivatives. The injunction still takes effect January 5.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -140326,6 +140358,15 @@
     "level": "NORMAL",
     "sources_added": 2,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2027-01-01T13:18-05:00",
+    "headline": "Bitcoin starts 2027 near $49,400, down about 3% in 24 hours; ether, XRP down about 1.4%, SOL down about 3%",
+    "summary": "Quiet New Year's Day trading: BTC about $49,400 (-2.9%), ETH $1,616 (-1.4%), XRP $0.749 (-1.4%), SOL $60.82 (-2.9%) as of 8 AM ET.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [],
@@ -141602,6 +141643,221 @@
   "trigger": "",
   "content_created": false,
   "publication_status": "USED_IN_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20270101_9c702e",
+  "headline": "Ripple releases 1 billion XRP from monthly escrow as XRP trades near $0.75, down about 8% on the week",
+  "summary": "Ripple released 1 billion XRP from escrow on January 1 in three transactions. XRP trades around $0.75, down nearly 8% over seven days; BTC sits below $50,000.",
+  "detected_at": "2027-01-01T13:18-05:00",
+  "active_since": "2027-01-01T13:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "XRP"
+  ],
+  "event_type": "market_move",
+  "event_time": "2027-01-01T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -1.4
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/xrp-price-ripple-unlocks-1-billion-accumulation/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/xrp-price-ripple-unlocks-1-billion-accumulation/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/xrp-price-ripple-unlocks-1-billion-accumulation/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/xrp-price-ripple-unlocks-1-billion-accumulation/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Routine monthly escrow release; weekly move below thresholds",
+   "price rule: DEFAULT moved 1.4% in 24h (thresholds 12%/20%) -> NORMAL"
+  ],
+  "market_significance": "low",
+  "trigger": "crypto.news report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20270101_f6bbe6",
+  "headline": "DOJ seeks forfeiture of about $8.06 million in crypto tied to 2024 theft of 283 million XRP",
+  "summary": "A civil forfeiture complaint filed December 18 in the Northern District of California seeks about $8.06 million in XRP, BTC and USDT traced to a 2024 theft; DOJ published notice December 31.",
+  "detected_at": "2027-01-01T13:18-05:00",
+  "active_since": "2027-01-01T13:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "XRP",
+   "BTC",
+   "USDT"
+  ],
+  "event_type": "legal",
+  "event_time": "2026-12-31T12:00-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://crypto.news/doj-8-million-crypto-forfeiture-2024-xrp-theft/"
+  ],
+  "source_names": [
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://crypto.news/doj-8-million-crypto-forfeiture-2024-xrp-theft/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://crypto.news/doj-8-million-crypto-forfeiture-2024-xrp-theft/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/doj-8-million-crypto-forfeiture-2024-xrp-theft/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Small forfeiture action"
+  ],
+  "market_significance": "low",
+  "trigger": "crypto.news report",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20270101_ddaf47",
+  "headline": "New Democratic-led Congress expected to step up scrutiny of crypto and prediction markets as Warren, Waters and Brown take committee gavels",
+  "summary": "The Block feature: Warren chairs Senate Banking, Waters House Financial Services, Brown Senate Agriculture; Clarity Act stalled; possible subpoenas of SEC and CFTC chairs.",
+  "detected_at": "2027-01-01T13:18-05:00",
+  "active_since": "2027-01-01T13:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.7,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "regulatory",
+  "event_time": "2027-01-01T13:01-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Forward-looking analysis, no discrete event"
+  ],
+  "market_significance": "medium",
+  "trigger": "The Block feature",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
   "updates": [],
   "posts": [],
