@@ -1,0 +1,28 @@
+{
+ "story_id": "st_20270101_6263a7",
+ "date_label": "JAN 1",
+ "headline": "Relay bridge pauses every chain after suspected exploit",
+ "sources": [
+  {"name": "The Defiant", "url": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit"},
+  {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"}
+ ],
+ "scenes": [
+  {"beat": "hook", "who": "ledger",
+   "vo": "Relay, a major cross-chain bridge, paused service on every chain it supports on New Year's Day. Here's what changed.",
+   "chunks": ["Relay *pauses*", "*Every chain*", "Here's what changed"]},
+  {"beat": "what_happened", "who": "ledger",
+   "vo": "Relay says it found the source of an incident and is working on a fix. Investigator ZachXBT estimates about ten point nine million dollars was involved.",
+   "chunks": ["Incident *identified*", "Fix in progress", "About *$10.9M* involved"],
+   "stat": {"label": "Sources", "text": "The Defiant · Cointelegraph"}},
+  {"beat": "why_it_matters", "who": "ursa",
+   "vo": "The catch. That number is an outside estimate. Relay hasn't confirmed a loss, but it says no user funds are at risk. Binance Wallet also paused its Relay bridge.",
+   "chunks": ["Loss *not confirmed*", "User funds *safe*", "Binance Wallet *pauses*"]},
+  {"beat": "watch_next", "who": "moby",
+   "vo": "Here's what happens next. Relay said service should come back chain by chain. Watch for the restart, and a full report on what went wrong.",
+   "chunks": ["Chain-by-chain *restart*", "A *full report*", "Confirmed losses?"]},
+  {"beat": "cta", "who": "all",
+   "vo": "Follow The Candle Desk for crypto news without the hype. Not financial advice.",
+   "chunks": ["Follow The Candle Desk", "*No hype*", "Just the news"],
+   "foot": "NOT FINANCIAL ADVICE"}
+ ]
+}
