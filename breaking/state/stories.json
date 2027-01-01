@@ -139808,7 +139808,8 @@
    "https://thecryptobasic.com/2027/01/01/crypto-price-analysis-btc-xrp-cc-ena-and-hype-jan-1-bitcoin-ends-2026-at-49331-after-losing-51000-as-xrp-barely-holds-0-73879/",
    "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
    "https://crypto.news/why-bitcoin-price-down-today-january-1",
-   "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027"
+   "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027",
+   "https://cryptoticker.io/en/crypto-market-january-1-2027/"
   ],
   "source_names": [
    "CoinDesk prices",
@@ -139830,7 +139831,8 @@
    "The Crypto Basic",
    "Cointelegraph",
    "crypto.news",
-   "The Company Chronicle"
+   "The Company Chronicle",
+   "CryptoTicker"
   ],
   "sources": [
    {
@@ -139970,6 +139972,13 @@
    {
     "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027",
     "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-january-1-2027/",
+    "name": "CryptoTicker",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -140113,6 +140122,13 @@
    {
     "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027",
     "name": "The Company Chronicle",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://cryptoticker.io/en/crypto-market-january-1-2027/",
+    "name": "CryptoTicker",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -140265,6 +140281,13 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-january-1-2027/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -140366,6 +140389,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2027-01-01T16:19-05:00",
+    "headline": "Bitcoin starts 2027 below $50,000, down about 3% in 24 hours after a year-end spike to $51,700; ether, XRP and SOL lower",
+    "summary": "Bitcoin traded near $49,400 on New Year's Day, about 3% lower on the day after a New Year's Eve spike to about $51,700 faded. Ether fell about 1-2% near $1,600, XRP about 1% near $0.75, SOL about 3% near $61. About $102 million in bitcoin futures were liquidated, mostly longs.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -141377,7 +141409,8 @@
    "https://status.relay.link/",
    "https://x.com/RelayProtocol/status/2138923329113243961",
    "https://t.me/investigations/382",
-   "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit"
+   "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
+   "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/"
   ],
   "source_names": [
    "Cointelegraph",
@@ -141386,7 +141419,8 @@
    "Relay status page",
    "Relay on X",
    "ZachXBT Telegram",
-   "The Defiant"
+   "The Defiant",
+   "Unchained"
   ],
   "sources": [
    {
@@ -141434,6 +141468,13 @@
    {
     "url": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
     "name": "The Defiant",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/",
+    "name": "Unchained",
     "kind": "secondary",
     "checked": true,
     "confirms": true
@@ -141488,15 +141529,22 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/",
+    "name": "Unchained",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "Cointelegraph",
@@ -141546,6 +141594,13 @@
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
     }
    ]
   },
@@ -141565,6 +141620,15 @@
     "summary": "Relay paused its cross-chain swap and bridge service on every supported chain on New Year's Day while it investigated an incident, which it says it has identified and is fixing. Relay says no user funds are at risk. ZachXBT estimates about $10.9 million was involved across EVM chains; Relay has not confirmed a loss figure. In an 8:11 a.m. ET update Relay said it expected to begin restoring service within one to two hours, chain by chain.",
     "new_development": false,
     "level": "IMPORTANT",
+    "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2027-01-01T16:19-05:00",
+    "headline": "Relay restores 45 of 67 chains in stages after New Year's Day pause; Ethereum, Base, Solana and Bitcoin routes still down",
+    "summary": "Relay began restoring cross-chain service at 10:28 a.m. ET, about seven hours after pausing every chain. By 12:19 p.m. ET 45 of 67 chains were operational. Relay still gives no loss figure or cause; ZachXBT estimates about $10.9 million. Binance Wallet suspended its Relay route, per Reuters.",
+    "new_development": false,
+    "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
    }
@@ -141856,6 +141920,100 @@
   ],
   "market_significance": "medium",
   "trigger": "The Block feature",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20270101_8f9e09",
+  "headline": "Ethereum Foundation researcher Justin Drake urges withdrawals from Tornado Cash, RAILGUN and Privacy Pools, warning about $500 million may be at risk",
+  "summary": "Justin Drake said in a personal post that privacy pools relying on the BN254 curve could be drained within days or weeks, urging users to withdraw. He offered no public proof and said it is not the Foundation's position. Tornado Cash and Privacy Pools v1 cannot upgrade their cryptography.",
+  "detected_at": "2027-01-01T16:19-05:00",
+  "active_since": "2027-01-01T16:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.6,
+  "assets": [
+   "ETH",
+   "OTHER"
+  ],
+  "event_type": "other",
+  "event_time": "2026-12-31T11:59-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+   "https://x.com/drakefjustin/status/2138571461627420929"
+  ],
+  "source_names": [
+   "Cointelegraph",
+   "Justin Drake on X"
+  ],
+  "sources": [
+   {
+    "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/drakefjustin/status/2138571461627420929",
+    "name": "Justin Drake on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://x.com/drakefjustin/status/2138571461627420929",
+    "name": "Justin Drake on X",
+    "kind": "social",
+    "checked": false,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Justin Drake on X",
+     "url": "https://x.com/drakefjustin/status/2138571461627420929",
+     "category": "social",
+     "counts": false,
+     "note": "social/community post — can trigger investigation, never verifies"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Unproven personal warning, no exploit has occurred; originates from an X post."
+  ],
+  "market_significance": "Follows the NSA curve phase-out notice; traders watching privacy-pool outflows.",
+  "trigger": "Cointelegraph daily roundup",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
