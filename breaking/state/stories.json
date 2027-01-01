@@ -134630,7 +134630,8 @@
    "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
    "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
    "https://cryptoticker.io/en/crypto-market-december-31-2026/",
-   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026"
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
+   "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-close-2026-on-a-cautious-note-as-bitcoin-and-xrp-retreat/"
   ],
   "source_names": [
    "The Block",
@@ -134645,7 +134646,8 @@
    "Cointelegraph",
    "crypto.news",
    "CryptoTicker",
-   "KuCoin"
+   "KuCoin",
+   "Business Upturn"
   ],
   "sources": [
    {
@@ -134736,6 +134738,13 @@
     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
     "name": "KuCoin",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-close-2026-on-a-cautious-note-as-bitcoin-and-xrp-retreat/",
+    "name": "Business Upturn",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -134829,6 +134838,13 @@
     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
     "name": "KuCoin",
     "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-close-2026-on-a-cautious-note-as-bitcoin-and-xrp-retreat/",
+    "name": "Business Upturn",
+    "kind": "other",
     "checked": true,
     "confirms": true
    }
@@ -134928,6 +134944,13 @@
     {
      "name": "KuCoin",
      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-close-2026-on-a-cautious-note-as-bitcoin-and-xrp-retreat/",
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
@@ -135094,6 +135117,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T19:13-05:00",
+    "headline": "Crypto closes 2026 quietly: bitcoin near $49,550, down about 0.8%; ether up 0.7%, XRP down 2%, SOL flat",
+    "summary": "In thin New Year's Eve trading bitcoin ended near $49,550, down about 0.8%. Ether rose about 0.7% to $1,606, XRP slipped 2% to $0.74 and Solana eased 0.4% to about $60.",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 1,
     "verification": "VERIFIED"
    }
   ],
@@ -136115,6 +136147,15 @@
     "new_development": true,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "UNVERIFIED"
+   },
+   {
+    "at": "2026-12-31T19:13-05:00",
+    "headline": "Sen. Blumenthal presses Polymarket CEO over suspicious bets placed before US strikes on Cuba",
+    "summary": "Senator Richard Blumenthal sent a letter to Polymarket CEO Shayne Coplan asking what logs and betting data it kept on the Cuba strike markets, whether it shared them with law enforcement, and about past investigations. Polymarket did not immediately comment.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
     "verification": "UNVERIFIED"
    }
   ],
@@ -138817,6 +138858,15 @@
     "level": "NORMAL",
     "sources_added": 1,
     "verification": "VERIFIED"
+   },
+   {
+    "at": "2026-12-31T19:13-05:00",
+    "headline": "Bittensor post-mortem: developers missed a security fix before 229,000 TAO theft; network back up, co-founder pledges restitution",
+    "summary": "The Opentensor Foundation says a flaw in the third-party RISC Zero library used in Bittensor's post-quantum migration let an attacker take six accounts; about 229,000 TAO was drained, 159,000 bridged out and 70,000 secured. Normal activity resumed; Jacob Steeves pledged restitution in TAO.",
+    "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
    }
   ],
   "posts": [
@@ -140894,6 +140944,76 @@
   ],
   "market_significance": "Recap material",
   "trigger": "The Block year-end review",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20261231_804028",
+  "headline": "Crypto venture funding fell about 40% in 2026 to just over $12 billion across about 480 deals; prediction markets took 27%",
+  "summary": "The Block's year-end data: crypto firms raised over $12 billion in about 480 deals in 2026, versus about $20 billion in 1,264 deals in 2025. Median round rose to $8 million. Prediction markets drew 27% of funding, with Kalshi and Polymarket among the 10 largest deals.",
+  "detected_at": "2026-12-31T19:13-05:00",
+  "active_since": "2026-12-31T19:13-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.8,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "institutional",
+  "event_time": "2026-12-31T17:32-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
+  ],
+  "source_names": [
+   "The Block"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+    "name": "The Block",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 1,
+   "has_primary": false,
+   "score": 0.4,
+   "reason": "only 1 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Year-end industry statistics, no market impact"
+  ],
+  "market_significance": "Shows capital concentrating in fewer, larger deals",
+  "trigger": "The Block latest news",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
