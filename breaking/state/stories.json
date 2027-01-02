@@ -138387,15 +138387,22 @@
     "kind": "secondary",
     "checked": true,
     "confirms": true
+   },
+   {
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "name": "Cointelegraph",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true
    }
   ],
   "verification_status": "VERIFIED",
   "verification": {
    "status": "VERIFIED",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "has_primary": false,
    "score": 0.8,
-   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "reason": "3 independent credible sources confirm it (no primary source yet)",
    "sources_checked": [
     {
      "name": "Decrypt",
@@ -138414,6 +138421,13 @@
     {
      "name": "CoinDesk",
      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
      "category": "secondary",
      "counts": true,
      "note": "credible news organization"
@@ -138484,6 +138498,15 @@
     "headline": "Coinbase confirms the Christmas Day Solana deposit bug cost it $87.5 million in corporate funds; says no customer funds affected",
     "summary": "Coinbase's postmortem puts the loss at $87.5 million of corporate funds. An attacker exploited a bug in its Solana deposit software to withdraw against deposits Coinbase never received. Coinbase says no customer funds or accounts were affected and no one gained unauthorized system access.",
     "new_development": true,
+    "level": "NORMAL",
+    "sources_added": 0,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2027-01-01T19:18-05:00",
+    "headline": "Polish crypto firms turn to Latvia for MiCA licenses after President Nawrocki vetoes Poland's crypto bills",
+    "summary": "Cointelegraph reports Polish payments firm Autopay got a MiCA license via its Latvian affiliate on Dec 16, following exchange Kanga, because Poland has no regulator able to issue MiCA licenses after the president vetoed three crypto bills.",
+    "new_development": false,
     "level": "NORMAL",
     "sources_added": 0,
     "verification": "VERIFIED"
@@ -139809,7 +139832,9 @@
    "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
    "https://crypto.news/why-bitcoin-price-down-today-january-1",
    "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027",
-   "https://cryptoticker.io/en/crypto-market-january-1-2027/"
+   "https://cryptoticker.io/en/crypto-market-january-1-2027/",
+   "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/",
+   "https://crypto.news/why-bitcoin-price-down-today-january-1/"
   ],
   "source_names": [
    "CoinDesk prices",
@@ -139832,7 +139857,9 @@
    "Cointelegraph",
    "crypto.news",
    "The Company Chronicle",
-   "CryptoTicker"
+   "CryptoTicker",
+   "The Motley Fool",
+   "crypto.news"
   ],
   "sources": [
    {
@@ -139979,6 +140006,20 @@
    {
     "url": "https://cryptoticker.io/en/crypto-market-january-1-2027/",
     "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/",
+    "name": "crypto.news",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -140129,6 +140170,20 @@
    {
     "url": "https://cryptoticker.io/en/crypto-market-january-1-2027/",
     "name": "CryptoTicker",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/",
+    "name": "The Motley Fool",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/",
+    "name": "crypto.news",
     "kind": "other",
     "checked": true,
     "confirms": true
@@ -140288,6 +140343,20 @@
      "category": "other",
      "counts": false,
      "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
     }
    ]
   },
@@ -140398,6 +140467,15 @@
     "new_development": false,
     "level": "NORMAL",
     "sources_added": 1,
+    "verification": "VERIFIED"
+   },
+   {
+    "at": "2027-01-01T19:18-05:00",
+    "headline": "Bitcoin slides about 4% to near $47,000-$48,000 as reports of possible US strikes on Iran lift oil; ETH, XRP and SOL little changed to slightly lower",
+    "summary": "Bitcoin fell back below $50,000 on New Year's Day, trading near $47,000-$48,300 (down roughly 2-4.6% in 24 hours depending on the source) after reports that President Trump was weighing renewed strikes on Iran pushed Brent oil up about 7%. About $102.5 million of bitcoin futures were liquidated, mostly longs. Ether near $1,585 (about -1%), XRP near $0.74 (flat), SOL near $60 (flat).",
+    "new_development": false,
+    "level": "NORMAL",
+    "sources_added": 2,
     "verification": "VERIFIED"
    }
   ],
@@ -142014,6 +142092,170 @@
   ],
   "market_significance": "Follows the NSA curve phase-out notice; traders watching privacy-pool outflows.",
   "trigger": "Cointelegraph daily roundup",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20270101_b2408c",
+  "headline": "Crypto.com says a breach at database vendor ScyllaDB may have exposed some exchange users' transaction data; funds not affected",
+  "summary": "TokenPost reports Crypto.com said a security incident at third-party provider ScyllaDB may have exposed transaction data of some Crypto.com Exchange users, that customer funds were not affected and that it has contacted affected customers. ScyllaDB disclosed the Scylla Cloud intrusion (Dec 16-19) on Dec 23 and notified 11 customers. No Crypto.com primary statement found.",
+  "detected_at": "2027-01-01T19:18-05:00",
+  "active_since": "2027-01-01T19:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.55,
+  "assets": [
+   "OTHER"
+  ],
+  "event_type": "exchange",
+  "event_time": "2027-01-01T04:17-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://www.tokenpost.com/news/technology/85048",
+   "https://crypto.news/scylla-cloud-zero-day-attack-customer-data-breach/"
+  ],
+  "source_names": [
+   "TokenPost",
+   "crypto.news"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tokenpost.com/news/technology/85048",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/scylla-cloud-zero-day-attack-customer-data-breach/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.tokenpost.com/news/technology/85048",
+    "name": "TokenPost",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   },
+   {
+    "url": "https://crypto.news/scylla-cloud-zero-day-attack-customer-data-breach/",
+    "name": "crypto.news",
+    "kind": "other",
+    "checked": true,
+    "confirms": false
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/85048",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/scylla-cloud-zero-day-attack-customer-data-breach/",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Data exposure at a vendor, no funds lost, single secondary report"
+  ],
+  "market_significance": "Exchange data security",
+  "trigger": "Crypto.com customer notice",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
+ },
+ {
+  "id": "st_20270101_f085f3",
+  "headline": "Polymarket deposits via Solana, Tron and HyperEVM disrupted by a third-party provider outage",
+  "summary": "Polymarket told users on Jan 1 (8:13 a.m. ET notice) that a third-party provider outage stopped SOL and CASH deposits via Solana and deposits from Tron and HyperEVM; some withdrawals were delayed. No losses reported. A separate Polygon-related trading outage lasted 27 minutes overnight.",
+  "detected_at": "2027-01-01T19:18-05:00",
+  "active_since": "2027-01-01T19:18-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.5,
+  "assets": [
+   "SOL",
+   "OTHER"
+  ],
+  "event_type": "outage",
+  "event_time": "2027-01-01T08:13-05:00",
+  "scheduled_event": false,
+  "metrics": {},
+  "emergency": false,
+  "source_urls": [
+   "https://coinalertnews.com/news/2027/01/01/polymarket-deposit-outage-solana"
+  ],
+  "source_names": [
+   "CoinAlertNews"
+  ],
+  "sources": [
+   {
+    "url": "https://coinalertnews.com/news/2027/01/01/polymarket-deposit-outage-solana",
+    "name": "CoinAlertNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://coinalertnews.com/news/2027/01/01/polymarket-deposit-outage-solana",
+    "name": "CoinAlertNews",
+    "kind": "other",
+    "checked": true,
+    "confirms": true
+   }
+  ],
+  "verification_status": "UNVERIFIED",
+  "verification": {
+   "status": "UNVERIFIED",
+   "independent_sources": 0,
+   "has_primary": false,
+   "score": 0.0,
+   "reason": "only 0 independent credible source(s) confirm it; need 2",
+   "sources_checked": [
+    {
+     "name": "CoinAlertNews",
+     "url": "https://coinalertnews.com/news/2027/01/01/polymarket-deposit-outage-solana",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: Partial deposit outage at one app, no loss"
+  ],
+  "market_significance": "Prediction-market infrastructure reliance",
+  "trigger": "Polymarket notice",
   "content_created": false,
   "publication_status": "QUEUED_FOR_DAILY",
   "related_story_ids": [],
