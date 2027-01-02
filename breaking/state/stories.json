@@ -142262,5 +142262,166 @@
   "updates": [],
   "posts": [],
   "needs_followup": false
+ },
+ {
+  "id": "st_20270101_c2056a",
+  "headline": "Bitcoin falls about 4% to near $47,300 after the U.S. and Israel launch new strikes on Iran; about $305 million of crypto positions liquidated",
+  "summary": "The U.S. and Israeli militaries struck multiple targets in Iran on Friday, January 1, per U.S. and Israeli officials (Axios) and President Trump's own statement (NPR); the IDF then reported Iranian ballistic missiles launched toward Israel. Bitcoin fell more than 4% to about $47,279 from a Friday high near $49,600, ether fell about 3% to about $1,549 and SOL slipped below $59, per BeInCrypto. About $305 million of positions were liquidated since midnight New York time, mostly longs. U.S. stock markets, and so spot crypto ETFs, are closed until Monday, January 4.",
+  "detected_at": "2027-01-01T22:19-05:00",
+  "active_since": "2027-01-01T22:19-05:00",
+  "classification": "NORMAL",
+  "proposed_level": "NORMAL",
+  "confidence": 0.85,
+  "assets": [
+   "BTC",
+   "ETH",
+   "SOL",
+   "TOTAL_MARKET"
+  ],
+  "event_type": "market_move",
+  "event_time": "2027-01-01T22:43:00Z",
+  "scheduled_event": false,
+  "metrics": {
+   "pct_move_24h": -4.0
+  },
+  "emergency": false,
+  "source_urls": [
+   "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+   "https://www.nwpb.org/npr-top-stories/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
+   "https://finance.yahoo.com/markets/crypto/articles/us-israel-strikes-iran-wipe-233623931.html",
+   "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html"
+  ],
+  "source_names": [
+   "Axios",
+   "NPR (via NWPB)",
+   "BeInCrypto (via Yahoo Finance)",
+   "Yahoo Finance"
+  ],
+  "sources": [
+   {
+    "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+    "name": "Axios",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2027-01-01T22:43:00Z",
+    "note": "confirms the strikes, not the price move"
+   },
+   {
+    "url": "https://www.nwpb.org/npr-top-stories/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
+    "name": "NPR (via NWPB)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2027-01-01T23:48:00Z",
+    "note": "confirms the strikes and Iranian missile response"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/us-israel-strikes-iran-wipe-233623931.html",
+    "name": "BeInCrypto (via Yahoo Finance)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "BeInCrypto",
+    "published": "2027-01-01T23:36:00Z"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html",
+    "name": "Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false,
+    "published": "2027-01-01T22:05:00Z",
+    "note": "pre-strike prices: BTC $48,316 -2.0%, ETH -0.9%, XRP +0.3%, SOL -0.1%"
+   }
+  ],
+  "gate_sources": [
+   {
+    "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+    "name": "Axios",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2027-01-01T22:43:00Z",
+    "note": "confirms the strikes, not the price move"
+   },
+   {
+    "url": "https://www.nwpb.org/npr-top-stories/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
+    "name": "NPR (via NWPB)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "published": "2027-01-01T23:48:00Z",
+    "note": "confirms the strikes and Iranian missile response"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/us-israel-strikes-iran-wipe-233623931.html",
+    "name": "BeInCrypto (via Yahoo Finance)",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": true,
+    "origin": "BeInCrypto",
+    "published": "2027-01-01T23:36:00Z"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html",
+    "name": "Yahoo Finance",
+    "kind": "secondary",
+    "checked": true,
+    "confirms": false,
+    "published": "2027-01-01T22:05:00Z",
+    "note": "pre-strike prices: BTC $48,316 -2.0%, ETH -0.9%, XRP +0.3%, SOL -0.1%"
+   }
+  ],
+  "verification_status": "VERIFIED",
+  "verification": {
+   "status": "VERIFIED",
+   "independent_sources": 2,
+   "has_primary": false,
+   "score": 0.8,
+   "reason": "2 independent credible sources confirm it (no primary source yet)",
+   "sources_checked": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "NPR (via NWPB)",
+     "url": "https://www.nwpb.org/npr-top-stories/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
+     "category": "other",
+     "counts": false,
+     "note": "not on the credible list — logged as evidence only"
+    },
+    {
+     "name": "BeInCrypto (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/us-israel-strikes-iran-wipe-233623931.html",
+     "category": "secondary",
+     "counts": true,
+     "note": "credible news organization"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html",
+     "category": "secondary",
+     "counts": false,
+     "note": "credible news organization; opened but does not confirm the claim"
+    }
+   ]
+  },
+  "classification_reason": [
+   "AI proposed NORMAL: The strikes are confirmed by Axios and NPR, but the crypto reaction is a roughly 4% bitcoin drop, under the 7% IMPORTANT threshold; a market-wide lead for the morning show with the geopolitical context.",
+   "price rule: BTC moved 4.0% in 24h (thresholds 7%/12%) -> NORMAL"
+  ],
+  "market_significance": "A new U.S.-Israel military campaign against Iran is the main macro risk traders are watching into the weekend, with oil and the Strait of Hormuz as the inflation channel and ETFs closed until Monday.",
+  "trigger": "Axios report of U.S. and Israeli strikes on Iran, Jan 1 2027 ~22:43 UTC; BeInCrypto market report 23:36 UTC",
+  "content_created": false,
+  "publication_status": "QUEUED_FOR_DAILY",
+  "related_story_ids": [],
+  "updates": [],
+  "posts": [],
+  "needs_followup": false
  }
 ]
